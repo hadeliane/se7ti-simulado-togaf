@@ -27,7 +27,7 @@ const examTips = [
   {
     "category": "2. ADM",
     "subject": null,
-    "tip": "Vamos concentrar porque esse assunto é o coração do Padrão TOGAF®. 💙\n\nSegundo o plano de exame para a prova TOGAF Enterprise Architecture Part 1 (Foundation), 14 das 40 questões da prova são sobre o ADM. Por isso, é muito importante se concentrar nesse estudo!\n\nSó tem um pequenino detalhe... a tia Hadê aqui ainda não finalizou essas questões. Até dá para você ter uma base, mas precisará estudar mais utilizando outro material."
+    "tip": "Vamos concentrar porque esse assunto é o coração do Padrão TOGAF®. 💙\n\nSegundo o plano de exame para a prova TOGAF Enterprise Architecture Part 1 (Foundation), 14 das 40 questões da prova são sobre o ADM. Por isso, é muito importante se concentrar nesse estudo!\n\nPara começar, você deve saber de cor e salteado os nomes e objetivos de todas as fases."
   },
   {
     "category": "2. ADM",
@@ -158,5 +158,20 @@ const examTips = [
     "category": "6. Conteúdo",
     "subject": "Visões e Pontos de Vista",
     "tip": "Primeiramente, atenção à tradução!\n\nA Fase A – Visão da Arquitetura é a Architecture Vision. Não se confunda com as Visões produzidas ao longo do ADM, chamadas em inglês de Architecture View.\n\nA probabilidade de você encontrar uma questão sobre Pontos de Vista e Visões na prova é bem alta. Memorize os conceitos para não se confundir na hora e não conte muito com a sua lógica. Ela pode te trair."
+  },
+  {
+    "category": "4. Aplicação do ADM",
+    "subject": "ADM e estilos arquiteturais",
+    "tip": "Embora você ainda encontre esse assunto no TOGAF 10, ele é KLP apenas do TOGAF 9.\n\nAcho pouco provável que caia uma questão na prova sobre esse assunto, mas, se é KLP, está aqui! hehehe"
+  },
+  {
+    "category": "4. Aplicação do ADM",
+    "subject": "Iterações do ADM",
+    "tip": "Aqui você encontra questões básicas sobre o funcionamento do ADM, com destaque para sua natureza lógica e iterativa.\n\nAs KLPs deste assunto são específicas do TOGAF 10, embora os conceitos abordados também sejam válidos para o TOGAF 9."
+  },
+  {
+    "category": "4. Aplicação do ADM",
+    "subject": "Níveis de granularidade",
+    "tip": "Aqui você encontra questões sobre os três níveis de granularidade do Panorama da Arquitetura: Estratégica, de Segmento e de Capacidade.\n\nAs definições são importantes para a prova!\n\nCuidado para não confundir níveis de granularidade com domínios da arquitetura. O TOGAF® gosta de classificar as coisas e a prova gosta de saber se você não misturou as classificações."
   }
 ];

@@ -5578,4 +5578,456 @@ const questions_en = [
     "category": "2. ADM",
     "subject": "8. Phase G"
 },
+
+{
+    "QUESTION_NUMBER": "253",
+    "QUESTION_TEXT": "Which phase of the ADM aims to ensure that the architecture lifecycle is maintained, that the Architecture Governance Framework is executed, and that the Enterprise Architecture Capability meets current requirements?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Preliminary Phase.",
+        "( B ) Phase A.",
+        "( C ) Phase G.",
+        "( D ) Phase H."
+    ],
+    "EXPLANATION_TEXT": "Explanation: The objectives of Phase H (Architecture Change Management) are to ensure that the architecture lifecycle is maintained, that the Architecture Governance Framework is executed, and that the Enterprise Architecture Capability meets current requirements.",
+    "CORRECT_ANSWER": "D",
+    "JSONINDEX": "253",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["15.1"],
+        "10": ["{S1} §12.1"]
+    },
+    "category": "2. ADM",
+    "subject": "9. Phase H"
+},
+{
+    "QUESTION_NUMBER": "254",
+    "QUESTION_TEXT": "Which of the following is one of the objectives of Phase H of the ADM?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Define the scope of an architecture initiative.",
+        "( B ) Ensure that the Enterprise Architecture Capability meets current requirements.",
+        "( C ) Finalize the Implementation and Migration Plan.",
+        "( D ) Develop the Target Architectures for the four architecture domains."
+    ],
+    "EXPLANATION_TEXT": "Explanation: One of the objectives of Phase H is to ensure that the Enterprise Architecture Capability continues to meet the current requirements of the organization. The other two objectives are to ensure that the architecture lifecycle is maintained and that the Architecture Governance Framework is executed.",
+    "CORRECT_ANSWER": "B",
+    "JSONINDEX": "254",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["15.1"],
+        "10": ["{S1} §12.1"]
+    },
+    "category": "2. ADM",
+    "subject": "9. Phase H"
+},
+{
+    "QUESTION_NUMBER": "255",
+    "QUESTION_TEXT": "An organization has already established its Enterprise Architecture Capability, defined its Architecture Governance Framework, and completed the implementation of a Target Architecture. Over time, new business needs have emerged and the organization's requirements have changed. Which of the following actions is most appropriate in this context?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Conduct Compliance Assessments to ensure that implementation projects conform to the originally defined Target Architecture.",
+        "( B ) Establish the organizational structure and processes required to develop an Enterprise Architecture Capability.",
+        "( C ) Ensure that the architecture lifecycle is maintained and that the Enterprise Architecture Capability meets current requirements.",
+        "( D ) Define a new Architecture Vision and obtain approval of the Statement of Architecture Work."
+    ],
+    "EXPLANATION_TEXT": "Explanation: Enterprise Architecture must evolve as the organization's requirements change. In this context, the objectives of Phase H are to ensure that the architecture lifecycle is maintained, that the Architecture Governance Framework is executed, and that the Enterprise Architecture Capability meets current requirements. Option A is associated with Phase G, option B with the Preliminary Phase, and option D with Phase A. The emergence of new business needs does not necessarily require the initiation of a new ADM cycle.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "255",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["15.1"],
+        "10": ["{S1} §12.1"]
+    },
+    "category": "2. ADM",
+    "subject": "9. Phase H"
+},
+{
+    "QUESTION_NUMBER": "256",
+    "QUESTION_TEXT": "Which of the following is an objective of the Requirements Management phase of the ADM, according to the TOGAF® Standard?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Define all architecture requirements before the start of Phase A.",
+        "( B ) Prioritize architecture requirements independently of the stakeholders.",
+        "( C ) Ensure that relevant architecture requirements are available for use by each phase as the phase is executed.",
+        "( D ) Consolidate architecture requirements only after the Target Architecture has been defined."
+    ],
+    "EXPLANATION_TEXT": "Explanation: One of the objectives of the Requirements Management phase is to ensure that relevant architecture requirements are available for use by each ADM phase as the phase is executed. The Requirements Management phase operates continuously throughout the ADM cycle.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "256",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["16.1"],
+        "10": ["{S1} §13.1"]
+    },
+    "category": "2. ADM",
+    "subject": "Requirements Management"
+},
+{
+    "QUESTION_NUMBER": "257",
+    "QUESTION_TEXT": "During the execution of Phase D of the ADM, the architecture team identifies new requirements that may also affect the other architectures. According to the objectives of the Requirements Management phase of the TOGAF® Standard, how should these requirements be addressed?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) They should be managed by Phase D until the Technology Architecture is completed.",
+        "( B ) They should be forwarded to Phase H, which is responsible for Architecture Change Management.",
+        "( C ) They should be consolidated in Phase E, together with the requirements identified in the other architecture domains.",
+        "( D ) They should be managed by the Requirements Management phase and made available to the relevant ADM phases."
+    ],
+    "EXPLANATION_TEXT": "Explanation: The Requirements Management phase operates throughout the ADM cycle. Its objectives include managing architecture requirements identified during any execution of the ADM cycle or a phase and ensuring that relevant architecture requirements are available for use by each phase as it is executed.",
+    "CORRECT_ANSWER": "D",
+    "JSONINDEX": "257",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["16.1"],
+        "10": ["{S1} §13.1"]
+    },
+    "category": "2. ADM",
+    "subject": "Requirements Management"
+},
+{
+    "QUESTION_NUMBER": "258",
+    "QUESTION_TEXT": "During an architecture effort, the following statements were recorded. Which of them represents a Requirement, according to the definition in the TOGAF® Standard?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Reducing operational costs is a strategic priority for the organization.",
+        "( B ) The Target Architecture must enable data recovery within two hours of a failure.",
+        "( C ) The organization should favor data sharing across its business units.",
+        "( D ) The replacement of legacy systems will be carried out through three projects."
+    ],
+    "EXPLANATION_TEXT": "Explanation: According to the TOGAF® Standard, a Requirement is a statement of need that must be met by a particular architecture or work package. Option B expresses a specific need that must be met by the Target Architecture. The other options represent, respectively, a strategic driver, an Architecture Principle, and an implementation-related decision.",
+    "CORRECT_ANSWER": "B",
+    "JSONINDEX": "258",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["3.61"],
+        "10": ["{S0} §4.64"]
+    },
+    "category": "2. ADM",
+    "subject": "Requirements Management"
+},
+{
+    "QUESTION_NUMBER": "259",
+    "QUESTION_TEXT": "According to the TOGAF® Standard, a statement of need that must be met by a particular architecture or work package corresponds to which of the following concepts?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Requirement.",
+        "( B ) Architecture Principle.",
+        "( C ) Constraint.",
+        "( D ) Concern."
+    ],
+    "EXPLANATION_TEXT": "Explanation: According to the TOGAF® Standard, a Requirement is a statement of need that must be met by a particular architecture or work package.",
+    "CORRECT_ANSWER": "A",
+    "JSONINDEX": "259",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["3.61"],
+        "10": ["{S0} §4.64"]
+    },
+    "category": "2. ADM",
+    "subject": "Requirements Management"
+},
+{
+    "QUESTION_NUMBER": "260",
+    "QUESTION_TEXT": "During the execution of the ADM, new information is collected that invalidates some aspects of the architecture defined in previous phases. According to the TOGAF® Standard, which deliverable aims to identify the necessary changes to the architecture requirements and specifications, as well as the implications of these changes?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Architecture Requirements Specification.",
+        "( B ) Change Request.",
+        "( C ) Requirements Impact Assessment.",
+        "( D ) Architecture Definition Document."
+    ],
+    "EXPLANATION_TEXT": "Explanation: The purpose of the Requirements Impact Assessment is to assess the current architecture requirements and specifications to identify the necessary changes and their implications. The Architecture Requirements Specification, on the other hand, documents the requirements that the architecture must meet. It may be updated as a result of the Requirements Impact Assessment, but its purpose is not to assess the implications of these changes.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "260",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "9": [],
+        "10": ["{S4} §4.2.18"]
+    },
+    "category": "2. ADM",
+    "subject": "Requirements Management"
+},
+{
+    "QUESTION_NUMBER": "261",
+    "QUESTION_TEXT": "According to the TOGAF® Standard, which concept represents a statement of difference between two states and is used in the context of analyzing the Baseline and Target Architectures?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Requirement.",
+        "( B ) Constraint.",
+        "( C ) Gap.",
+        "( D ) Transition Architecture."
+    ],
+    "EXPLANATION_TEXT": "Explanation: According to the TOGAF® Standard, a Gap is a statement of difference between two states. This concept is used in the context of Gap Analysis between the Baseline Architecture and the Target Architecture. A Requirement is a statement of need that must be met by a particular architecture or work package. A Constraint is a limitation or condition that restricts the possibilities of an architecture or its implementation. A Transition Architecture is a description of an architecturally significant state between the Baseline Architecture and the Target Architecture.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "261",
+    "Probability": 1,
+    "versions": ["9","10"],
+    "klp": {
+        "9": ["3.42-1"],
+        "10": ["{S0} §4.48"]
+    },
+    "category": "3. ADM Techniques",
+    "subject": "Gap Analysis"
+},
+{
+    "QUESTION_NUMBER": "262",
+    "QUESTION_TEXT": "Which of the following statements is correct regarding the use of the TOGAF® Standard with different architectural styles?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) The TOGAF® Standard establishes an architectural style that must be adopted throughout the organization.",
+        "( B ) The TOGAF® Standard is a generic, flexible, and extensible framework that can be adapted to different architectural styles.",
+        "( C ) The use of different architectural styles requires the creation of a specific architecture development method.",
+        "( D ) The Architecture Landscape must be partitioned so that each partition contains architecture work developed using the same architectural style."
+    ],
+    "EXPLANATION_TEXT": "Explanation: The TOGAF® Standard is a generic, flexible, and extensible framework intended to be used in a wide variety of environments. An organization's Architecture Landscape may contain architecture work developed using different architectural styles, provided that stakeholder needs are appropriately addressed.",
+    "CORRECT_ANSWER": "B",
+    "JSONINDEX": "262",
+    "Probability": 1,
+    "versions": ["9"],
+    "klp": {
+        "9": ["17.3"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "ADM and Architectural Styles"
+},
+{
+    "QUESTION_NUMBER": "263",
+    "QUESTION_TEXT": "An organization wishes to use the TOGAF® Standard to develop an architecture following a specific architectural style, such as Service-Oriented Architecture (SOA). Which of the following approaches is recommended?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Adapt the models, viewpoints, and tools to the characteristics of that architectural style.",
+        "( B ) Replace the ADM with a method specific to Service-Oriented Architecture.",
+        "( C ) Use exclusively the models originally presented by the TOGAF® Standard.",
+        "( D ) Make significant changes to the TOGAF® framework to support that architectural style."
+    ],
+    "EXPLANATION_TEXT": "Explanation: The TOGAF® Standard is flexible and extensible and can be used with different architectural styles. The distinctive features of an architectural style should be addressed primarily by adapting the models, viewpoints, and tools used, without requiring significant changes to the framework.",
+    "CORRECT_ANSWER": "A",
+    "JSONINDEX": "264",
+    "Probability": 1,
+    "versions": ["9"],
+    "klp": {
+        "9": ["17.3"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "ADM and Architectural Styles"
+},
+{
+    "QUESTION_NUMBER": "265",
+    "QUESTION_TEXT": "According to the TOGAF® Standard, what does the ADM graphic represent?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) The mandatory sequence of architecture activities.",
+        "( B ) A linear process model for developing Enterprise Architecture.",
+        "( C ) A stylized representation of essential information flows.",
+        "( D ) A schedule for executing the phases of an Architecture Project."
+    ],
+    "EXPLANATION_TEXT": "Explanation: The ADM is a logical method that groups activities to facilitate the understanding of their relationships and information flows. The ADM graphic represents essential information flows rather than the sequence in which activities are performed.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "265",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["G186 §5.2"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "ADM Iteration"
+},
+{
+    "QUESTION_NUMBER": "266",
+    "QUESTION_TEXT": "According to the TOGAF® Standard, regardless of how the ADM phases are executed, what must be observed regarding the inputs and outputs of each phase?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Mandatory inputs must be consumed and mandatory outputs must be produced.",
+        "( B ) All outputs from the previous phase must be used as inputs to the next phase.",
+        "( C ) Inputs and outputs are mandatory only when the phases are executed sequentially.",
+        "( D ) Inputs and outputs may be disregarded when the ADM is executed iteratively."
+    ],
+    "EXPLANATION_TEXT": "Explanation: Regardless of how the ADM phases are executed, the Practitioner must consume the mandatory inputs and produce the mandatory outputs. This applies to all ADM phases.",
+    "CORRECT_ANSWER": "A",
+    "JSONINDEX": "266",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["G186 §5.2"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "ADM Iteration"
+},
+{
+    "QUESTION_NUMBER": "267",
+    "QUESTION_TEXT": "An Enterprise Architecture team is conducting two Architecture Projects with different objectives. According to the TOGAF® Standard, how can the ADM be used in these projects?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Both projects must follow exactly the same sequence of ADM phases.",
+        "( B ) Each project must use an architecture development method other than the ADM.",
+        "( C ) Both projects must execute all ADM phases with the same level of detail.",
+        "( D ) Each project may use a different configuration of the ADM, depending on its purpose."
+    ],
+    "EXPLANATION_TEXT": "Explanation: The ADM is a logical and iterative method. Architecture Projects with different purposes may follow distinct paths and use different configurations of the ADM. However, every Architecture Project must be initiated, with Phase A as the starting point.",
+    "CORRECT_ANSWER": "D",
+    "JSONINDEX": "267",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["G186 §5.2"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "ADM Iteration"
+},
+{
+    "QUESTION_NUMBER": "268",
+    "QUESTION_TEXT": "According to the TOGAF® Standard, what is the benefit of executing ADM Phases B, C, and D concurrently?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Eliminate the need to perform Gap Analysis.",
+        "( B ) Manage the inter-relationships between Business Architecture, Information Systems Architecture, and Technology Architecture.",
+        "( C ) Allow each architecture domain to be developed independently.",
+        "( D ) Eliminate the need to return to previous ADM phases."
+    ],
+    "EXPLANATION_TEXT": "Explanation: The TOGAF® Standard supports the concurrent operation of multiple ADM phases. This approach is typically used to manage the inter-relationships between Business Architecture, Information Systems Architecture, and Technology Architecture, contributing to the development of an integrated architecture.",
+    "CORRECT_ANSWER": "B",
+    "JSONINDEX": "268",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S3} §2.1", "G186 §5.2.3"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "ADM Iteration"
+},
+{
+    "QUESTION_NUMBER": "269",
+    "QUESTION_TEXT": "According to the TOGAF® Standard, which of the following does NOT represent a possible form of iteration within an ADM cycle?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Operate multiple ADM phases concurrently.",
+        "( B ) Perform planned iterations covering multiple ADM phases.",
+        "( C ) Return to previous phases to update work products with new information.",
+        "( D ) Execute each phase only once, strictly following the sequence presented in the ADM graphic."
+    ],
+    "EXPLANATION_TEXT": "Explanation: According to the TOGAF® Standard, iteration within an ADM cycle allows projects to operate multiple phases concurrently, cycle between ADM phases in planned cycles covering multiple phases, and return to previous phases to update work products with new information. There is no requirement to execute each phase only once following a predefined sequence.",
+    "CORRECT_ANSWER": "D",
+    "JSONINDEX": "269",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S3} §2.1"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "ADM Iteration"
+},
+{
+    "QUESTION_NUMBER": "270",
+    "QUESTION_TEXT": "According to the TOGAF® Standard, which concept corresponds to a summary formal description of the enterprise that provides an executive-level, long-term view for direction setting?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Strategic Architecture.",
+        "( B ) Segment Architecture.",
+        "( C ) Capability Architecture.",
+        "( D ) Transition Architecture."
+    ],
+    "EXPLANATION_TEXT": "Explanation: Strategic Architecture is a summary formal description of the enterprise, providing an organizing framework for operational and change activity, and an executive-level, long-term view for direction setting.",
+    "CORRECT_ANSWER": "A",
+    "JSONINDEX": "270",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["3.74"],
+        "10": ["{S0} §4.77"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "Levels of Granularity"
+},
+{
+    "QUESTION_NUMBER": "271",
+    "QUESTION_TEXT": "According to the TOGAF® Standard, which of the following best describes a Segment Architecture?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) A summary description of the enterprise, used to establish its strategic direction.",
+        "( B ) A description of the abilities that an enterprise possesses.",
+        "( C ) A detailed, formal description of areas within an enterprise, used at the program or portfolio level.",
+        "( D ) A description of the architecture at an intermediate state between the Baseline and Target Architectures."
+    ],
+    "EXPLANATION_TEXT": "Explanation: According to the TOGAF® Standard, a Segment Architecture is a detailed, formal description of areas within an enterprise, used at the program or portfolio level to organize and align change activity.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "271",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["3.64"],
+        "10": ["{S0} §4.67"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "Levels of Granularity"
+},
+{
+    "QUESTION_NUMBER": "272",
+    "QUESTION_TEXT": "An Enterprise Architecture team is developing an architecture focused on describing the abilities that the enterprise possesses. According to the definitions in the TOGAF® Standard, what type of architecture is being developed?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Strategic Architecture.",
+        "( B ) Baseline Architecture.",
+        "( C ) Segment Architecture.",
+        "( D ) Capability Architecture."
+    ],
+    "EXPLANATION_TEXT": "Explanation: According to the TOGAF® Standard, a Capability Architecture is an architecture that describes the abilities that an enterprise possesses.",
+    "CORRECT_ANSWER": "D",
+    "JSONINDEX": "272",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S0} §4.34"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "Levels of Granularity"
+},
+{
+    "QUESTION_NUMBER": "273",
+    "QUESTION_TEXT": "Consider the following architecture needs of an organization:\n\nI. Support direction setting at an executive level.\nII. Organize and align change activity at the program or portfolio level.\nIII. Support change activity that results in capability increments.\n\nWhich architecture levels correspond to these needs, respectively?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Segment Architecture, Strategic Architecture, and Capability Architecture.",
+        "( B ) Strategic Architecture, Segment Architecture, and Capability Architecture.",
+        "( C ) Strategic Architecture, Capability Architecture, and Segment Architecture.",
+        "( D ) Capability Architecture, Segment Architecture, and Strategic Architecture."
+    ],
+    "EXPLANATION_TEXT": "Explanation: Strategic Architecture supports direction setting at an executive level. Segment Architecture supports the organization of operational and change activity at a program or portfolio level. Capability Architecture supports change activity and the development of effective architecture roadmaps realizing capability increments.",
+    "CORRECT_ANSWER": "B",
+    "JSONINDEX": "273",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S3} §3.2"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "Levels of Granularity"
+},
+{
+    "QUESTION_NUMBER": "274",
+    "QUESTION_TEXT": "According to the TOGAF® Standard, what are the three levels of granularity used to organize the Architecture Landscape?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Strategic Architecture, Segment Architecture, and Capability Architecture.",
+        "( B ) Baseline Architecture, Transition Architecture, and Target Architecture.",
+        "( C ) Business Architecture, Information Systems Architecture, and Technology Architecture.",
+        "( D ) Foundation Architectures, Common Systems Architectures, and Industry Architectures."
+    ],
+    "EXPLANATION_TEXT": "Explanation: The TOGAF® Standard identifies three levels of granularity for organizing the Architecture Landscape: Strategic Architecture, Segment Architecture, and Capability Architecture. These levels help organize the Architecture Landscape into a set of related architectures with manageable complexity.",
+    "CORRECT_ANSWER": "A",
+    "JSONINDEX": "274",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S3} §3.2"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "Levels of Granularity"
+},
+{
+    "QUESTION_NUMBER": "275",
+    "QUESTION_TEXT": "According to the TOGAF® Standard, what is the main purpose of partitioning the Enterprise Architecture?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Establish a single architecture organizing model for all enterprises.",
+        "( B ) Ensure that all architectures are developed with the same level of detail.",
+        "( C ) Simplify the development and management of the Enterprise Architecture.",
+        "( D ) Ensure that all architecture elements are developed by the same team."
+    ],
+    "EXPLANATION_TEXT": "Explanation: According to the TOGAF® Standard, partitions are used to simplify the development and management of the Enterprise Architecture. Partitioning allows different teams to work on different architecture elements concurrently, facilitates architecture re-use, and contributes to effective Architecture Governance.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "275",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S3} §4.1"]
+    },
+    "category": "4. Applying the ADM",
+    "subject": "Levels of Granularity"
+},
 ];

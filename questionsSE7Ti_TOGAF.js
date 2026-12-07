@@ -207,7 +207,7 @@ const questions = [
         "( C ) Fase E.",
         "( D ) Todas as fases do MDA."
     ],
-    "EXPLANATION_TEXT": "Explicação: O padrão TOGAF®, em seu Método de Desenvolvimento da Arquitetura (ADM, em inglês) recomenda o uso da Avaliação de Prontidão para Transformação do Negócio na Fase A (Visão da Arquitetura), quando são avaliadas as capacidades organizacionais para suportar a transformação proposta.",
+    "EXPLANATION_TEXT": "Explicação: O padrão TOGAF®, em seu Método de Desenvolvimento da Arquitetura (MDA, em inglês) recomenda o uso da Avaliação de Prontidão para Transformação do Negócio na Fase A (Visão da Arquitetura), quando são avaliadas as capacidades organizacionais para suportar a transformação proposta.",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "10",
     "Probability": 1,
@@ -315,7 +315,7 @@ const questions = [
         "( A ) Identificar riscos e oportunidades ao comparar arquiteturas linha de base e alvo.",
         "( B ) Criar o modelo de arquitetura detalhada para a organização.",
         "( C ) Definir os princípios arquiteturais para governança corporativa.",
-        "( D ) Desenvolver o roadmap de transição das arquiteturas."
+        "( D ) Desenvolver o roMDAap de transição das arquiteturas."
     ],
     "EXPLANATION_TEXT": "Explicação: O principal objetivo da Análise de Diferenças é identificar lacunas, riscos e oportunidades ao comparar a arquitetura linha de base com a arquitetura alvo, apoiando o planejamento das mudanças organizacionais.",
     "CORRECT_ANSWER": "A",
@@ -354,14 +354,14 @@ const questions = [
 
 {
     "QUESTION_NUMBER": "17",
-    "QUESTION_TEXT": "De acordo com o Padrão TOGAF®, como a Análise de Diferenças apoia o desenvolvimento do Roadmap de Implementação?",
+    "QUESTION_TEXT": "De acordo com o Padrão TOGAF®, como a Análise de Diferenças apoia o desenvolvimento do RoMDAap de Implementação?",
     "POSSIBLE_ANSWERS": [
         "( A ) Identificando as diferenças que precisam ser preenchidas antes do desenvolvimento das soluções.",
         "( B ) Determinando os critérios de aceitação para novos sistemas.",
         "( C ) Estabelecendo diretrizes para as rodadas iterativas do MDA.",
         "( D ) Mapeando as prioridades organizacionais no momento atual."
     ],
-    "EXPLANATION_TEXT": "Explicação: A Análise de Diferenças apoia o desenvolvimento do Roadmap de Implementação ao identificar as lacunas que precisam ser tratadas, ajudando a priorizar iniciativas para alcançar a arquitetura alvo.",
+    "EXPLANATION_TEXT": "Explicação: A Análise de Diferenças apoia o desenvolvimento do RoMDAap de Implementação ao identificar as lacunas que precisam ser tratadas, ajudando a priorizar iniciativas para alcançar a arquitetura alvo.",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "17",
     "Probability": 1,
@@ -517,7 +517,7 @@ const questions = [
         "( C ) O MDA é apoiado pelas Diretrizes e Técnicas de Apoio que ajudam o arquiteto a executá-lo seguindo as necessidades da organização.",
         "( D ) As Diretrizes e Técnicas de Apoio são aplicadas apenas após a conclusão do MDA."
     ],
-    "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, o MDA é apoiado por Diretrizes e Técnicas que ajudam o arquiteto a executar o método, adaptando-o às necessidades específicas da organização. Elas não substituem o MDA, mas o complementam. Lembre-se que MDA é Método de Desenvolvimento da Arquitetura, ou seja, o ADM! Na prova em português, a sigla aparecerá traduzida",
+    "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, o MDA é apoiado por Diretrizes e Técnicas que ajudam o arquiteto a executar o método, adaptando-o às necessidades específicas da organização. Elas não substituem o MDA, mas o complementam. Lembre-se que MDA é Método de Desenvolvimento da Arquitetura, ou seja, o MDA! Na prova em português, a sigla aparecerá traduzida",
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "24",
     "Probability": 1,
@@ -736,7 +736,7 @@ const questions = [
         "( C ) Fase B – Dados, Fase C – Estratégia, Fase D – Governança.",
         "( D ) Fase B – Negócio, Fase C – Sistemas de Informação, Fase D – Tecnologia."
     ],
-    "EXPLANATION_TEXT": "Explicação: A associação correta é: Fase B – Domínio de Negócio; Fase C – Domínios de Dados e Aplicativos (ATENÇÃO aqui porque o nome da Fase é Arquitetura de Sistemas de Informação, mas os domínios são Dados e Aplicativos!); Fase D – Domínio de Tecnologia. Lembre que MDA é a sigla para Método de Desenvolvimento da Arquitetura Nosso queridinho ADM em inglês!",
+    "EXPLANATION_TEXT": "Explicação: A associação correta é: Fase B – Domínio de Negócio; Fase C – Domínios de Dados e Aplicativos (ATENÇÃO aqui porque o nome da Fase é Arquitetura de Sistemas de Informação, mas os domínios são Dados e Aplicativos!); Fase D – Domínio de Tecnologia. Lembre que MDA é a sigla para Método de Desenvolvimento da Arquitetura Nosso queridinho MDA em inglês!",
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "34",
     "Probability": 1,
@@ -912,7 +912,7 @@ const questions = [
         "( C ) Fase F",
         "( D ) Fase G"
     ],
-    "EXPLANATION_TEXT": "Explicação: A Fase G (Governança da Implementação) é a etapa do MDA (não esqueça que MDA é o nosso amado ADM que em português significa Método de Desenvolvimento da Arquitetura) em que ocorre a governança da implementação, com o arquiteto acompanhando a execução para assegurar que ela siga os direcionamentos definidos anteriormente. Esse comentário fofo é para você saber que eu, Hadeliane, revisei cada questão!",
+    "EXPLANATION_TEXT": "Explicação: A Fase G (Governança da Implementação) é a etapa do MDA (não esqueça que MDA é o nosso amado MDA que em português significa Método de Desenvolvimento da Arquitetura) em que ocorre a governança da implementação, com o arquiteto acompanhando a execução para assegurar que ela siga os direcionamentos definidos anteriormente. Esse comentário fofo é para você saber que eu, Hadeliane, revisei cada questão!",
     "CORRECT_ANSWER": "D",
     "JSONINDEX": "42",
     "Probability": 1,
@@ -978,7 +978,7 @@ const questions = [
         "( C ) A integração entre projetos de software e infraestrutura.",
         "( D ) A operação contínua do processo de gestão de requisitos de arquitetura ao longo do MDA."
     ],
-    "EXPLANATION_TEXT": "Explicação: A Fase Gerenciamento de Requisitos opera o processo de gestão de requisitos ao longo de todo o MDA (Método de Desenvolvimento da Arquitetura.. quem aqui gosta do ADM!? Eu, Hadeliane, gosto! hehehe), garantindo alinhamento contínuo entre as fases e as necessidades da organização.",
+    "EXPLANATION_TEXT": "Explicação: A Fase Gerenciamento de Requisitos opera o processo de gestão de requisitos ao longo de todo o MDA (Método de Desenvolvimento da Arquitetura.. quem aqui gosta do MDA!? Eu, Hadeliane, gosto! hehehe), garantindo alinhamento contínuo entre as fases e as necessidades da organização.",
     "CORRECT_ANSWER": "D",
     "JSONINDEX": "45",
     "Probability": 1,
@@ -1022,7 +1022,7 @@ const questions = [
         "( C ) Apenas nas fases de desenvolvimento de soluções",
         "( D ) Exclusivamente na Fase A"
     ],
-    "EXPLANATION_TEXT": "Explicação: A Fase Gerenciamento de Requisitos atua ao longo de todo o MDA (Método de Desenvolvimento da Arquitetura - aluno da Hadê nunca esquece que MDA e ADM é a mesma coisa!), permitindo o acompanhamento e atualização contínua dos requisitos de Arquitetura",
+    "EXPLANATION_TEXT": "Explicação: A Fase Gerenciamento de Requisitos atua ao longo de todo o MDA (Método de Desenvolvimento da Arquitetura - aluno da Hadê nunca esquece que MDA e MDA é a mesma coisa!), permitindo o acompanhamento e atualização contínua dos requisitos de Arquitetura",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "47",
     "Probability": 1,
@@ -1155,7 +1155,7 @@ const questions = [
     "10": ["G184 §3.3"]
   },
   "category": "2. ADM",
-  "subject": "Quatro propósitos do ADM"
+  "subject": "Quatro propósitos do MDA"
 },
 {
   "QUESTION_NUMBER": "54",
@@ -1175,7 +1175,7 @@ const questions = [
     "10": ["G184 §3.3"]
   },
   "category": "2. ADM",
-  "subject": "Quatro propósitos do ADM"
+  "subject": "Quatro propósitos do MDA"
 },
 {
   "QUESTION_NUMBER": "55",
@@ -1195,7 +1195,7 @@ const questions = [
     "10": ["G186 §3.2.2"]
   },
   "category": "2. ADM",
-  "subject": "Quatro propósitos do ADM"
+  "subject": "Quatro propósitos do MDA"
 },
 {
   "QUESTION_NUMBER": "56",
@@ -1215,7 +1215,7 @@ const questions = [
     "10": ["G184 §3.3"]
   },
   "category": "2. ADM",
-  "subject": "Quatro propósitos do ADM"
+  "subject": "Quatro propósitos do MDA"
 },
 {
   "QUESTION_NUMBER": "57",
@@ -1235,7 +1235,7 @@ const questions = [
     "10": ["G186 §3.2.2"]
   },
   "category": "2. ADM",
-  "subject": "Quatro propósitos do ADM"
+  "subject": "Quatro propósitos do MDA"
 },
 {
   "QUESTION_NUMBER": "58",
@@ -1255,7 +1255,7 @@ const questions = [
     "10": ["G184 §3.3"]
   },
   "category": "2. ADM",
-  "subject": "Quatro propósitos do ADM"
+  "subject": "Quatro propósitos do MDA"
 },
 
 {
@@ -1267,7 +1267,7 @@ const questions = [
     "( C ) Garantir que todos os artefatos sejam modelados com a mesma ferramenta computacional.",
     "( D ) Criar listas de verificação para uso em auditorias de governança."
   ],
-  "EXPLANATION_TEXT": "Explicação: O Framework de Conteúdo é utilizado para estruturar as descrições de arquitetura, os produtos de trabalho e os modelos gerados durante o Método de Desenvolvimento da Arquitetura (MDA, em português, e o mais famoso ADM, em inglês).",
+  "EXPLANATION_TEXT": "Explicação: O Framework de Conteúdo é utilizado para estruturar as descrições de arquitetura, os produtos de trabalho e os modelos gerados durante o Método de Desenvolvimento da Arquitetura (MDA, em português, e o mais famoso MDA, em inglês).",
   "CORRECT_ANSWER": "A",
   "JSONINDEX": "59",
   "Probability": 1,
@@ -1330,7 +1330,7 @@ const questions = [
     "( C ) Ambos tratam dos artefatos que compõem a arquitetura, mas o Framework de Conteúdo trata apenas da Fase Preliminar.",
     "( D ) O Framework de Conteúdo contempla a estrutura da organização, enquanto o MDA define a base orçamentária."
   ],
-  "EXPLANATION_TEXT": "Explicação: O MDA (Método de Desenvolvimento da Arquitetura – ADM em inglês) descreve como a arquitetura é criada, utilizada e mantida. O Framework de Conteúdo, por sua vez, organiza e estrutura os elementos e produtos arquiteturais gerados ao longo do ADM.",
+  "EXPLANATION_TEXT": "Explicação: O MDA (Método de Desenvolvimento da Arquitetura – MDA em inglês) descreve como a arquitetura é criada, utilizada e mantida. O Framework de Conteúdo, por sua vez, organiza e estrutura os elementos e produtos arquiteturais gerados ao longo do MDA.",
   "CORRECT_ANSWER": "B",
   "JSONINDEX": "62",
   "Probability": 1,
@@ -1630,7 +1630,7 @@ const questions = [
     "( C ) Substitui o Enterprise Continuum como principal mecanismo de classificação arquitetural.",
     "( D ) Restringe o acesso aos resultados arquiteturais apenas às partes interessdas na solução proposta."
   ],
-  "EXPLANATION_TEXT": "Explicação: O Repositório de Arquitetura armazena diferentes classes de resultados arquiteturais, produzidos pelo MDA (Método de Desenvolvimento da Arquitetura - ADM), em múltiplos níveis de abstração (estratégia, segmento e capacidade). Isso facilita o entendimento, a colaboração e o alinhamento entre stakeholders e praticantes que atuam em diferentes níveis da organização, dentro do contexto fornecido pelo Enterprise Continuum.",
+  "EXPLANATION_TEXT": "Explicação: O Repositório de Arquitetura armazena diferentes classes de resultados arquiteturais, produzidos pelo MDA (Método de Desenvolvimento da Arquitetura - MDA), em múltiplos níveis de abstração (estratégia, segmento e capacidade). Isso facilita o entendimento, a colaboração e o alinhamento entre stakeholders e praticantes que atuam em diferentes níveis da organização, dentro do contexto fornecido pelo Enterprise Continuum.",
   "CORRECT_ANSWER": "B",
   "JSONINDEX": "76",
   "Probability": 1,
@@ -1652,7 +1652,7 @@ const questions = [
     "( C ) Orientar a escolha de ferramentas utilizadas na modelagem da Arquitetura",
     "( D ) Definir os papéis e responsabilidades dos envolvidos no trabalho de Arquitetura"
   ],
-  "EXPLANATION_TEXT": "Explicação: O Framework de Conteúdo define uma estrutura de categorização usada para descrever os blocos de construção e artefatos da arquitetura, organizando os produtos de trabalho gerados em cada fase do MDA (Método de Desenvolvimento da Arquitetura, nosso amigo ADM).",
+  "EXPLANATION_TEXT": "Explicação: O Framework de Conteúdo define uma estrutura de categorização usada para descrever os blocos de construção e artefatos da arquitetura, organizando os produtos de trabalho gerados em cada fase do MDA (Método de Desenvolvimento da Arquitetura, nosso amigo MDA).",
   "CORRECT_ANSWER": "B",
   "JSONINDEX": "77",
   "Probability": 1,
@@ -2237,7 +2237,7 @@ const questions = [
     "( C ) Porque os Princípios de Arquitetura exigem múltiplas soluções técnicas.",
     "( D ) Porque o MDA determina obrigatoriamente a criação de várias arquiteturas finais."
   ],
-  "EXPLANATION_TEXT": "Explicação: O Padrão TOGAF® afirma que frequentemente existe mais de uma Arquitetura Alvo possível em conformidade com a Visão, os Princípios e os Requisitos, e que uma única alternativa raramente atende a todas as preocupações das partes interessadas. Não esqueça que MDA é a tradução para o português do ADM.",
+  "EXPLANATION_TEXT": "Explicação: O Padrão TOGAF® afirma que frequentemente existe mais de uma Arquitetura Alvo possível em conformidade com a Visão, os Princípios e os Requisitos, e que uma única alternativa raramente atende a todas as preocupações das partes interessadas. Não esqueça que MDA é a tradução para o português do MDA.",
   "CORRECT_ANSWER": "B",
   "JSONINDEX": "105",
   "Probability": 1,
@@ -2297,7 +2297,7 @@ const questions = [
     "( C ) Apenas durante a definição da Arquitetura de Tecnologia.",
     "( D ) Em qualquer Fase do MDA e para qualquer nível de Arquitetura"
   ],
-  "EXPLANATION_TEXT": "Explicação: O método de Trade-offs pode ser aplicado em qualquer fase do MDA (nosso super amigo ADM!) e em qualquer nível de arquitetura, sempre que houver necessidade de avaliar alternativas e tomar decisões arquiteturais fundamentadas.",
+  "EXPLANATION_TEXT": "Explicação: O método de Trade-offs pode ser aplicado em qualquer fase do MDA (nosso super amigo MDA!) e em qualquer nível de arquitetura, sempre que houver necessidade de avaliar alternativas e tomar decisões arquiteturais fundamentadas.",
   "CORRECT_ANSWER": "D",
   "JSONINDEX": "108",
   "Probability": 1,
@@ -2376,7 +2376,7 @@ const questions = [
             "( A ) A documentação técnica e a documentação de negócio usadas em projetos de transformação.",
             "( B ) Os interesses das partes interessadas internas e externas envolvidas na governança.",
             "( C ) Conceitos e terminologia de padrões relevantes com a terminologia comumente aceita e familiar à maioria dos leitores do Padrão TOGAF®.",
-            "( D ) A arquitetura atual da empresa e a arquitetura futura definida no roadmap."
+            "( D ) A arquitetura atual da empresa e a arquitetura futura definida no roMDAap."
         ],
         "EXPLANATION_TEXT": "Explicação: O Padrão TOGAF® procura equilibrar conceitos e terminologia derivados de padrões relevantes com uma terminologia comumente aceita e familiar à maioria dos seus leitores.",
         "CORRECT_ANSWER": "C",
@@ -3080,7 +3080,7 @@ const questions = [
         "( A ) O Conteúdo Fundamental do TOGAF e os Guias da Série TOGAF.",
         "( B ) O MDA e a Biblioteca TOGAF.",
         "( C ) O Framework de Conteúdo e o Repositório de Arquitetura",
-        "( D ) As Técnicas ADM e os modelos de referência."
+        "( D ) As Técnicas MDA e os modelos de referência."
     ],
     "EXPLANATION_TEXT": "Explicação: O Padrão TOGAF® compreende o Conteúdo Fundamental do TOGAF e uma coleção de Guias da Série TOGAF, que fornecem orientação prática para sua aplicação.",
     "CORRECT_ANSWER": "A",
@@ -3119,7 +3119,7 @@ const questions = [
     "QUESTION_NUMBER": "142",
     "QUESTION_TEXT": "Qual das opções abaixo NÃO corresponde a um dos seis documentos independentes que compõem o Conteúdo Fundamental do Padrão TOGAF®?",
     "POSSIBLE_ANSWERS": [
-        "( A ) Padrão TOGAF® — Técnicas ADM.",
+        "( A ) Padrão TOGAF® — Técnicas MDA.",
         "( B ) Padrão TOGAF® — Conteúdo de Arquitetura",
         "( C ) Padrão TOGAF® — Capacidade e Governança de Arquitetura Corporativa.",
         "( D ) Padrão TOGAF® — Arquitetura de Segurança e Gerenciamento de Riscos."
@@ -5024,11 +5024,11 @@ const questions = [
     "QUESTION_TEXT": "Segundo o Padrão TOGAF®, quais são os principais objetivos da Fase B do MDA?",
     "POSSIBLE_ANSWERS": [
         "( A ) Desenvolver a Arquitetura Linha de Base de Negócio e definir os projetos de implementação necessários para alcançar os objetivos estratégicos.",
-        "( B ) Desenvolver a Arquitetura Alvo de Negócio e identificar componentes candidatos ao Roadmap de Arquitetura a partir das diferenças entre as arquiteturas Linha de Base e Alvo.",
+        "( B ) Desenvolver a Arquitetura Alvo de Negócio e identificar componentes candidatos ao RoMDAap de Arquitetura a partir das diferenças entre as arquiteturas Linha de Base e Alvo.",
         "( C ) Desenvolver a Arquitetura Linha de Base de Negócio e a Arquitetura Alvo de Negócio.",
         "( D ) Desenvolver a Arquitetura Alvo de Negócio e elaborar um plano detalhado de migração para a implementação das soluções."
     ],
-    "EXPLANATION_TEXT": "Explicação: A Fase B tem como objetivos desenvolver a Arquitetura Alvo de Negócio, descrevendo como a organização precisa operar para alcançar seus objetivos e responder aos direcionadores estratégicos definidos na Visão da Arquitetura, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas. Também deve identificar componentes candidatos ao Roadmap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Negócio.",
+    "EXPLANATION_TEXT": "Explicação: A Fase B tem como objetivos desenvolver a Arquitetura Alvo de Negócio, descrevendo como a organização precisa operar para alcançar seus objetivos e responder aos direcionadores estratégicos definidos na Visão da Arquitetura, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas. Também deve identificar componentes candidatos ao RoMDAap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Negócio.",
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "226",
     "Probability": 1,
@@ -5046,10 +5046,10 @@ const questions = [
     "POSSIBLE_ANSWERS": [
         "( A ) Definir os Blocos de Construção de Solução correspondentes à arquitetura definida.",
         "( B ) Elaborar o plano detalhado de migração dos dados entre os sistemas existentes e os novos aplicativos.",
-        "( C ) Identificar componentes candidatos ao Roadmap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Dados.",
+        "( C ) Identificar componentes candidatos ao RoMDAap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Dados.",
         "( D ) Identificar exclusivamente as diferenças entre as arquiteturas Linha de Base e Alvo de Aplicativos."
     ],
-    "EXPLANATION_TEXT": "Explicação: A atividade de Arquitetura de Dados da Fase C tem dois objetivos principais: desenvolver a Arquitetura Alvo de Dados que viabilize a Arquitetura de Negócio e a Visão da Arquitetura, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas; e identificar componentes candidatos ao Roadmap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Dados.",
+    "EXPLANATION_TEXT": "Explicação: A atividade de Arquitetura de Dados da Fase C tem dois objetivos principais: desenvolver a Arquitetura Alvo de Dados que viabilize a Arquitetura de Negócio e a Visão da Arquitetura, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas; e identificar componentes candidatos ao RoMDAap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Dados.",
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "227",
     "Probability": 1,
@@ -5070,7 +5070,7 @@ const questions = [
         "( C ) Desenvolver a Arquitetura Alvo de Tecnologia que permita implementar os componentes de aplicativos identificados.",
         "( D ) Identificar os projetos de implementação e estabelecer o cronograma detalhado de migração dos aplicativos."
     ],
-    "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Arquitetura de Aplicativos na Fase C é desenvolver a Arquitetura Alvo de Aplicativos que viabilize a Arquitetura de Negócio e a Visão da Arquitetura, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas. Outro objetivo é identificar componentes candidatos ao Roadmap de Arquitetura a partir das diferenças entre as arquiteturas Linha de Base e Alvo de Aplicativos.",
+    "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Arquitetura de Aplicativos na Fase C é desenvolver a Arquitetura Alvo de Aplicativos que viabilize a Arquitetura de Negócio e a Visão da Arquitetura, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas. Outro objetivo é identificar componentes candidatos ao RoMDAap de Arquitetura a partir das diferenças entre as arquiteturas Linha de Base e Alvo de Aplicativos.",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "228",
     "Probability": 1,
@@ -5091,7 +5091,7 @@ const questions = [
         "( C ) Estabelecer os padrões tecnológicos que deverão ser utilizados nos projetos, independentemente das demais arquiteturas.",
         "( D ) Viabilizar a Visão da Arquitetura e a entrega dos blocos de construção alvo de Negócio, Dados e Aplicativos por meio de componentes e serviços de tecnologia."
     ],
-    "EXPLANATION_TEXT": "Explicação: A Fase D tem como objetivo desenvolver a Arquitetura Alvo de Tecnologia que permita concretizar a Visão da Arquitetura e os blocos de construção alvo de Negócio, Dados e Aplicativos por meio de componentes e serviços de tecnologia, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas. Também deve identificar componentes candidatos ao Roadmap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Tecnologia.",
+    "EXPLANATION_TEXT": "Explicação: A Fase D tem como objetivo desenvolver a Arquitetura Alvo de Tecnologia que permita concretizar a Visão da Arquitetura e os blocos de construção alvo de Negócio, Dados e Aplicativos por meio de componentes e serviços de tecnologia, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas. Também deve identificar componentes candidatos ao RoMDAap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Tecnologia.",
     "CORRECT_ANSWER": "D",
     "JSONINDEX": "229",
     "Probability": 1,
@@ -5151,12 +5151,12 @@ const questions = [
     "QUESTION_NUMBER": "232",
     "QUESTION_TEXT": "Quais dos seguintes são objetivos da Fase E do MDA, segundo o Padrão TOGAF®?",
     "POSSIBLE_ANSWERS": [
-        "( A ) Definir a Arquitetura Alvo, realizar a análise de diferenças e identificar os componentes candidatos ao Roadmap de Arquitetura",
-        "( B ) Gerar a versão inicial completa do Roadmap de Arquitetura, identificar Arquiteturas de Transição, quando necessárias, e definir os Blocos de Construção de Solução (SBBs).",
+        "( A ) Definir a Arquitetura Alvo, realizar a análise de diferenças e identificar os componentes candidatos ao RoMDAap de Arquitetura",
+        "( B ) Gerar a versão inicial completa do RoMDAap de Arquitetura, identificar Arquiteturas de Transição, quando necessárias, e definir os Blocos de Construção de Solução (SBBs).",
         "( C ) Finalizar o Plano de Implementação e Migração, priorizar os projetos e confirmar o valor de negócio de cada projeto.",
         "( D ) Avaliar a conformidade da implementação, identificar desvios da arquitetura e estabelecer mecanismos de governança."
     ],
-    "EXPLANATION_TEXT": "Explicação: A Fase E tem como objetivos gerar a versão inicial completa do Roadmap de Arquitetura, determinar se uma abordagem incremental é necessária e, nesse caso, identificar Arquiteturas de Transição que proporcionem valor contínuo ao negócio, além de definir os SBBs gerais com base nos ABBs para finalizar a Arquitetura Alvo.",
+    "EXPLANATION_TEXT": "Explicação: A Fase E tem como objetivos gerar a versão inicial completa do RoMDAap de Arquitetura, determinar se uma abordagem incremental é necessária e, nesse caso, identificar Arquiteturas de Transição que proporcionem valor contínuo ao negócio, além de definir os SBBs gerais com base nos ABBs para finalizar a Arquitetura Alvo.",
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "232",
     "Probability": 1,
@@ -5170,14 +5170,14 @@ const questions = [
 },
 {
     "QUESTION_NUMBER": "233",
-    "QUESTION_TEXT": "Qual fase do MDA tem como objetivo gerar a versão inicial completa do Roadmap de Arquitetura com base nos resultados das análises de diferenças das Fases B, C e D?",
+    "QUESTION_TEXT": "Qual fase do MDA tem como objetivo gerar a versão inicial completa do RoMDAap de Arquitetura com base nos resultados das análises de diferenças das Fases B, C e D?",
     "POSSIBLE_ANSWERS": [
         "( A ) Fase F",
         "( B ) Fase A",
         "( C ) Fase G",
         "( D ) Fase E"
     ],
-    "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Fase E é gerar a versão inicial completa do Roadmap de Arquitetura, utilizando os resultados das análises de diferenças e os componentes candidatos ao Roadmap de Arquitetura identificados nas Fases B, C e D.",
+    "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Fase E é gerar a versão inicial completa do RoMDAap de Arquitetura, utilizando os resultados das análises de diferenças e os componentes candidatos ao RoMDAap de Arquitetura identificados nas Fases B, C e D.",
     "CORRECT_ANSWER": "D",
     "JSONINDEX": "233",
     "Probability": 1,
@@ -5196,7 +5196,7 @@ const questions = [
         "( A ) Identificar Arquiteturas de Transição que proporcionem valor contínuo ao negócio ao longo da implementação.",
         "( B ) Definir os Blocos de Construção de Solução (SBBs) para eliminar a necessidade de uma implementação incremental.",
         "( C ) Redefinir a Arquitetura Alvo para que possa ser implementada em uma única etapa.",
-        "( D ) Gerar Roadmaps de Arquitetura independentes para cada domínio de Arquitetura"
+        "( D ) Gerar RoMDAaps de Arquitetura independentes para cada domínio de Arquitetura"
     ],
     "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Fase E é determinar se uma abordagem incremental é necessária. Nesse caso, devem ser identificadas Arquiteturas de Transição que permitam avançar em direção à Arquitetura Alvo, proporcionando valor contínuo ao negócio.",
     "CORRECT_ANSWER": "A",
@@ -5216,7 +5216,7 @@ const questions = [
     "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual conceito corresponde à descrição formal de um estado da arquitetura em um momento arquiteturalmente significativo?",
     "POSSIBLE_ANSWERS": [
         "( A ) Visão da Arquitetura",
-        "( B ) Roadmap de Arquitetura",
+        "( B ) RoMDAap de Arquitetura",
         "( C ) Arquitetura de Transição.",
         "( D ) Panorama da Arquitetura"
     ],
@@ -5283,7 +5283,7 @@ const questions = [
         "( C ) Fase D.",
         "( D ) Fase G."
     ],
-    "EXPLANATION_TEXT": "Explicação: Na Fase E, os principais Pacotes de Trabalho (Work Package) são identificados e agrupados com base nas diferenças, soluções e dependências identificadas. Esses Pacotes de Trabalho constituem a base para a elaboração do Roadmap de Arquitetura.",
+    "EXPLANATION_TEXT": "Explicação: Na Fase E, os principais Pacotes de Trabalho (Work Package) são identificados e agrupados com base nas diferenças, soluções e dependências identificadas. Esses Pacotes de Trabalho constituem a base para a elaboração do RoMDAap de Arquitetura.",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "238",
     "Probability": 1,
@@ -5297,14 +5297,14 @@ const questions = [
 },
 {
     "QUESTION_NUMBER": "239",
-    "QUESTION_TEXT": "Durante a elaboração do Roadmap de Arquitetura, uma equipe propõe considerar apenas as diferenças entre a Arquitetura Linha de Base e a Arquitetura Alvo. Quais outros fatores devem ser considerados?",
+    "QUESTION_TEXT": "Durante a elaboração do RoMDAap de Arquitetura, uma equipe propõe considerar apenas as diferenças entre a Arquitetura Linha de Base e a Arquitetura Alvo. Quais outros fatores devem ser considerados?",
     "POSSIBLE_ANSWERS": [
         "( A ) Os princípios de arquitetura, os padrões tecnológicos, os modelos de referência e os mecanismos de governança.",
         "( B ) Os pontos de vista de arquitetura, os catálogos existentes, os modelos de dados e os serviços de negócio.",
         "( C ) Os requisitos das partes interessadas, a prontidão para transformação do negócio, as oportunidades e soluções e as restrições de implementação.",
         "( D ) Os contratos de arquitetura, as avaliações de conformidade, as requisições de mudança e os indicadores de desempenho."
     ],
-    "EXPLANATION_TEXT": "Explicação: Na Fase E, a elaboração do Roadmap de Arquitetura deve considerar não apenas as diferenças identificadas nos domínios de arquitetura, mas também os requisitos das partes interessadas, a prontidão da empresa para a transformação do negócio, as oportunidades e soluções identificadas e as restrições de implementação. O foco deve permanecer na Arquitetura Alvo, proporcionando valor incremental ao negócio.",
+    "EXPLANATION_TEXT": "Explicação: Na Fase E, a elaboração do RoMDAap de Arquitetura deve considerar não apenas as diferenças identificadas nos domínios de arquitetura, mas também os requisitos das partes interessadas, a prontidão da empresa para a transformação do negócio, as oportunidades e soluções identificadas e as restrições de implementação. O foco deve permanecer na Arquitetura Alvo, proporcionando valor incremental ao negócio.",
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "239",
     "Probability": 1,
@@ -5318,14 +5318,14 @@ const questions = [
 
 {
     "QUESTION_NUMBER": "240",
-    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual é o propósito do Roadmap de Arquitetura?",
+    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual é o propósito do RoMDAap de Arquitetura?",
     "POSSIBLE_ANSWERS": [
         "( A ) Apresentar os Pacotes de Trabalho em uma linha do tempo, mostrando a progressão da Arquitetura Linha de Base até a Arquitetura Alvo.",
         "( B ) Documentar os requisitos de arquitetura em uma estrutura organizada, estabelecendo os critérios para a implementação das soluções.",
         "( C ) Descrever os componentes da Arquitetura Alvo e seus relacionamentos, detalhando os diferentes domínios de arquitetura.",
         "( D ) Estabelecer os mecanismos de governança da implementação, definindo as responsabilidades e os critérios de conformidade."
     ],
-    "EXPLANATION_TEXT": "Explicação: O Roadmap de Arquitetura apresenta os Pacotes de Trabalho em uma linha do tempo, mostrando a progressão da Arquitetura Linha de Base até a Arquitetura Alvo e destacando o valor de negócio dos Pacotes de Trabalho em cada etapa. Também identifica as Arquiteturas de Transição necessárias como etapas intermediárias. É desenvolvido incrementalmente ao longo das Fases E e F, considerando os componentes candidatos identificados nas Fases B, C e D.",
+    "EXPLANATION_TEXT": "Explicação: O RoMDAap de Arquitetura apresenta os Pacotes de Trabalho em uma linha do tempo, mostrando a progressão da Arquitetura Linha de Base até a Arquitetura Alvo e destacando o valor de negócio dos Pacotes de Trabalho em cada etapa. Também identifica as Arquiteturas de Transição necessárias como etapas intermediárias. É desenvolvido incrementalmente ao longo das Fases E e F, considerando os componentes candidatos identificados nas Fases B, C e D.",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "240",
     "Probability": 1,
@@ -5360,14 +5360,14 @@ const questions = [
 
 {
     "QUESTION_NUMBER": "242",
-    "QUESTION_TEXT": "Qual dos seguintes é um objetivo da Fase F do ADM?",
+    "QUESTION_TEXT": "Qual dos seguintes é um objetivo da Fase F do MDA?",
     "POSSIBLE_ANSWERS": [
         "( A ) Desenvolver a Visão da Arquitetura.",
-        "( B ) Finalizar o Roadmap de Arquitetura e o Plano de Implementação e Migração.",
+        "( B ) Finalizar o RoMDAap de Arquitetura e o Plano de Implementação e Migração.",
         "( C ) Desenvolver as Arquiteturas Alvo de Negócio, Dados, Aplicação e Tecnologia.",
         "( D ) Garantir a conformidade da implementação com a Arquitetura Alvo."
     ],
-    "EXPLANATION_TEXT": "Um dos objetivos da Fase F é finalizar o Roadmap de Arquitetura e o Plano de Implementação e Migração que o suporta.",
+    "EXPLANATION_TEXT": "Um dos objetivos da Fase F é finalizar o RoMDAap de Arquitetura e o Plano de Implementação e Migração que o suporta.",
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "242",
     "Probability": 1,
@@ -5381,7 +5381,7 @@ const questions = [
 },
 {
     "QUESTION_NUMBER": "243",
-    "QUESTION_TEXT": "Considere as seguintes afirmativas sobre os objetivos da Fase F do ADM:\n\nI. Finalizar o Roadmap de Arquitetura e o Plano de Implementação e Migração.\n\nII. Garantir que o Plano de Implementação e Migração esteja coordenado com a abordagem da empresa para gerenciar e implementar mudanças em seu portfólio geral de mudanças.\n\nIII. Garantir que o valor de negócio e o custo dos pacotes de trabalho e das Arquiteturas de Transição sejam compreendidos pelas principais partes interessadas.\n\nIV. Garantir que os projetos de implementação estejam em conformidade com a Arquitetura Alvo.\n\nQuais afirmativas estão corretas?",
+    "QUESTION_TEXT": "Considere as seguintes afirmativas sobre os objetivos da Fase F do MDA:\n\nI. Finalizar o RoMDAap de Arquitetura e o Plano de Implementação e Migração.\n\nII. Garantir que o Plano de Implementação e Migração esteja coordenado com a abordagem da empresa para gerenciar e implementar mudanças em seu portfólio geral de mudanças.\n\nIII. Garantir que o valor de negócio e o custo dos pacotes de trabalho e das Arquiteturas de Transição sejam compreendidos pelas principais partes interessadas.\n\nIV. Garantir que os projetos de implementação estejam em conformidade com a Arquitetura Alvo.\n\nQuais afirmativas estão corretas?",
     "POSSIBLE_ANSWERS": [
         "( A ) Apenas I e II.",
         "( B ) Apenas II e IV.",
@@ -5402,7 +5402,7 @@ const questions = [
 },
 {
     "QUESTION_NUMBER": "244",
-    "QUESTION_TEXT": "Em qual fase do ADM um dos objetivos é garantir que o valor de negócio e o custo dos pacotes de trabalho e das Arquiteturas de Transição sejam compreendidos pelas principais partes interessadas?",
+    "QUESTION_TEXT": "Em qual fase do MDA um dos objetivos é garantir que o valor de negócio e o custo dos pacotes de trabalho e das Arquiteturas de Transição sejam compreendidos pelas principais partes interessadas?",
     "POSSIBLE_ANSWERS": [
         "( A ) Fase F.",
         "( B ) Fase E.",
@@ -5424,14 +5424,14 @@ const questions = [
 
 {
     "QUESTION_NUMBER": "245",
-    "QUESTION_TEXT": "De acordo com a abordagem da Fase F do ADM, qual das seguintes afirmativas está correta?",
+    "QUESTION_TEXT": "De acordo com a abordagem da Fase F do MDA, qual das seguintes afirmativas está correta?",
     "POSSIBLE_ANSWERS": [
         "( A ) O Plano de Implementação e Migração é desenvolvido independentemente das demais iniciativas de mudança da empresa.",
-        "( B ) O Roadmap de Arquitetura e o Plano de Implementação e Migração são desenvolvidos pela primeira vez na Fase F.",
+        "( B ) O RoMDAap de Arquitetura e o Plano de Implementação e Migração são desenvolvidos pela primeira vez na Fase F.",
         "( C ) O Plano de Implementação e Migração é elaborado em cooperação com os gerentes de projetos e de portfólio, considerando as dependências, os custos e os benefícios dos projetos de migração no contexto das demais atividades da empresa.",
         "( D ) O ciclo de desenvolvimento da arquitetura deve permanecer aberto até que todos os projetos de migração sejam concluídos."
     ],
-    "EXPLANATION_TEXT": "O foco da Fase F é a elaboração do Plano de Implementação e Migração em cooperação com os gerentes de projetos e de portfólio. As versões iniciais do Roadmap de Arquitetura e do Plano de Implementação e Migração, produzidas na Fase E, são utilizadas como base para a elaboração do plano final. As dependências, os custos e os benefícios dos projetos de migração são avaliados no contexto das demais atividades da empresa. Ao final da fase, o ciclo de desenvolvimento da arquitetura deve ser concluído e as lições aprendidas devem ser documentadas para permitir a melhoria contínua do processo.",
+    "EXPLANATION_TEXT": "O foco da Fase F é a elaboração do Plano de Implementação e Migração em cooperação com os gerentes de projetos e de portfólio. As versões iniciais do RoMDAap de Arquitetura e do Plano de Implementação e Migração, produzidas na Fase E, são utilizadas como base para a elaboração do plano final. As dependências, os custos e os benefícios dos projetos de migração são avaliados no contexto das demais atividades da empresa. Ao final da fase, o ciclo de desenvolvimento da arquitetura deve ser concluído e as lições aprendidas devem ser documentadas para permitir a melhoria contínua do processo.",
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "245",
     "Probability": 1,
@@ -5611,6 +5611,444 @@ const questions = [
     },
     "category": "2. ADM",
     "subject": "8. Fase G"
+},
+
+{
+    "QUESTION_NUMBER": "253",
+    "QUESTION_TEXT": "Qual fase do MDA tem como objetivos garantir que o ciclo de desenvolvimento da arquitetura seja mantido, que o Framework de Governança da Arquitetura seja executado e que a Capacidade de Arquitetura Corporativa atenda aos requisitos atuais?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Fase Preliminar.",
+        "( B ) Fase A.",
+        "( C ) Fase G.",
+        "( D ) Fase H."
+    ],
+    "EXPLANATION_TEXT": "Explicação: A Fase H (Gerenciamento de Mudança na Arquitetura) tem como objetivos garantir a continuidade do ciclo de desenvolvimento da arquitetura, a execução do Framework de Governança da Arquitetura e a adequação da Capacidade de Arquitetura Corporativa aos requisitos atuais.",
+    "CORRECT_ANSWER": "D",
+    "JSONINDEX": "253",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["15.1"],
+        "10": ["{S1} §12.1"]
+    },
+    "category": "2. ADM",
+    "subject": "9. Fase H"
+},
+{
+    "QUESTION_NUMBER": "254",
+    "QUESTION_TEXT": "Qual das alternativas a seguir apresenta um dos objetivos da Fase H do MDA?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Definir o escopo de uma iniciativa de arquitetura.",
+        "( B ) Garantir que a Capacidade de Arquitetura Corporativa atenda aos requisitos atuais.",
+        "( C ) Finalizar o Plano de Implementação e Migração.",
+        "( D ) Desenvolver as Arquiteturas Alvo dos quatro domínios de arquitetura."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Fase H é garantir que a Capacidade de Arquitetura Corporativa continue atendendo aos requisitos atuais da organização. Os outros dois objetivos são garantir que o ciclo de desenvolvimento da arquitetura seja mantido e que o Framework de Governança da Arquitetura seja executado.",
+    "CORRECT_ANSWER": "B",
+    "JSONINDEX": "254",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["15.1"],
+        "10": ["{S1} §12.1"]
+    },
+    "category": "2. ADM",
+    "subject": "9. Fase H"
+},
+{
+    "QUESTION_NUMBER": "255",
+    "QUESTION_TEXT": "Uma organização já estabeleceu sua Capacidade de Arquitetura Corporativa, definiu seu Framework de Governança da Arquitetura e concluiu a implementação de uma Arquitetura Alvo. Com o passar do tempo, novas necessidades de negócio surgiram e os requisitos da organização mudaram. Qual das seguintes ações é mais adequada nesse contexto?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Realizar avaliações de conformidade para garantir que os projetos de implementação estejam aderentes à Arquitetura Alvo originalmente definida.",
+        "( B ) Estabelecer a estrutura organizacional e os processos necessários para desenvolver uma Capacidade de Arquitetura Corporativa.",
+        "( C ) Assegurar a continuidade do ciclo de desenvolvimento da arquitetura e garantir que a Capacidade de Arquitetura Corporativa atenda aos requisitos atuais.",
+        "( D ) Definir uma nova Visão da Arquitetura e obter a aprovação da Declaração de Trabalho de Arquitetura."
+    ],
+    "EXPLANATION_TEXT": "Explicação: A Arquitetura Corporativa deve evoluir à medida que os requisitos da organização mudam. Nesse contexto, a Fase H tem como objetivos garantir que o ciclo de desenvolvimento da arquitetura seja mantido, que o Framework de Governança da Arquitetura seja executado e que a Capacidade de Arquitetura Corporativa atenda aos requisitos atuais. A alternativa A está relacionada à Fase G, a alternativa B à Fase Preliminar e a alternativa D à Fase A. O surgimento de novas necessidades não implica necessariamente o início de um novo ciclo do ADM.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "255",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["15.1"],
+        "10": ["{S1} §12.1"]
+    },
+    "category": "2. ADM",
+    "subject": "9. Fase H"
+},
+
+{
+    "QUESTION_NUMBER": "256",
+    "QUESTION_TEXT": "Qual dos seguintes é um dos objetivos da fase de Gerenciamento de Requisitos do ADM, segundo o Padrão TOGAF®?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Definir todos os requisitos de arquitetura antes do início da Fase A.",
+        "( B ) Priorizar os requisitos de arquitetura independentemente das partes interessadas.",
+        "( C ) Garantir que os requisitos de arquitetura relevantes estejam disponíveis para uso em cada fase à medida que ela é executada.",
+        "( D ) Consolidar os requisitos de arquitetura somente após a definição da Arquitetura Alvo."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Um dos objetivos da fase de Gerenciamento de Requisitos é garantir que os requisitos de arquitetura relevantes estejam disponíveis para uso em cada fase do ADM à medida que ela é executada. O processo de gerenciamento de requisitos é contínuo e opera ao longo do ciclo do ADM.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "256",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["16.1"],
+        "10": ["{S1} §13.1"]
+    },
+    "category": "2. ADM",
+    "subject": "Gerenciamento Requisitos"
+},
+{
+    "QUESTION_NUMBER": "257",
+    "QUESTION_TEXT": "Durante a execução da Fase D do MDA, a equipe de arquitetura identificou novos requisitos que também poderão afetar as demais arquiteturas. Segundo os objetivos da fase de Gerenciamento de Requisitos do Padrão TOGAF®, como esses requisitos devem ser tratados?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Devem ser gerenciados pela Fase D até que a Arquitetura de Tecnologia seja concluída.",
+        "( B ) Devem ser encaminhados à Fase H, responsável pelo gerenciamento de mudanças na arquitetura.",
+        "( C ) Devem ser consolidados na Fase E, juntamente com os requisitos identificados nos demais domínios.",
+        "( D ) Devem ser gerenciados pela Fase de Gerenciamento de Requisitos e disponibilizados às fases relevantes do MDA."
+    ],
+    "EXPLANATION_TEXT": "Explicação: A fase de Gerenciamento de Requisitos opera continuamente ao longo do ADM. Seus objetivos incluem gerenciar os requisitos de arquitetura identificados durante a execução de qualquer fase ou ciclo do MDA e garantir que os requisitos relevantes estejam disponíveis para uso em cada fase à medida que ela é executada.",
+    "CORRECT_ANSWER": "D",
+    "JSONINDEX": "257",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["16.1"],
+        "10": ["{S1} §13.1"]
+    },
+    "category": "2. ADM",
+    "subject": "Gerenciamento Requisitos"
+},
+
+{
+    "QUESTION_NUMBER": "258",
+    "QUESTION_TEXT": "Durante um trabalho de arquitetura, foram registradas as seguintes declarações. Qual delas representa um Requisito, segundo a definição do Padrão TOGAF®?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Reduzir os custos operacionais é uma prioridade estratégica da organização.",
+        "( B ) A Arquitetura Alvo deve permitir a recuperação dos dados em até duas horas após uma falha.",
+        "( C ) A organização deve privilegiar o compartilhamento de dados entre suas unidades de negócio.",
+        "( D ) A substituição dos sistemas legados será realizada por meio de três projetos."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, um Requisito é uma declaração de necessidade que deve ser atendida por uma determinada arquitetura ou pacote de trabalho (Work Package). A alternativa B expressa uma necessidade específica que deve ser atendida pela Arquitetura Alvo. As demais alternativas representam, respectivamente, um direcionamento estratégico, um princípio de arquitetura e uma decisão relacionada à implementação.",
+    "CORRECT_ANSWER": "B",
+    "JSONINDEX": "258",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["3.61"],
+        "10": ["{S0} §4.64"]
+    },
+    "category": "2. ADM",
+    "subject": "Gerenciamento Requisitos"
+},
+{
+    "QUESTION_NUMBER": "259",
+    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, uma declaração de necessidade que deve ser atendida por uma determinada arquitetura ou pacote de trabalho (Work Package) corresponde a qual dos seguintes conceitos?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Requisito.",
+        "( B ) Princípio de Arquitetura.",
+        "( C ) Restrição .",
+        "( D ) Capacidade."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, um Requisito (Requirement) é uma declaração de necessidade que deve ser atendida por uma determinada arquitetura ou pacote de trabalho (Work Package).",
+    "CORRECT_ANSWER": "A",
+    "JSONINDEX": "259",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["3.61"],
+        "10": ["{S0} §4.64"]
+    },
+    "category": "2. ADM",
+    "subject": "Gerenciamento Requisitos"
+},
+{
+    "QUESTION_NUMBER": "260",
+    "QUESTION_TEXT": "Durante a execução do MDA, novas informações foram coletadas, invalidando alguns aspectos da arquitetura definida nas fases anteriores. Segundo o Padrão TOGAF®, qual entregável tem como propósito identificar as mudanças necessárias nos requisitos e nas especificações da arquitetura, bem como as implicações dessas mudanças?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Especificação de Requisitos de Arquitetura.",
+        "( B ) Solicitação de Mudança.",
+        "( C ) Avaliação de Impacto dos Requisitos.",
+        "( D ) Documento de Definição de Arquitetura."
+    ],
+    "EXPLANATION_TEXT": "Explicação: A Avaliação de Impacto dos Requisitos (Requirements Impact Assessment) tem como propósito avaliar os requisitos e as especificações atuais da arquitetura para identificar as mudanças necessárias e suas implicações. A Especificação de Requisitos de Arquitetura (Architecture Requirements Specification), por sua vez, documenta os requisitos que a arquitetura deve atender. Ela poderá ser atualizada como resultado da Avaliação de Impacto dos Requisitos, mas não tem como propósito avaliar as implicações dessas mudanças.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "260",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S4} §4.2.18"]
+    },
+    "category": "2. ADM",
+    "subject": "Gerenciamento Requisitos"
+},
+
+{
+    "QUESTION_NUMBER": "261",
+    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual conceito representa uma declaração de uma diferença entre dois estados, sendo utilizado no contexto da análise entre a Arquitetura Linha de Base e a Arquitetura Alvo?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Requisito.",
+        "( B ) Restrição.",
+        "( C ) Diferença.",
+        "( D ) Arquitetura de Transição."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, uma Diferença (Gap) é uma declaração de uma diferença entre dois estados. Esse conceito é utilizado no contexto da Análise de Diferenças entre a Arquitetura Linha de Base e a Arquitetura Alvo. Um Requisito (Requirement) é uma declaração de necessidade que deve ser atendida por uma determinada arquitetura ou pacote de trabalho (Work Package). Uma Restrição (Constraint) é uma limitação ou condição que restringe as possibilidades de uma arquitetura ou de sua implementação. Uma Arquitetura de Transição (Transition Architecture) é uma descrição de um estado da arquitetura, arquiteturalmente significativo, entre a Arquitetura Linha de Base e a Arquitetura Alvo.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "261",
+    "Probability": 1,
+    "versions": ["9","10"],
+    "klp": {
+        "9": ["3.42-1"],
+        "10": ["{S0} §4.48"]
+    },
+    "category": "3. Técnicas do ADM",
+    "subject": "Análise de Diferenças"
+},
+
+{
+    "QUESTION_NUMBER": "262",
+    "QUESTION_TEXT": "Qual das seguintes afirmações está correta em relação à utilização do Padrão TOGAF® com diferentes estilos arquiteturais?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) O Padrão TOGAF® estabelece um estilo arquitetural que deve ser adotado por toda a organização.",
+        "( B ) O Padrão TOGAF® é um framework genérico, flexível e extensível, que pode ser adaptado a diferentes estilos arquiteturais.",
+        "( C ) A utilização de diferentes estilos arquiteturais exige a criação de um método de desenvolvimento de arquitetura específico.",
+        "( D ) O Panorama da Arquitetura deve ser particionado de forma a conter trabalhos desenvolvidos com o mesmo estilo arquitetural em cada partição."
+    ],
+    "EXPLANATION_TEXT": "Explicação: O Padrão TOGAF® é um framework genérico, flexível e extensível, destinado a ser utilizado em uma ampla variedade de ambientes. O Panorama da Arquitetura de uma organização pode conter trabalhos desenvolvidos em diferentes estilos arquiteturais, desde que as necessidades das partes interessadas (stakeholders) sejam adequadamente atendidas.",
+    "CORRECT_ANSWER": "B",
+    "JSONINDEX": "262",
+    "Probability": 1,
+    "versions": ["9"],
+    "klp": {
+        "9": ["17.3"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "ADM e estilos arquiteturais"
+},
+{
+    "QUESTION_NUMBER": "263",
+    "QUESTION_TEXT": "Uma organização deseja utilizar o Padrão TOGAF® para desenvolver uma arquitetura seguindo um estilo específico, por exemplo, uma Arquitetura Orientada a Serviços (SOA). Qual das seguintes abordagens é recomendada?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Adaptar os modelos, pontos de vista e ferramentas às características desse estilo arquitetural.",
+        "( B ) Substituir o MDA por um método específico para Arquitetura Orientada a Serviços.",
+        "( C ) Utilizar exclusivamente os modelos originalmente apresentados pelo Padrão TOGAF®.",
+        "( D ) Realizar mudanças significativas no framework TOGAF® para suportar esse estilo arquitetural."
+    ],
+    "EXPLANATION_TEXT": "Explicação: O Padrão TOGAF® é flexível e extensível, podendo ser utilizado com diferentes estilos arquiteturais. O tratamento das características específicas de um estilo deve ocorrer principalmente por meio da adaptação dos modelos, pontos de vista e ferramentas utilizados, sem exigir mudanças significativas no framework.",
+    "CORRECT_ANSWER": "A",
+    "JSONINDEX": "264",
+    "Probability": 1,
+    "versions": ["9"],
+    "klp": {
+        "9": ["17.3"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "ADM e estilos arquiteturais"
+},
+
+
+{
+    "QUESTION_NUMBER": "265",
+    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, o que a representação gráfica do ADM demonstra?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) A sequência obrigatória de execução das atividades de arquitetura.",
+        "( B ) Um modelo de processo linear para o desenvolvimento da Arquitetura Corporativa.",
+        "( C ) Uma representação estilizada dos fluxos essenciais de informações.",
+        "( D ) Um cronograma de execução das fases de um projeto de arquitetura."
+    ],
+    "EXPLANATION_TEXT": "Explicação: O ADM é um método lógico que agrupa atividades para facilitar a compreensão de seus relacionamentos e fluxos de informações. Sua representação gráfica demonstra os fluxos essenciais de informações, e não a sequência de execução das atividades.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "265",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["G186 §5.2"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "Iterações do ADM"
+},
+{
+    "QUESTION_NUMBER": "266",
+    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, independentemente da forma como as fases do ADM são executadas, o que deve ser observado em relação às entradas e saídas de cada fase?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) As entradas obrigatórias devem ser utilizadas e as saídas obrigatórias devem ser produzidas.",
+        "( B ) Todas as saídas da fase anterior devem ser utilizadas como entradas da fase seguinte.",
+        "( C ) As entradas e saídas são obrigatórias apenas quando as fases são executadas sequencialmente.",
+        "( D ) As entradas e saídas podem ser desconsideradas quando o ADM é executado de forma iterativa."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Independentemente da forma como as fases do ADM são executadas, o profissional de arquitetura deve utilizar as entradas obrigatórias e produzir as saídas obrigatórias. Essa orientação se aplica a todas as fases do ADM.",
+    "CORRECT_ANSWER": "A",
+    "JSONINDEX": "266",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["G186 §5.2"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "Iterações do ADM"
+},
+{
+    "QUESTION_NUMBER": "267",
+    "QUESTION_TEXT": "Uma equipe de Arquitetura Corporativa está conduzindo dois projetos de arquitetura com objetivos distintos. Segundo o Padrão TOGAF®, como o ADM pode ser utilizado nesses projetos?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Os dois projetos devem seguir exatamente a mesma sequência de fases do ADM.",
+        "( B ) Cada projeto deve utilizar um método de desenvolvimento de arquitetura diferente do ADM.",
+        "( C ) Os dois projetos devem executar todas as fases do ADM com o mesmo nível de detalhe.",
+        "( D ) Cada projeto pode utilizar uma configuração diferente do ADM, de acordo com seu propósito."
+    ],
+    "EXPLANATION_TEXT": "Explicação: O ADM é um método lógico e iterativo. Projetos de arquitetura com diferentes propósitos podem percorrer caminhos distintos e utilizar diferentes configurações do ADM. Entretanto, todo projeto de arquitetura precisa ser iniciado, sendo a Fase A o ponto de partida.",
+    "CORRECT_ANSWER": "D",
+    "JSONINDEX": "267",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["G186 §5.2"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "Iterações do ADM"
+},
+
+{
+    "QUESTION_NUMBER": "268",
+    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual é o benefício da execução simultânea das fases B, C e D do ADM?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Eliminar a necessidade de realizar a Análise de Diferenças.",
+        "( B ) Gerenciar os inter-relacionamentos entre as Arquiteturas de Negócio, de Sistemas de Informação e de Tecnologia.",
+        "( C ) Permitir que cada domínio da arquitetura seja desenvolvido de forma independente.",
+        "( D ) Eliminar a necessidade de retornar às fases anteriores do ADM."
+    ],
+    "EXPLANATION_TEXT": "Explicação: O Padrão TOGAF® permite a execução simultânea de múltiplas fases do ADM. Essa abordagem é tipicamente utilizada para gerenciar os inter-relacionamentos entre as Arquiteturas de Negócio, de Sistemas de Informação e de Tecnologia, contribuindo para o desenvolvimento de uma arquitetura integrada.",
+    "CORRECT_ANSWER": "B",
+    "JSONINDEX": "268",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S3} §2.1", "G186 §5.2.3"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "Iterações do ADM"
+},
+{
+    "QUESTION_NUMBER": "269",
+    "QUESTION_TEXT": "Qual das seguintes alternativas NÃO representa uma possibilidade de iteração dentro de um ciclo do ADM, segundo o Padrão TOGAF®?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Executar múltiplas fases do ADM simultaneamente.",
+        "( B ) Realizar iterações planejadas envolvendo várias fases do ADM.",
+        "( C ) Retornar a fases anteriores para atualizar produtos de trabalho com novas informações.",
+        "( D ) Executar cada fase uma única vez, seguindo obrigatoriamente a sequência apresentada na representação gráfica do ADM."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, as iterações dentro de um ciclo do ADM permitem a execução simultânea de múltiplas fases, a realização de iterações planejadas envolvendo várias fases e o retorno a fases anteriores para atualizar produtos de trabalho com novas informações. Não existe a obrigatoriedade de executar cada fase uma única vez, seguindo uma sequência predefinida.",
+    "CORRECT_ANSWER": "D",
+    "JSONINDEX": "269",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S3} §2.1"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "Iterações do ADM"
+},
+{
+    "QUESTION_NUMBER": "270",
+    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual conceito corresponde a uma descrição formal resumida da corporação, que fornece uma visão de longo prazo, no nível executivo, para apoiar a definição de uma direção?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Arquitetura Estratégica.",
+        "( B ) Arquitetura de Segmento.",
+        "( C ) Arquitetura de Capacidade.",
+        "( D ) Arquitetura de Transição."
+    ],
+    "EXPLANATION_TEXT": "Explicação: A Arquitetura Estratégica (Strategic Architecture) é uma descrição formal resumida da corporação, que fornece uma estrutura organizadora para atividades operacionais e de mudança, além de uma visão de longo prazo, no nível executivo, para apoiar a definição de uma direção.",
+    "CORRECT_ANSWER": "A",
+    "JSONINDEX": "270",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["3.74"],
+        "10": ["{S0} §4.77"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "Níveis de granularidade"
+},
+{
+    "QUESTION_NUMBER": "271",
+    "QUESTION_TEXT": "Qual das seguintes alternativas melhor descreve uma Arquitetura de Segmento, segundo o Padrão TOGAF®?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Uma descrição resumida da corporação, utilizada para estabelecer sua direção estratégica.",
+        "( B ) Uma descrição das habilidades que uma corporação possui.",
+        "( C ) Uma descrição detalhada e formal de áreas de uma corporação, utilizada no nível de programa ou portfólio.",
+        "( D ) Uma descrição da arquitetura em um estado intermediário entre a Linha de Base e a Arquitetura Alvo."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, uma Arquitetura de Segmento (Segment Architecture) é uma descrição detalhada e formal de áreas dentro de uma corporação, utilizada no nível de programa ou portfólio para organizar e alinhar as atividades de mudança.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "271",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["3.64"],
+        "10": ["{S0} §4.67"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "Níveis de granularidade"
+},
+{
+    "QUESTION_NUMBER": "272",
+    "QUESTION_TEXT": "Uma equipe de Arquitetura Corporativa está elaborando uma arquitetura cujo foco é descrever as habilidades que a corporação possui. Segundo as definições do Padrão TOGAF®, que tipo de arquitetura está sendo elaborado?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Arquitetura Estratégica.",
+        "( B ) Arquitetura de Linha de Base.",
+        "( C ) Arquitetura de Segmento.",
+        "( D ) Arquitetura de Capacidade."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, uma Arquitetura de Capacidade (Capability Architecture) é uma arquitetura que descreve as habilidades que uma corporação possui.",
+    "CORRECT_ANSWER": "D",
+    "JSONINDEX": "272",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S0} §4.34"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "Níveis de granularidade"
+},
+{
+    "QUESTION_NUMBER": "273",
+    "QUESTION_TEXT": "Considere as seguintes necessidades de arquitetura de uma organização:\n\nI. Apoiar a definição de uma direção no nível executivo.\nII. Organizar e alinhar atividades de mudança no nível de programa ou portfólio.\nIII. Apoiar atividades de mudança que resultem em incrementos de capacidade.\n\nQuais níveis de arquitetura correspondem, respectivamente, a essas necessidades?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Arquitetura de Segmento, Arquitetura Estratégica e Arquitetura de Capacidade.",
+        "( B ) Arquitetura Estratégica, Arquitetura de Segmento e Arquitetura de Capacidade.",
+        "( C ) Arquitetura Estratégica, Arquitetura de Capacidade e Arquitetura de Segmento.",
+        "( D ) Arquitetura de Capacidade, Arquitetura de Segmento e Arquitetura Estratégica."
+    ],
+    "EXPLANATION_TEXT": "Explicação: A Arquitetura Estratégica apoia a definição de uma direção no nível executivo. A Arquitetura de Segmento apoia a organização das atividades operacionais e de mudança no nível de programa ou portfólio. A Arquitetura de Capacidade apoia as atividades de mudança e o desenvolvimento de roteiros de arquitetura que realizem incrementos de capacidade.",
+    "CORRECT_ANSWER": "B",
+    "JSONINDEX": "273",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S3} §3.2"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "Níveis de granularidade"
+},
+{
+    "QUESTION_NUMBER": "274",
+    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, quais são os três níveis de granularidade utilizados para organizar o Panorama da Arquitetura?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Arquitetura Estratégica, Arquitetura de Segmento e Arquitetura de Capacidade.",
+        "( B ) Arquitetura de Linha de Base, Arquitetura de Transição e Arquitetura Alvo.",
+        "( C ) Arquitetura de Negócio, Arquitetura de Sistemas de Informação e Arquitetura de Tecnologia.",
+        "( D ) Arquitetura de Fundação, Arquitetura de Sistemas Comuns e Arquitetura de Indústria."
+    ],
+    "EXPLANATION_TEXT": "Explicação: O Padrão TOGAF® apresenta três níveis de granularidade para organizar o Panorama da Arquitetura (Architecture Landscape): Arquitetura Estratégica (Strategic Architecture), Arquitetura de Segmento (Segment Architecture) e Arquitetura de Capacidade (Capability Architecture). Esses níveis ajudam a organizar o Panorama da Arquitetura em um conjunto de arquiteturas relacionadas, com complexidade gerenciável.",
+    "CORRECT_ANSWER": "A",
+    "JSONINDEX": "274",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S3} §3.2"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "Níveis de granularidade"
 },
 ];
 

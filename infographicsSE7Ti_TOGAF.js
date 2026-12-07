@@ -15,4 +15,23 @@ const examInfographics = [{
   subject: "8. Fase G",
   src: "./infographics/fase-g.png",
   alt: "TOGAF — Resumo da Fase G: Governança da Implementação."
+}, {
+  category: "2. ADM",
+  subject: "9. Fase H",
+  src: "./infographics/fase-h.png",
+  alt: "TOGAF — Resumo da Fase H: Gerenciamento da Mudança na Arquitetura."
+}, {
+  category: "2. ADM",
+  subject: "Gerenciamento Requisitos",
+  src: "./infographics/gerenciamento-requisitos.png",
+  alt: "TOGAF — Resumo do Gerenciamento de Requisitos."
+}, {
+  category: "3. Técnicas do ADM",
+  subject: "Análise de Diferenças",
+  src: "./infographics/gap-analysis.png",
+  alt: "TOGAF — Resumo da técnica Análise de Diferenças (Gap Analysis)."
+}, {
+  category: "4. Aplicação do ADM",
+  src: "./infographics/aplicação-ADM.png",
+  alt: "TOGAF — Resumo da Aplicação do ADM."
 }];
