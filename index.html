@@ -65,7 +65,7 @@
     .klpCard[data-version="10"] .klpVersion { background:#f0ebfc; color:#6340a3; }
     .klpRefs { color:#344563; overflow-wrap:anywhere; line-height:1.6; }
     .explanationSection { margin-top:16px; padding-top:14px; border-top:1px solid #dce4f0; }
-    .explanationText { color:#293449; font-size:14px; line-height:1.6; }
+    .explanationText { color:#293449; font-size:14px; line-height:1.6; white-space: pre-line; }
     .hr { height: 1px; background: #eee; margin: 14px 0; }
     .small { font-size: 13px; line-height: 1.35; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; }
@@ -74,6 +74,23 @@
     @media (max-width: 700px) { .grid2 { grid-template-columns: 1fr; } }
 
     .review-item { border: 1px solid #eee; border-radius: 12px; padding: 12px; margin-bottom: 10px; background: #fff; }
+    #wrongReview { display: grid; gap: 22px; }
+    .review-item.reviewQuestion { margin: 0; padding: 22px; border: 1px solid #d6dfef; border-top: 4px solid #2f6fed; border-radius: 16px; box-shadow: 0 5px 16px rgba(30, 55, 100, .07); }
+    .reviewQuestion .reviewQuestionText { padding: 16px; border-radius: 10px; background: #f0f4fc; color: #1e3355; font-size: 16px; font-weight: 600; line-height: 1.6; overflow-wrap: anywhere; }
+    .reviewQuestionLabel { display: block; margin-bottom: 8px; color: #315b9b; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
+    .reviewStatus { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; font-size: 13px; line-height: 1.5; }
+    .reviewStatus > span { padding: 5px 10px; border-radius: 7px; background: #f0f2f7; color: #46536a; }
+    .reviewStatus > .bad { background: #fff0f0; color: #a42121; }
+    .reviewStatus > .ok { background: #eaf8ef; color: #116737; }
+    .reviewQuestion .answers { gap: 9px; }
+    .reviewQuestion label.opt { padding: 12px 14px; line-height: 1.5; }
+    .reviewQuestion .explain { margin-top: 18px; padding: 16px; }
+    @media (max-width: 600px) {
+      #wrongReview { gap: 18px; }
+      .review-item.reviewQuestion { padding: 12px; border-radius: 12px; }
+      .reviewQuestion .reviewQuestionText { padding: 12px; font-size: 15px; }
+      .reviewQuestion .explain { padding: 12px; }
+    }
     .ok { color: #0a7a2f; font-weight: 700; }
     .bad { color: #b31919; font-weight: 700; }
 
@@ -439,46 +456,56 @@ function formatKlp(q) {
       .map(item => [`${item.category.trim()}\u0000${typeof item.subject === "string" ? item.subject.trim() : ""}`, item.tip.trim()])
   );
   const tipCategoryAliasesEN = new Map([
-    ["1. Introduction", "1. Introdução"],
-    ["2. ADM", "2. ADM"],
-    ["3. ADM Techniques", "3. Técnicas do ADM"],
-    ["4. Applying the ADM", "4. Aplicação do ADM"],
-    ["6. Content", "6. Conteúdo"],
-    ["5. Governance", "5. Governança"]
+    ["1. Introduction","1. Introdução"],
+    ["2. ADM","2. ADM"],
+    ["3. ADM Techniques","3. Técnicas do ADM"],
+    ["4. Applying the ADM","4. Aplicação do ADM"],
+    ["5. Enterprise Architecture Capability and Governance","5. Governança"],
+    ["6. Architecture Content","6. Conteúdo"]
   ]);
   const tipSubjectAliasesEN = new Map([
-    ["Requirements Management", "Gerenciamento Requisitos"],
-    ["6. Phase E", "6. Fase E"],
-    ["7. Phase F", "7. Fase F"],
-    ["8. Phase G", "8. Fase G"],
-    ["9. Phase H", "9. Fase H"],
-    ["Architecture Domains", "Domínios arquiteturais"],
-    ["Architecture Framework", "Framework de arquitetura"],
-    ["Benefits of EA", "Benefícios de EA"],
-    ["Essential definitions", "Definições essenciais"],
-    ["Structure of the TOGAF Standard", "Estrutura do Padrão TOGAF"],
-    ["0. Phase Overview", "0. Visão Geral das Fases"],
-    ["1. Preliminary Phase", "1. Fase Preliminar"],
-    ["2. Phase A", "2. Fase A"],
-    ["Resumão das Fases", "Summary of the Phases"],
-    ["Principles", "Princípios"],
-    ["Readiness", "Prontidão"],
-    ["Stakeholders", "Partes Interessadas"],
-    ["Gap Analysis", "Análise de Diferenças"],
-    ["Interoperability", "Interoperabilidade"],
-    ["Risks", "Riscos"],
-    ["Architecture Landscape", "Panorama de Arquitetura"],
-    ["Content Framework", "Framework de Conteúdo"],
-    ["Deliverable and Artifact", "Entregável e Artefato"],
-    ["Building Blocks", "Blocos de Construção"],
-    ["Architecture Repository", "Repositório de Arquitetura"],
-    ["Metamodel", "Metamodelo"],
-    ["Views and Viewpoints", "Visões e Pontos de Vista"],
-    ["Architecture Board", "Comitê"],
-    ["Compliance", "Conformidade"],
-    ["Contract", "Contrato"],
-    ["EA Governance", "Governança de EA"],
-    ["Establishing EA Capability", "Estabelecer Capacidade de EA"]
+    ["Architecture Principles","Princípios"],
+    ["Business Transformation Readiness Assessment","Prontidão"],
+    ["Stakeholder Management","Partes Interessadas"],
+    ["Gap Analysis","Análise de Diferenças"],
+    ["Interoperability Requirements","Interoperabilidade"],
+    ["Architecture Framework","Framework de arquitetura"],
+    ["Structure of the TOGAF Standard","Estrutura do Padrão TOGAF"],
+    ["0. ADM Phases Overview","0. Visão Geral das Fases"],
+    ["Architecture Landscape","Panorama de Arquitetura"],
+    ["Four Purposes of the ADM","Quatro propósitos do ADM"],
+    ["Architecture Content Framework","Framework de Conteúdo"],
+    ["1. Preliminary Phase","1. Fase Preliminar"],
+    ["Deliverables and Artifacts","Entregável e Artefato"],
+    ["Building Blocks","Blocos de Construção"],
+    ["Architecture Repository","Repositório de Arquitetura"],
+    ["Architecture Metamodel","Metamodelo"],
+    ["Architecture Views and Viewpoints","Visões e Pontos de Vista"],
+    ["Enterprise Continuum","Continuum"],
+    ["Risk Management","Riscos"],
+    ["Architecture Trade-Off Analysis","Trade-offs"],
+    ["Essential Definitions","Definições essenciais"],
+    ["Benefits of Enterprise Architecture","Benefícios de EA"],
+    ["Architecture Domains","Domínios arquiteturais"],
+    ["Establishing an Architecture Capability","Estabelecer Capacidade de EA"],
+    ["Architecture Governance","Governança de EA"],
+    ["Architecture Board","Comitê"],
+    ["Architecture Contracts","Contrato"],
+    ["Architecture Compliance","Conformidade"],
+    ["Summary of the ADM Phases","Resumão das Fases"],
+    ["2. Phase A","2. Fase A"],
+    ["3. Phase B","3. Fase B"],
+    ["4. Phase C","4. Fase C"],
+    ["5. Phase D","5. Fase D"],
+    ["6. Phase E","6. Fase E"],
+    ["7. Phase F","7. Fase F"],
+    ["8. Phase G","8. Fase G"],
+    ["9. Phase H","9. Fase H"],
+    ["Requirements Management","Gerenciamento Requisitos"],
+    ["ADM and Architecture Styles","ADM e estilos arquiteturais"],
+    ["Applying Iteration to the ADM","Iterações do ADM"],
+    ["Levels of Granularity","Níveis de granularidade"],
+    ["ADM Overview","Noções gerais do ADM"]
   ]);
 
   // UI
@@ -1152,15 +1179,15 @@ function formatKlp(q) {
       const chosenTxt = chosen ? chosen : (lang === "en" ? "blank" : "em branco");
 
       const box = document.createElement("div");
-      box.className = "review-item";
+      box.className = "review-item reviewQuestion";
 
       const title = document.createElement("div");
       title.className = "reviewQuestionText";
-      title.innerHTML = `<b>${t("qLabel")}:</b> ${q.QUESTION_TEXT ?? ""}`;
+      title.innerHTML = `<span class="reviewQuestionLabel">${t("qLabel")}</span>${q.QUESTION_TEXT ?? ""}`;
 
       const status = document.createElement("div");
-      status.className = "small";
-      status.innerHTML = `<span class="bad">${lang === "en" ? "Wrong" : "Errado"}</span> | ${lang === "en" ? "Your answer" : "Sua resposta"}: <b>${chosenTxt}</b> | ${lang === "en" ? "Correct" : "Correta"}: <b>${correct}</b>`;
+      status.className = "reviewStatus";
+      status.innerHTML = `<span class="bad">${lang === "en" ? "Wrong" : "Errado"}</span><span>${lang === "en" ? "Your answer" : "Sua resposta"}: <b>${chosenTxt}</b></span><span class="ok">${lang === "en" ? "Correct" : "Correta"}: <b>${correct}</b></span>`;
 
       const optsWrap = document.createElement("div");
       optsWrap.className = "answers";

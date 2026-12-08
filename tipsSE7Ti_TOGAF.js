@@ -173,5 +173,9 @@ const examTips = [
     "category": "4. Aplicação do ADM",
     "subject": "Níveis de granularidade",
     "tip": "Aqui você encontra questões sobre os três níveis de granularidade do Panorama da Arquitetura: Estratégica, de Segmento e de Capacidade.\n\nAs definições são importantes para a prova!\n\nCuidado para não confundir níveis de granularidade com domínios da arquitetura. O TOGAF® gosta de classificar as coisas e a prova gosta de saber se você não misturou as classificações."
+  },
+  {
+    "category": "4. Aplicação do ADM",
+    "tip": "Apenas 4 das 40 questões da prova são sobre a Aplicação do ADM, segundo o plano de exame da certificação TOGAF Enterprise Architecture Part 1 (Foundation).\n\nE eu apostaria que boa parte delas está relacionada à natureza iterativa do ADM e ao fato de seu desenho ser uma representação estilizada dos fluxos de informação, e não de uma sequência de atividades.\n\nOu seja, tá fácil! Mas vamos estudar para garantir... 😉"
   }
 ];

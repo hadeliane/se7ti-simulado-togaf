@@ -18,7 +18,7 @@ const questions_en = [
         "10": ["G184 §4.3.3"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Principles"
+    "subject": "Architecture Principles"
 },
 
 {
@@ -40,7 +40,7 @@ const questions_en = [
         "10": ["{S2} §2.3"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Principles"
+    "subject": "Architecture Principles"
 },
 
 {
@@ -62,7 +62,7 @@ const questions_en = [
         "10": ["{S2} §2.4"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Principles"
+    "subject": "Architecture Principles"
 },
 
 {
@@ -84,7 +84,7 @@ const questions_en = [
         "10": ["{S2} §2.4.1"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Principles"
+    "subject": "Architecture Principles"
 },
 
 {
@@ -106,7 +106,7 @@ const questions_en = [
         "10": ["{S4} §4.2.4"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Principles"
+    "subject": "Architecture Principles"
 },
 
 {
@@ -128,7 +128,7 @@ const questions_en = [
         "10": ["{S2} §2.3"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Principles"
+    "subject": "Architecture Principles"
 },
 
 {
@@ -150,7 +150,7 @@ const questions_en = [
         "10": ["{S2} §2.4.1"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Principles"
+    "subject": "Architecture Principles"
 },
 
 {
@@ -172,7 +172,7 @@ const questions_en = [
         "10": ["{S2} §2.3"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Principles"
+    "subject": "Architecture Principles"
 },
 
 {
@@ -194,7 +194,7 @@ const questions_en = [
         "10": ["{S2} §8.1"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Readiness"
+    "subject": "Business Transformation Readiness Assessment"
 },
 
 {
@@ -216,7 +216,7 @@ const questions_en = [
         "10": ["{S2} §8.1"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Readiness"
+    "subject": "Business Transformation Readiness Assessment"
 },
 
 {
@@ -238,7 +238,7 @@ const questions_en = [
         "10": ["{S2} §8.1"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Readiness"
+    "subject": "Business Transformation Readiness Assessment"
 },
 
 {
@@ -260,7 +260,7 @@ const questions_en = [
         "10": ["{S2} §8.1"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Readiness"
+    "subject": "Business Transformation Readiness Assessment"
 },
 
 {
@@ -282,7 +282,7 @@ const questions_en = [
         "10": ["{S2} §8.1"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Readiness"
+    "subject": "Business Transformation Readiness Assessment"
 },
 
 {
@@ -304,7 +304,7 @@ const questions_en = [
         "10": ["{S0} §4.75"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Stakeholders"
+    "subject": "Stakeholder Management"
 },
 
 
@@ -394,7 +394,7 @@ const questions_en = [
         "10": ["{S0} §3.9"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Interoperability"
+    "subject": "Interoperability Requirements"
 },
 
 {
@@ -416,7 +416,7 @@ const questions_en = [
         "10": ["{S0} §3.9"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Interoperability"
+    "subject": "Interoperability Requirements"
 },
 
 {
@@ -438,7 +438,7 @@ const questions_en = [
         "10": ["{S0} §3.9"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Interoperability"
+    "subject": "Interoperability Requirements"
 },
 
 
@@ -616,7 +616,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 
 {
@@ -638,7 +638,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 
 {
@@ -660,7 +660,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 
 
@@ -683,7 +683,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 
 {
@@ -705,7 +705,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 
 {
@@ -727,7 +727,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 
 {
@@ -749,7 +749,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 
 {
@@ -771,7 +771,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 
 
@@ -794,7 +794,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 
 {
@@ -816,7 +816,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 
 {
@@ -838,7 +838,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 
 {
@@ -860,7 +860,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 
 {
@@ -882,7 +882,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 {
   "QUESTION_NUMBER": "41",
@@ -903,7 +903,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 {
   "QUESTION_NUMBER": "42",
@@ -924,7 +924,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 {
   "QUESTION_NUMBER": "43",
@@ -945,7 +945,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 {
   "QUESTION_NUMBER": "44",
@@ -966,7 +966,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 {
   "QUESTION_NUMBER": "45",
@@ -987,7 +987,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 {
   "QUESTION_NUMBER": "46",
@@ -1008,7 +1008,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 {
   "QUESTION_NUMBER": "47",
@@ -1029,7 +1029,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 {
   "QUESTION_NUMBER": "48",
@@ -1050,7 +1050,7 @@ const questions_en = [
         "10": ["{S0} §3.4"]
     },
     "category": "2. ADM",
-    "subject": "0. Phase Overview"
+    "subject": "0. ADM Phases Overview"
 },
 {
   "QUESTION_NUMBER": "49",
@@ -1069,7 +1069,7 @@ const questions_en = [
   "klp": {
     "10": ["{S0} §4.15"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Architecture Landscape"
 },
 {
@@ -1089,7 +1089,7 @@ const questions_en = [
   "klp": {
     "10": ["{S0} §4.15"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Architecture Landscape"
 },
 {
@@ -1109,7 +1109,7 @@ const questions_en = [
   "klp": {
     "10": ["{S0} §4.15"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Architecture Landscape"
 },
 {
@@ -1129,7 +1129,7 @@ const questions_en = [
   "klp": {
     "10": ["{S0} §4.15"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Architecture Landscape"
 },
 
@@ -1273,8 +1273,8 @@ const questions_en = [
     "9": ["29.1"],
     "10": ["{S0} §3.12"]
   },
-  "category": "6. Content",
-  "subject": "Content Framework"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Content Framework"
 },
 {
   "QUESTION_NUMBER": "60",
@@ -1315,8 +1315,8 @@ const questions_en = [
     "9": ["29.1"],
     "10": ["{S0} §3.12"]
   },
-  "category": "6. Content",
-  "subject": "Content Framework"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Content Framework"
 },
 {
   "QUESTION_NUMBER": "62",
@@ -1336,8 +1336,8 @@ const questions_en = [
     "9": ["29.3"],
     "10": ["{S0} §3.12"]
   },
-  "category": "6. Content",
-  "subject": "Content Framework"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Content Framework"
 },
 {
   "QUESTION_NUMBER": "63",
@@ -1357,8 +1357,8 @@ const questions_en = [
     "9": ["2.5", "29.1"],
     "10": ["{S0} §4.40"]
   },
-  "category": "6. Content",
-  "subject": "Deliverable and Artifact"
+  "category": "6. Architecture Content",
+  "subject": "Deliverables and Artifacts"
 },
 {
   "QUESTION_NUMBER": "64",
@@ -1378,8 +1378,8 @@ const questions_en = [
     "9": ["2.5", "29.1"],
     "10": ["{S0} §4.23"]
   },
-  "category": "6. Content",
-  "subject": "Deliverable and Artifact"
+  "category": "6. Architecture Content",
+  "subject": "Deliverables and Artifacts"
 },
 {
   "QUESTION_NUMBER": "65",
@@ -1399,8 +1399,8 @@ const questions_en = [
     "9": ["2.5", "29.1"],
     "10": ["{S0} §4.40", "{S0} §4.23"]
   },
-  "category": "6. Content",
-  "subject": "Deliverable and Artifact"
+  "category": "6. Architecture Content",
+  "subject": "Deliverables and Artifacts"
 },
 {
   "QUESTION_NUMBER": "66",
@@ -1420,7 +1420,7 @@ const questions_en = [
     "9": ["2.5", "29.1"],
     "10": ["{S4} §5.2.2"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Building Blocks"
 },
 {
@@ -1441,7 +1441,7 @@ const questions_en = [
     "9": ["2.5", "29.1"],
     "10": ["{S4} §5.2.2"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Building Blocks"
 },
 {
@@ -1462,7 +1462,7 @@ const questions_en = [
     "9": ["33.2"],
     "10": ["{S4} §5.2.2"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Building Blocks"
 },
 {
@@ -1483,7 +1483,7 @@ const questions_en = [
     "9": ["33.2"],
     "10": ["{S4} §5.2.2"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Building Blocks"
 },
 {
@@ -1504,7 +1504,7 @@ const questions_en = [
     "9": ["2.5", "29.1"],
     "10": ["{S4} §5.2.2"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Building Blocks"
 },
 {
@@ -1525,7 +1525,7 @@ const questions_en = [
     "9": ["2.7"],
     "10": ["{S0} §3.11"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Architecture Repository"
 },
 {
@@ -1546,7 +1546,7 @@ const questions_en = [
     "9": ["2.7"],
     "10": ["{S0} §3.11"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Architecture Repository"
 },
 {
@@ -1567,7 +1567,7 @@ const questions_en = [
     "9": ["2.7"],
     "10": ["{S0} §3.11"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Architecture Repository"
 },
 {
@@ -1588,7 +1588,7 @@ const questions_en = [
     "9": ["2.7"],
     "10": ["{S0} §3.11"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Architecture Repository"
 },
 {
@@ -1609,7 +1609,7 @@ const questions_en = [
     "9": ["2.7"],
     "10": ["{S0} §3.11"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Architecture Repository"
 },
 {
@@ -1630,7 +1630,7 @@ const questions_en = [
     "9": ["2.7"],
     "10": ["{S0} §3.11"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Architecture Repository"
 },
 {
@@ -1650,8 +1650,8 @@ const questions_en = [
   "klp": {
     "10": ["{S0} §3.11.2"]
   },
-  "category": "6. Content",
-  "subject": "Content Framework"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Content Framework"
 },
 {
   "QUESTION_NUMBER": "78",
@@ -1670,8 +1670,8 @@ const questions_en = [
   "klp": {
     "10": ["{S0} §3.12.3"]
   },
-  "category": "6. Content",
-  "subject": "Metamodel"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Metamodel"
 },
 {
   "QUESTION_NUMBER": "79",
@@ -1690,8 +1690,8 @@ const questions_en = [
   "klp": {
     "10": ["{S0} §3.12.3"]
   },
-  "category": "6. Content",
-  "subject": "Metamodel"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Metamodel"
 },
 {
   "QUESTION_NUMBER": "80",
@@ -1710,8 +1710,8 @@ const questions_en = [
   "klp": {
     "10": ["{S0} §3.12.3"]
   },
-  "category": "6. Content",
-  "subject": "Metamodel"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Metamodel"
 },
 {
   "QUESTION_NUMBER": "81",
@@ -1730,8 +1730,8 @@ const questions_en = [
   "klp": {
     "10": ["G184 §8.3"]
   },
-  "category": "6. Content",
-  "subject": "Metamodel"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Metamodel"
 },
 {
   "QUESTION_NUMBER": "82",
@@ -1750,8 +1750,8 @@ const questions_en = [
   "klp": {
     "10": ["G184 §8.3"]
   },
-  "category": "6. Content",
-  "subject": "Metamodel"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Metamodel"
 },
 {
   "QUESTION_NUMBER": "83",
@@ -1770,7 +1770,7 @@ const questions_en = [
   "klp": {
     "10": ["G184 §8.3"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Architecture Repository"
 },
 {
@@ -1790,8 +1790,8 @@ const questions_en = [
   "klp": {
     "10": ["G184 §8.3"]
   },
-  "category": "6. Content",
-  "subject": "Metamodel"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Metamodel"
 },
 {
   "QUESTION_NUMBER": "85",
@@ -1810,8 +1810,8 @@ const questions_en = [
   "klp": {
     "10": ["G184 §8.3"]
   },
-  "category": "6. Content",
-  "subject": "Metamodel"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Metamodel"
 },
 {
   "QUESTION_NUMBER": "86",
@@ -1830,8 +1830,8 @@ const questions_en = [
   "klp": {
     "10": ["G184 §8.3"]
   },
-  "category": "6. Content",
-  "subject": "Metamodel"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Metamodel"
 },
 {
   "QUESTION_NUMBER": "87",
@@ -1851,8 +1851,8 @@ const questions_en = [
     "9": ["31.1"],
     "10": ["{S4} §3.1"]
   },
-  "category": "6. Content",
-  "subject": "Views and Viewpoints"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Views and Viewpoints"
 },
 
 {
@@ -1873,8 +1873,8 @@ const questions_en = [
     "9": ["3.1"],
     "10": ["{S4} §3.1"]
   },
-  "category": "6. Content",
-  "subject": "Views and Viewpoints"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Views and Viewpoints"
 },
 
 {
@@ -1895,8 +1895,8 @@ const questions_en = [
     "9": ["3.1"],
     "10": ["{S4} §3.1"]
   },
-  "category": "6. Content",
-  "subject": "Views and Viewpoints"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Views and Viewpoints"
 },
 
 {
@@ -1916,7 +1916,7 @@ const questions_en = [
   "klp": {
     "10": ["G186 §5.1"]
   },
-  "category": "6. Content",
+  "category": "6. Architecture Content",
   "subject": "Architecture Repository"
 },
 
@@ -1938,8 +1938,8 @@ const questions_en = [
     "9": ["31.2"],
     "10": ["{S4} §3.2"]
   },
-  "category": "6. Content",
-  "subject": "Views and Viewpoints"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Views and Viewpoints"
 },
 
 {
@@ -1960,8 +1960,8 @@ const questions_en = [
     "9": ["31.2"],
     "10": ["{S4} §3.2"]
   },
-  "category": "6. Content",
-  "subject": "Views and Viewpoints"
+  "category": "6. Architecture Content",
+  "subject": "Architecture Views and Viewpoints"
 },
 
 
@@ -1983,8 +1983,8 @@ const questions_en = [
     "9": ["35.1"],
     "10": ["{S0} §3.10"]
   },
-  "category": "6. Content",
-  "subject": "Continuum"
+  "category": "6. Architecture Content",
+  "subject": "Enterprise Continuum"
 },
 {
   "QUESTION_NUMBER": "94",
@@ -2004,8 +2004,8 @@ const questions_en = [
     "9": ["35.2"],
     "10": ["{S4} §6.2"]
   },
-  "category": "6. Content",
-  "subject": "Continuum"
+  "category": "6. Architecture Content",
+  "subject": "Enterprise Continuum"
 },
 {
   "QUESTION_NUMBER": "95",
@@ -2025,8 +2025,8 @@ const questions_en = [
     "9": ["35.2"],
     "10": ["{S4} §6.2"]
   },
-  "category": "6. Content",
-  "subject": "Continuum"
+  "category": "6. Architecture Content",
+  "subject": "Enterprise Continuum"
 },
 {
   "QUESTION_NUMBER": "96",
@@ -2046,8 +2046,8 @@ const questions_en = [
     "9": ["35.2"],
     "10": ["{S4} §6.2"]
   },
-  "category": "6. Content",
-  "subject": "Continuum"
+  "category": "6. Architecture Content",
+  "subject": "Enterprise Continuum"
 },
 {
   "QUESTION_NUMBER": "97",
@@ -2068,7 +2068,7 @@ const questions_en = [
     "10": ["G152 §3.1.1"]
   },
   "category": "3. ADM Techniques",
-  "subject": "Risks"
+  "subject": "Risk Management"
 },
 {
   "QUESTION_NUMBER": "98",
@@ -2088,7 +2088,7 @@ const questions_en = [
     "10": ["{S2} §9.1"]
   },
   "category": "3. ADM Techniques",
-  "subject": "Risks"
+  "subject": "Risk Management"
 },
 {
   "QUESTION_NUMBER": "99",
@@ -2109,7 +2109,7 @@ const questions_en = [
     "10": ["{S2} §9.1"]
   },
   "category": "3. ADM Techniques",
-  "subject": "Risks"
+  "subject": "Risk Management"
 },
 {
   "QUESTION_NUMBER": "100",
@@ -2130,7 +2130,7 @@ const questions_en = [
     "10": ["{S2} §9.1"]
   },
   "category": "3. ADM Techniques",
-  "subject": "Risks"
+  "subject": "Risk Management"
 },
 {
   "QUESTION_NUMBER": "101",
@@ -2150,7 +2150,7 @@ const questions_en = [
     "10": ["{S2} §9.1"]
   },
   "category": "3. ADM Techniques",
-  "subject": "Risks"
+  "subject": "Risk Management"
 },
 {
   "QUESTION_NUMBER": "102",
@@ -2170,7 +2170,7 @@ const questions_en = [
     "10": ["G152 §3.1.1"]
   },
   "category": "3. ADM Techniques",
-  "subject": "Risks"
+  "subject": "Risk Management"
 },
 {
   "QUESTION_NUMBER": "103",
@@ -2190,7 +2190,7 @@ const questions_en = [
     "10": ["G152 §3.1.1"]
   },
   "category": "3. ADM Techniques",
-  "subject": "Risks"
+  "subject": "Risk Management"
 },
 {
   "QUESTION_NUMBER": "104",
@@ -2210,8 +2210,8 @@ const questions_en = [
     "9": ["35.2"],
     "10": ["{S4} §6.2"]
   },
-  "category": "6. Content",
-  "subject": "Continuum"
+  "category": "6. Architecture Content",
+  "subject": "Enterprise Continuum"
 },
 
 {
@@ -2232,7 +2232,7 @@ const questions_en = [
     "10": ["{S1} §1.6"]
   },
   "category": "3. ADM Techniques",
-  "subject": "Trade-offs"
+  "subject": "Architecture Trade-Off Analysis"
 },
 {
   "QUESTION_NUMBER": "106",
@@ -2252,7 +2252,7 @@ const questions_en = [
     "10": ["{S1} §1.6"]
   },
   "category": "3. ADM Techniques",
-  "subject": "Trade-offs"
+  "subject": "Architecture Trade-Off Analysis"
 },
 {
   "QUESTION_NUMBER": "107",
@@ -2272,7 +2272,7 @@ const questions_en = [
     "10": ["{S1} §1.6.1"]
   },
   "category": "3. ADM Techniques",
-  "subject": "Trade-offs"
+  "subject": "Architecture Trade-Off Analysis"
 },
 {
   "QUESTION_NUMBER": "108",
@@ -2292,7 +2292,7 @@ const questions_en = [
     "10": ["{S1} §1.6.1"]
   },
   "category": "3. ADM Techniques",
-  "subject": "Trade-offs"
+  "subject": "Architecture Trade-Off Analysis"
 },
 
     {
@@ -2313,7 +2313,7 @@ const questions_en = [
             "9": ["2.2"]
         },
         "category": "1. Introduction",
-        "subject": "Essential definitions"
+        "subject": "Essential Definitions"
     },
     {
         "QUESTION_NUMBER": "110",
@@ -2333,7 +2333,7 @@ const questions_en = [
             "9": ["3.7"]
         },
         "category": "1. Introduction",
-        "subject": "Essential definitions"
+        "subject": "Essential Definitions"
     },
     {
         "QUESTION_NUMBER": "111",
@@ -2353,7 +2353,7 @@ const questions_en = [
             "9": ["3.7"]
         },
         "category": "1. Introduction",
-        "subject": "Essential definitions"
+        "subject": "Essential Definitions"
     },
     {
         "QUESTION_NUMBER": "112",
@@ -2373,7 +2373,7 @@ const questions_en = [
             "9": ["3.7"]
         },
         "category": "1. Introduction",
-        "subject": "Essential definitions"
+        "subject": "Essential Definitions"
     },
 
     {
@@ -2395,7 +2395,7 @@ const questions_en = [
             "10": ["{S0} §1.1"]
         },
         "category": "1. Introduction",
-        "subject": "Essential definitions"
+        "subject": "Essential Definitions"
     },
     {
         "QUESTION_NUMBER": "114",
@@ -2415,7 +2415,7 @@ const questions_en = [
             "10": ["G20F §1.2"]
         },
         "category": "1. Introduction",
-        "subject": "Essential definitions"
+        "subject": "Essential Definitions"
     },
     {
         "QUESTION_NUMBER": "115",
@@ -2436,7 +2436,7 @@ const questions_en = [
             "10": ["{S0} §1.1"]
         },
         "category": "1. Introduction",
-        "subject": "Essential definitions"
+        "subject": "Essential Definitions"
     },
     {
         "QUESTION_NUMBER": "116",
@@ -2456,7 +2456,7 @@ const questions_en = [
             "10": ["G186 §3.1"]
         },
         "category": "1. Introduction",
-        "subject": "Essential definitions"
+        "subject": "Essential Definitions"
     },
     {
         "QUESTION_NUMBER": "117",
@@ -2476,7 +2476,7 @@ const questions_en = [
             "10": ["G20F §1.2"]
         },
         "category": "1. Introduction",
-        "subject": "Essential definitions"
+        "subject": "Essential Definitions"
     },
 
     {
@@ -2599,7 +2599,7 @@ const questions_en = [
         "10": ["{S0} §4.75"]
     },
     "category": "3. ADM Techniques",
-    "subject": "Stakeholders"
+    "subject": "Stakeholder Management"
 },
 
 {
@@ -2631,7 +2631,7 @@ const questions_en = [
 
     "category": "1. Introduction",
 
-    "subject": "Benefits of EA"
+    "subject": "Benefits of Enterprise Architecture"
 },
 
 {
@@ -2663,7 +2663,7 @@ const questions_en = [
 
     "category": "1. Introduction",
 
-    "subject": "Benefits of EA"
+    "subject": "Benefits of Enterprise Architecture"
 },
 
 {
@@ -2695,7 +2695,7 @@ const questions_en = [
 
     "category": "1. Introduction",
 
-    "subject": "Benefits of EA"
+    "subject": "Benefits of Enterprise Architecture"
 },
 
 {
@@ -2727,7 +2727,7 @@ const questions_en = [
 
     "category": "1. Introduction",
 
-    "subject": "Benefits of EA"
+    "subject": "Benefits of Enterprise Architecture"
 },
 
 {
@@ -2759,7 +2759,7 @@ const questions_en = [
 
     "category": "1. Introduction",
 
-    "subject": "Benefits of EA"
+    "subject": "Benefits of Enterprise Architecture"
 },
 
 {
@@ -2791,7 +2791,7 @@ const questions_en = [
 
     "category": "1. Introduction",
 
-    "subject": "Benefits of EA"
+    "subject": "Benefits of Enterprise Architecture"
 },
 
 {
@@ -3192,9 +3192,9 @@ const questions_en = [
         "10": ["{S0} §3.13"]
     },
 
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
 
-    "subject": "Establishing EA Capability"
+    "subject": "Establishing an Architecture Capability"
 },
 
 {
@@ -3224,9 +3224,9 @@ const questions_en = [
         "10": ["{S0} §3.14"]
     },
 
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
 
-    "subject": "Establishing EA Capability"
+    "subject": "Establishing an Architecture Capability"
 },
 
 {
@@ -3256,9 +3256,9 @@ const questions_en = [
         "10": ["{S0} §3.14"]
     },
 
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
 
-    "subject": "Establishing EA Capability"
+    "subject": "Establishing an Architecture Capability"
 },
 
 {
@@ -3288,9 +3288,9 @@ const questions_en = [
         "10": ["{S0} §3.13"]
     },
 
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
 
-    "subject": "Establishing EA Capability"
+    "subject": "Establishing an Architecture Capability"
 },
 
 {
@@ -3320,9 +3320,9 @@ const questions_en = [
         "10": ["G184 §13.1"]
     },
 
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
 
-    "subject": "Establishing EA Capability"
+    "subject": "Establishing an Architecture Capability"
 },
 
 {
@@ -3352,9 +3352,9 @@ const questions_en = [
         "10": ["G184 §13.1"]
     },
 
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
 
-    "subject": "Establishing EA Capability"
+    "subject": "Establishing an Architecture Capability"
 },
 
 {
@@ -3384,9 +3384,9 @@ const questions_en = [
         "10": ["G184 §13.1"]
     },
 
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
 
-    "subject": "Establishing EA Capability"
+    "subject": "Establishing an Architecture Capability"
 },
 
 {
@@ -3416,9 +3416,9 @@ const questions_en = [
         "10": ["{S0} §3.13"]
     },
 
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
 
-    "subject": "Establishing EA Capability"
+    "subject": "Establishing an Architecture Capability"
 },
 
 
@@ -3440,8 +3440,8 @@ const questions_en = [
         "9": ["44.1"],
         "10": ["{S5} §3.1.1"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 {
@@ -3462,8 +3462,8 @@ const questions_en = [
         "9": ["44.1"],
         "10": ["{S5} §3.1.1"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 {
@@ -3484,8 +3484,8 @@ const questions_en = [
         "9": ["44.1"],
         "10": ["G184 §6.1.1"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 {
@@ -3505,8 +3505,8 @@ const questions_en = [
     "klp": {
         "10": ["G186 §15.1.1"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 {
@@ -3526,8 +3526,8 @@ const questions_en = [
     "klp": {
         "10": ["G186 §15.1.1"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 {
@@ -3547,8 +3547,8 @@ const questions_en = [
     "klp": {
         "10": ["G186 §15.1.2"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 {
@@ -3569,8 +3569,8 @@ const questions_en = [
         "9": ["4.4"],
         "10": ["{S1} §1.4"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 {
@@ -3591,8 +3591,8 @@ const questions_en = [
         "9": ["44.1"],
         "10": ["{S5} §3.1.2"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 {
@@ -3613,8 +3613,8 @@ const questions_en = [
         "9": ["44.1"],
         "10": ["{S5} §3.1.1"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 {
@@ -3634,8 +3634,8 @@ const questions_en = [
     "klp": {
         "10": ["G186 §15.1.1"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 {
@@ -3655,8 +3655,8 @@ const questions_en = [
     "klp": {
         "10": ["G186 §15.1.1"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 {
@@ -3677,8 +3677,8 @@ const questions_en = [
         "9": ["44.1"],
         "10": ["G184 §6.1.1"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 {
@@ -3699,8 +3699,8 @@ const questions_en = [
         "9": ["4.4"],
         "10": ["{S1} §1.4"]
     },
-    "category": "5. Governance",
-    "subject": "EA Governance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Governance"
 },
 
 
@@ -3722,7 +3722,7 @@ const questions_en = [
         "9": ["41.1"],
         "10": ["{S5} §4.1"]
     },
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
     "subject": "Architecture Board"
 },
 
@@ -3744,7 +3744,7 @@ const questions_en = [
         "9": ["41.1"],
         "10": ["{S5} §4.1"]
     },
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
     "subject": "Architecture Board"
 },
 
@@ -3766,7 +3766,7 @@ const questions_en = [
         "9": ["41.2"],
         "10": ["{S5} §4.2"]
     },
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
     "subject": "Architecture Board"
 },
 
@@ -3787,7 +3787,7 @@ const questions_en = [
     "klp": {
         "10": ["G184 §6.2"]
     },
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
     "subject": "Architecture Board"
 },
 
@@ -3809,7 +3809,7 @@ const questions_en = [
         "9": ["41.2"],
         "10": ["{S5} §4.2"]
     },
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
     "subject": "Architecture Board"
 },
 
@@ -3840,9 +3840,9 @@ const questions_en = [
         "10": ["{S5} §5.1"]
     },
 
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
 
-    "subject": "Contract"
+    "subject": "Architecture Contracts"
 },
 
 {
@@ -3872,9 +3872,9 @@ const questions_en = [
         "10": ["{S5} §5.1"]
     },
 
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
 
-    "subject": "Contract"
+    "subject": "Architecture Contracts"
 },
 
 {
@@ -3904,9 +3904,9 @@ const questions_en = [
         "10": ["{S5} §5.1"]
     },
 
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
 
-    "subject": "Contract"
+    "subject": "Architecture Contracts"
 },
 
 {
@@ -3936,9 +3936,9 @@ const questions_en = [
         "10": ["{S5} §5.1"]
     },
 
-    "category": "5. Governance",
+    "category": "5. Enterprise Architecture Capability and Governance",
 
-    "subject": "Contract"
+    "subject": "Architecture Contracts"
 },
 
 {
@@ -3959,8 +3959,8 @@ const questions_en = [
         "9": ["42.1"],
         "10": ["{S5} §6.1"]
     },
-    "category": "5. Governance",
-    "subject": "Compliance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Compliance"
 },
 
 {
@@ -3980,8 +3980,8 @@ const questions_en = [
     "klp": {
         "10": ["G186 §15.2.1"]
     },
-    "category": "5. Governance",
-    "subject": "Compliance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Compliance"
 },
 
 {
@@ -4001,8 +4001,8 @@ const questions_en = [
     "klp": {
         "10": ["{S4} §2.13"]
     },
-    "category": "5. Governance",
-    "subject": "Compliance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Compliance"
 },
 
 {
@@ -4022,8 +4022,8 @@ const questions_en = [
     "klp": {
         "10": ["{S4} §2.13"]
     },
-    "category": "5. Governance",
-    "subject": "Compliance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Compliance"
 },
 
 {
@@ -4043,8 +4043,8 @@ const questions_en = [
     "klp": {
         "10": ["G186 §15.2.3"]
     },
-    "category": "5. Governance",
-    "subject": "Compliance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Compliance"
 },
 
 {
@@ -4064,8 +4064,8 @@ const questions_en = [
     "klp": {
         "9": ["42.2"]
     },
-    "category": "5. Governance",
-    "subject": "Compliance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Compliance"
 },
 
 {
@@ -4085,8 +4085,8 @@ const questions_en = [
     "klp": {
         "9": ["42.3"]
     },
-    "category": "5. Governance",
-    "subject": "Compliance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Compliance"
 },
 
 {
@@ -4106,8 +4106,8 @@ const questions_en = [
     "klp": {
         "9": ["42.4"]
     },
-    "category": "5. Governance",
-    "subject": "Compliance"
+    "category": "5. Enterprise Architecture Capability and Governance",
+    "subject": "Architecture Compliance"
 },
 
     {
@@ -4171,7 +4171,7 @@ const questions_en = [
             "10": ["{S1} §2.1"]
         },
         "category": "2. ADM",
-        "subject": "Summary of the Phases"
+        "subject": "Summary of the ADM Phases"
     },
 
     {
@@ -4547,7 +4547,7 @@ const questions_en = [
         "10": ["{S1} §3.1"]
     },
     "category": "2. ADM",
-    "subject": "Summary of the Phases"
+    "subject": "Summary of the ADM Phases"
 },
 
 {
@@ -4653,7 +4653,7 @@ const questions_en = [
         "10": ["{S4} §4.2.20"]
     },
     "category": "2. ADM",
-    "subject": "Summary of the Phases"
+    "subject": "Summary of the ADM Phases"
 },
 {
     "QUESTION_NUMBER": "209",
@@ -4674,7 +4674,7 @@ const questions_en = [
         "10": ["{S1} §3.1"]
     },
     "category": "2. ADM",
-    "subject": "Summary of the Phases"
+    "subject": "Summary of the ADM Phases"
 },
     {
         "QUESTION_NUMBER": "210",
@@ -4816,7 +4816,7 @@ const questions_en = [
             "10": ["{S0} §4.27"]
         },
         "category": "2. ADM",
-        "subject": "Summary of the Phases"
+        "subject": "Summary of the ADM Phases"
     },
 
 {
@@ -5133,7 +5133,7 @@ const questions_en = [
         "10": ["{S4} §4.2.3"]
     },
     "category": "2. ADM",
-    "subject": "0. Overview of the Phases"
+    "subject": "0. ADM Phases Overview"
 },
 
 {
@@ -5260,7 +5260,7 @@ const questions_en = [
         "10": ["{S0} §4.89"]
     },
     "category": "2. ADM",
-    "subject": "6. Fase E"
+    "subject": "6. Phase E"
 },
 
 {
@@ -5786,7 +5786,7 @@ const questions_en = [
         "9": ["17.3"]
     },
     "category": "4. Applying the ADM",
-    "subject": "ADM and Architectural Styles"
+    "subject": "ADM and Architecture Styles"
 },
 {
     "QUESTION_NUMBER": "263",
@@ -5806,7 +5806,7 @@ const questions_en = [
         "9": ["17.3"]
     },
     "category": "4. Applying the ADM",
-    "subject": "ADM and Architectural Styles"
+    "subject": "ADM and Architecture Styles"
 },
 {
     "QUESTION_NUMBER": "265",
@@ -5826,7 +5826,7 @@ const questions_en = [
         "10": ["G186 §5.2"]
     },
     "category": "4. Applying the ADM",
-    "subject": "ADM Iteration"
+    "subject": "Applying Iteration to the ADM"
 },
 {
     "QUESTION_NUMBER": "266",
@@ -5846,7 +5846,7 @@ const questions_en = [
         "10": ["G186 §5.2"]
     },
     "category": "4. Applying the ADM",
-    "subject": "ADM Iteration"
+    "subject": "Applying Iteration to the ADM"
 },
 {
     "QUESTION_NUMBER": "267",
@@ -5866,7 +5866,7 @@ const questions_en = [
         "10": ["G186 §5.2"]
     },
     "category": "4. Applying the ADM",
-    "subject": "ADM Iteration"
+    "subject": "Applying Iteration to the ADM"
 },
 {
     "QUESTION_NUMBER": "268",
@@ -5886,7 +5886,7 @@ const questions_en = [
         "10": ["{S3} §2.1", "G186 §5.2.3"]
     },
     "category": "4. Applying the ADM",
-    "subject": "ADM Iteration"
+    "subject": "Applying Iteration to the ADM"
 },
 {
     "QUESTION_NUMBER": "269",
@@ -5906,7 +5906,7 @@ const questions_en = [
         "10": ["{S3} §2.1"]
     },
     "category": "4. Applying the ADM",
-    "subject": "ADM Iteration"
+    "subject": "Applying Iteration to the ADM"
 },
 {
     "QUESTION_NUMBER": "270",
@@ -6029,5 +6029,482 @@ const questions_en = [
     },
     "category": "4. Applying the ADM",
     "subject": "Levels of Granularity"
+},
+{
+  "QUESTION_NUMBER": "276",
+  "QUESTION_TEXT": "According to the TOGAF Standard, what is expected of an Enterprise Architecture Capability in its simplest terms?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) To document the current state of the enterprise to preserve its organizational structures.",
+    "( B ) To describe the future state of the enterprise to guide the changes required to reach it.",
+    "( C ) To define the future state of the enterprise independently of the context in which it operates.",
+    "( D ) To identify technology solutions before establishing the enterprise's objectives."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, an Enterprise Architecture Capability is expected to support the description of the future state of the enterprise and guide the changes required to reach it. The gap between the current state and the future state highlights what must change, considering the enterprise context and the scope of the intended changes.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "276",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["G184 §5.1"]
+  },
+  "category": "2. ADM",
+  "subject": "Four Purposes of the ADM"
+},
+
+{
+  "QUESTION_NUMBER": "277",
+  "QUESTION_TEXT": "An architect created a simplified and abstract representation of part of an enterprise to facilitate its understanding. According to the TOGAF Standard, what did the architect produce?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) An Architecture Model.",
+    "( B ) A Metamodel.",
+    "( C ) A Business Model.",
+    "( D ) A Role."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, an Architecture Model is a representation of a subject of interest, which may provide a smaller-scale, simplified, and/or abstract representation of the subject matter.\n\nA Metamodel describes the entities used in building an Architecture Description, their characteristics, and the key relationships between them.\n\nA Business Model describes the rationale for how an enterprise creates, delivers, and captures value.\n\nA Role is the usual or expected behavior of an actor, or the part somebody or something plays in a particular process or event.",
+  "CORRECT_ANSWER": "A",
+  "JSONINDEX": "277",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["{S0} §4.17"]
+  },
+  "category": "1. Introduction",
+  "subject": "Essential Definitions"
+},
+{
+  "QUESTION_NUMBER": "278",
+  "QUESTION_TEXT": "According to the TOGAF Standard, which of the following correctly describes the purpose of a Business Model?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) To represent how the enterprise organizes and distributes its responsibilities.",
+    "( B ) To describe how the enterprise structures and uses its technology resources.",
+    "( C ) To describe the rationale for how the enterprise creates, delivers, and captures value.",
+    "( D ) To represent the changes required to achieve the Target Architecture."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, a Business Model is a model describing the rationale for how an enterprise creates, delivers, and captures value. Its focus is not limited to organizational structures, technology resources, or the changes required to reach a future state, but rather on the rationale for how the enterprise generates value.",
+  "CORRECT_ANSWER": "C",
+  "JSONINDEX": "278",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["{S0} §4.31"]
+  },
+  "category": "1. Introduction",
+  "subject": "Essential Definitions"
+},
+{
+  "QUESTION_NUMBER": "279",
+  "QUESTION_TEXT": "According to the TOGAF Standard, what is the difference between Modeling and the model produced using this technique?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) A model represents the current state, while modeling represents the future state.",
+    "( B ) A model is a representation, while modeling is a technique for constructing models.",
+    "( C ) A model describes relationships, while modeling describes only entities.",
+    "( D ) A model represents business aspects, while modeling represents technology aspects."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, Modeling is a technique through the construction of models which enables a subject to be represented in a form that enables reasoning, insight, and clarity concerning the essence of the subject matter.\n\nAn Architecture Model, in turn, is a representation of a subject of interest, which may be simplified, abstract, or presented on a smaller scale.\n\nTherefore, modeling is the technique used to construct models, while a model is the resulting representation.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "279",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["3.52"],
+    "10": ["{S0} §4.17", "{S0} §4.56"]
+  },
+  "category": "1. Introduction",
+  "subject": "Essential Definitions"
+},
+{
+  "QUESTION_NUMBER": "280",
+  "QUESTION_TEXT": "An architecture team needs to establish which entities will be used in its Architecture Descriptions, their characteristics, and their key relationships. Which TOGAF concept addresses this need?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Business Model.",
+    "( B ) Architecture Model.",
+    "( C ) Modeling.",
+    "( D ) Metamodel."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, a Metamodel is a model that describes the entities used in building an Architecture Description, their characteristics, and the key relationships between those entities.\n\nA Business Model describes the rationale for how an enterprise creates, delivers, and captures value.\n\nAn Architecture Model is a representation of a subject of interest, which may be simplified, abstract, or presented on a smaller scale.\n\nModeling is a technique for constructing models that enables reasoning, insight, and clarity concerning the subject matter.",
+  "CORRECT_ANSWER": "D",
+  "JSONINDEX": "280",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["3.50"],
+    "10": ["{S0} §4.54"]
+  },
+  "category": "6. Architecture Content",
+  "subject": "Architecture Metamodel"
+},
+{
+  "QUESTION_NUMBER": "281",
+  "QUESTION_TEXT": "In an enterprise, the same person acts as a requester in one process and as an approver in another. According to the TOGAF Standard, what does this situation illustrate?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) The same actor may have different roles.",
+    "( B ) Each actor must have only one role.",
+    "( C ) A role necessarily corresponds to a formal job position.",
+    "( D ) A change of role implies a change of actor."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, a Role is the usual or expected behavior of an actor, or the part somebody or something plays in a particular process or event. An actor may have a number of roles.\n\nThe TOGAF Standard also defines a Role as the part an individual plays in an organization and the contribution they make through the application of their skills, knowledge, experience, and abilities.\n\nTherefore, a role does not necessarily correspond to a formal job position, and an actor may assume different roles while remaining the same actor.",
+  "CORRECT_ANSWER": "A",
+  "JSONINDEX": "281",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["{S0} §4.66"]
+  },
+  "category": "6. Architecture Content",
+  "subject": "Architecture Metamodel"
+},
+
+{
+  "QUESTION_NUMBER": "282",
+  "QUESTION_TEXT": "According to the TOGAF Standard, when can iteration occur during Enterprise Architecture development using the ADM?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Only after completing an entire ADM cycle.",
+    "( B ) Over the whole cycle, between phases, and within phases.",
+    "( C ) Between phases, but not within individual phases.",
+    "( D ) Within phases, without returning to previous phases."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, the Architecture Development Method (ADM) is iterative over the whole process, between phases, and within phases.\n\nFor each iteration, fresh decisions must be made regarding the breadth of enterprise coverage, the level of detail, the time period aimed at, and the architectural assets to be leveraged. These decisions should consider the availability of resources and competencies and the value expected to accrue to the enterprise.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "282",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["4.2.1-1"],
+    "10": ["{S1} §1.2.1"]
+  },
+  "category": "2. ADM",
+  "subject": "ADM Overview"
+},
+{
+  "QUESTION_NUMBER": "283",
+  "QUESTION_TEXT": "An enterprise already uses a set of deliverables from another architecture framework. According to the TOGAF Standard, how should it proceed when adopting the ADM?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Replace the existing deliverables with those recommended by the ADM.",
+    "( B ) Use the existing deliverables only after completing the ADM cycle.",
+    "( C ) Retain the existing deliverables without allowing the ADM to be tailored.",
+    "( D ) Use the ADM in conjunction with the other framework's deliverables if they are more appropriate."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, the ADM is a generic method intended for use by enterprises across different geographies and industry sectors. It may be, but does not necessarily have to be, tailored to specific organizational needs.\n\nThe ADM may be used in conjunction with the set of deliverables of another framework when these are considered more appropriate for the organization.",
+  "CORRECT_ANSWER": "D",
+  "JSONINDEX": "283",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["4.2.1-1"],
+    "10": ["{S1} §1.2.1"]
+  },
+  "category": "2. ADM",
+  "subject": "ADM Overview"
+},
+{
+  "QUESTION_NUMBER": "284",
+  "QUESTION_TEXT": "During the execution of the ADM, a team identifies the need to modify an output produced in an earlier phase. Is this consistent with the TOGAF Standard?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Yes, because outputs from one phase may be modified in subsequent phases.",
+    "( B ) Yes, but only during the Requirements Management phase.",
+    "( C ) No, because outputs must be finalized at the end of each phase.",
+    "( D ) No, because outputs may only be modified in a new ADM cycle."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, outputs are generated throughout the ADM cycle, and an output from an early phase may be modified in a later phase.\n\nThroughout the cycle, results must be frequently validated against the original expectations, both for the whole ADM cycle and for each particular phase.\n\nThis progressive evolution of outputs is consistent with the iterative nature of the ADM.",
+  "CORRECT_ANSWER": "A",
+  "JSONINDEX": "284",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["4.2.2"],
+    "10": ["{S1} §1.2.2"]
+  },
+  "category": "2. ADM",
+  "subject": "ADM Overview"
+},
+{
+  "QUESTION_NUMBER": "285",
+  "QUESTION_TEXT": "According to the TOGAF Standard, how should the versioning of outputs produced throughout the ADM cycle be managed?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Through a mandatory version numbering scheme that is identical for all enterprises.",
+    "( B ) Through a version numbering policy defined independently of the tools employed.",
+    "( C ) Through a version numbering policy adapted to the organization's requirements.",
+    "( D ) Through a version numbering scheme applied only after completing the ADM cycle."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, the lifecycle of ADM outputs must be managed through a version numbering policy.\n\nThis policy should be adapted by the architect to meet the requirements of the organization and to work with the architecture tools and repositories employed by the organization.\n\nVersioning enables the evolution of architecture content to be tracked throughout the ADM phases, particularly the evolution of Baseline and Target Architecture Definitions.",
+  "CORRECT_ANSWER": "C",
+  "JSONINDEX": "285",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["4.2.2"],
+    "10": ["{S1} §1.2.2"]
+  },
+  "category": "2. ADM",
+  "subject": "ADM Overview"
+},
+{
+  "QUESTION_NUMBER": "286",
+  "QUESTION_TEXT": "An architecture document has been formally reviewed and approved. During a subsequent ADM phase, the need to modify it is identified. According to the TOGAF Standard, what is the appropriate course of action?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Prevent the change because an approved document is considered finalized.",
+    "( B ) Modify the document through an appropriate change control and governance process.",
+    "( C ) Allow the architect to modify the document directly because it has already been approved.",
+    "( D ) Postpone the change until a new ADM cycle is formally initiated."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, documents that are under development and have not undergone a formal review and approval process are designated 'draft'.\n\nDocuments that have been formally reviewed and approved in accordance with the organization's governance practices are designated 'approved'.\n\nApproved does not necessarily mean finalized. An approved document may evolve during subsequent ADM phases, but it may only be changed through an appropriate change control and governance process.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "286",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["{S1} §1.2.2"]
+  },
+  "category": "2. ADM",
+  "subject": "ADM Overview"
+},
+{
+  "QUESTION_NUMBER": "287",
+  "QUESTION_TEXT": "According to the TOGAF Standard, in which ADM phase does alignment with Agile software development methods occur?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Phase A.",
+    "( B ) Phase E.",
+    "( C ) Phase G.",
+    "( D ) Phase H."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, alignment with Agile development methods occurs in Phase G – Implementation Governance.\n\nDuring this phase, the Enterprise Architecture Practitioner serves the stakeholders by guarding the enterprise's mission, vision, goals, and investment roadmap. In other words, the Practitioner guards Enterprise value during implementation.\n\nIt is important to distinguish architecture development from solution development. There is no need to establish a correspondence between each ADM phase and the stages of Agile software development methods.",
+  "CORRECT_ANSWER": "C",
+  "JSONINDEX": "287",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["G186 §12.1"]
+  },
+  "category": "7. TOGAF Library",
+  "subject": "Agile Development"
+},
+{
+  "QUESTION_NUMBER": "288",
+  "QUESTION_TEXT": "An Agile team wants to adopt a solution that meets its product's needs but conflicts with broader enterprise interests. What is the role of Enterprise Architecture in this context?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Establish constraints that guide the team's decisions in favor of enterprise interests.",
+    "( B ) Delegate all architecture decisions to the product owner.",
+    "( C ) Replace the Agile method with a complete ADM cycle.",
+    "( D ) Focus on the individual needs of the product under development."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, Enterprise Architecture guides Agile development by establishing constraints that protect the interests of the enterprise as a whole.\n\nArchitecture to Support Portfolio and Architecture to Support Project identify the products needed by the enterprise, their boundaries, and the constraints applicable to the product owner, contributing to the definition of the enterprise's backlog.\n\nArchitecture to Support Project and Architecture to Support Solution Delivery establish constraints that guide Agile teams' choices, preventing individual product preferences from compromising broader enterprise interests.",
+  "CORRECT_ANSWER": "A",
+  "JSONINDEX": "288",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["G186 §12.1"]
+  },
+  "category": "7. TOGAF Library",
+  "subject": "Agile Development"
+},
+{
+  "QUESTION_NUMBER": "289",
+  "QUESTION_TEXT": "According to the TOGAF Standard, how can Enterprise Architecture proactively manage technical debt in a Digital enterprise?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) By addressing technical issues only after sprints have been completed.",
+    "( B ) By allowing each team to establish its own technology standards.",
+    "( C ) By prioritizing delivery speed over component reuse.",
+    "( D ) By identifying standards and reusable components and establishing governance mechanisms."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, Enterprise Architecture can manage technical debt both reactively and proactively.\n\nReactive management addresses technical debt resulting from sprints in a cohesive and connected fashion.\n\nProactive management anticipates Agile development needs by identifying standards and reusable standard components that support shortened development cycles, and by establishing appropriate governance or guardrails to oversee component reuse.\n\nEnterprise Architecture also contributes to operational excellence in the management of digital products and services and to simplifying complexity in the digital ecosystem through the application of the ADM.",
+  "CORRECT_ANSWER": "D",
+  "JSONINDEX": "289",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["G217 §2.1"]
+  },
+  "category": "7. TOGAF Library",
+  "subject": "Digital Enterprise"
+},
+{
+  "QUESTION_NUMBER": "290",
+  "QUESTION_TEXT": "A Digital enterprise wants to experiment with new ideas to offer products and services that differentiate it from its competitors. According to the TOGAF Standard, how can Enterprise Architecture support this initiative?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) By establishing a single implementation roadmap before experimentation.",
+    "( B ) By supporting experimentation cycles aligned with business objectives and the digital vision.",
+    "( C ) By focusing architecture work on maintaining existing products.",
+    "( D ) By conducting technology experimentation independently of business objectives."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, to evolve as a Digital enterprise, an organization must improve its products and services by offering additional value not considered by competitors.\n\nExperimentation through iterative test-and-learn approaches helps identify new digital products.\n\nEnterprise Architecture supports this experimentation by aligning business objectives with the digital vision. It can apply techniques such as Design Thinking and the analysis of architecture alternatives to identify different potential implementation roadmaps.\n\nFurthermore, the enterprise must balance the business value of early delivery to market with the future value of leveraging and connecting to other components in the digital ecosystem.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "290",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["G217 §2.1"]
+  },
+  "category": "7. TOGAF Library",
+  "subject": "Digital Enterprise"
+},
+
+{
+  "QUESTION_NUMBER": "291",
+  "QUESTION_TEXT": "An architecture team is about to propose a solution but does not yet clearly understand the business problem it needs to solve. What is the purpose of the Business Scenario technique in this context?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) To detail the technical specifications of the solution to be implemented.",
+    "( B ) To describe interactions between users and information systems.",
+    "( C ) To develop a model describing how the enterprise generates value.",
+    "( D ) To identify, understand, and document business needs."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, the Business Scenario technique is used to identify, understand, and document business needs, and thereby derive the business requirements that architecture development must address.\n\nA Business Scenario describes:\n- Real business problems;\n- The business and technology environment in which those problems occur;\n- Value streams enabled by capabilities;\n- The desired outcomes;\n- The human and computing components (actors) who provide the capabilities.\n\nBusiness Scenarios should not be confused with Use Cases, which provide more detailed descriptions of human-to-computer interactions, or Business Models, which describe the rationale for how an enterprise creates, delivers, and captures value. They are also not a substitute for engineering specifications.",
+  "CORRECT_ANSWER": "D",
+  "JSONINDEX": "291",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["BS.1"],
+    "10": ["G176 §1"]
+  },
+  "category": "7. TOGAF Library",
+  "subject": "Business Scenarios"
+},
+{
+  "QUESTION_NUMBER": "292",
+  "QUESTION_TEXT": "According to the TOGAF Standard, in which ADM phases is the Business Scenario technique principally used?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Phases B, C, and D.",
+    "( B ) Preliminary Phase and Phases A and B.",
+    "( C ) Phases A, E, and F.",
+    "( D ) Phases E, F, and G."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, the Business Scenario technique is principally used in the following ADM phases:\n\n- Preliminary Phase;\n- Phase A – Architecture Vision;\n- Phase B – Business Architecture.\n\nHowever, its use is not restricted to these phases. The technique may also be applied in other ADM phases, if required, to derive the characteristics of the architecture directly from the high-level requirements of the business.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "292",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["BS.1"],
+    "10": ["G176 §1"]
+  },
+  "category": "7. TOGAF Library",
+  "subject": "Business Scenarios"
+},
+{
+  "QUESTION_NUMBER": "293",
+  "QUESTION_TEXT": "An enterprise has defined 'significantly improve customer service' as a desired outcome of a Business Scenario. Which adjustment would make this outcome more consistent with the characteristics recommended by the TOGAF Standard?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Improve customer service through more modern technologies.",
+    "( B ) Continuously pursue excellence in customer service.",
+    "( C ) Reduce average customer service time from 20 to 10 minutes within six months.",
+    "( D ) Adopt a technology solution that promotes customer satisfaction."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, a good Business Scenario is SMART:\n\n- Specific: clearly defining what needs to be done in the business.\n- Measurable: establishing clear metrics for success.\n- Actionable: clearly segmenting the problem and providing the basis for determining elements and plans for the solution.\n- Realistic: considering the bounds of physical reality, time, and cost constraints.\n- Time-bound: clearly stating when the solution opportunity expires.\n\nThe correct answer presents a specific, measurable, and time-bound outcome, while providing a concrete basis for planning actions. Its feasibility must be assessed against the enterprise's constraints.\n\nThe ultimate goal is not to produce a Business Scenario, but to achieve the desired business outcomes.",
+  "CORRECT_ANSWER": "C",
+  "JSONINDEX": "293",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["BS.1"],
+    "10": ["G176 §1"]
+  },
+  "category": "7. TOGAF Library",
+  "subject": "Business Scenarios"
+},
+{
+  "QUESTION_NUMBER": "294",
+  "QUESTION_TEXT": "According to the TOGAF Standard, what are the characteristics of a good Business Scenario?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Specific, Measurable, Actionable, Realistic, and Time-bound.",
+    "( B ) Specific, Measurable, Adaptable, Reusable, and Traceable.",
+    "( C ) Simple, Modular, Actionable, Realistic, and Time-bound.",
+    "( D ) Simple, Measurable, Applicable, Reusable, and Traceable."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, a good Business Scenario is SMART:\n\n- S – Specific: defining what needs to be done in the business.\n- M – Measurable: establishing clear metrics for success.\n- A – Actionable: clearly segmenting the problem and providing the basis for determining elements and plans for the solution.\n- R – Realistic: ensuring that the problem can be solved within the bounds of physical reality, time, and cost constraints.\n- T – Time-bound: clearly stating when the solution opportunity expires.\n\nThese characteristics should also be considered when defining the desired business outcomes.",
+  "CORRECT_ANSWER": "A",
+  "JSONINDEX": "294",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["G176 §1"]
+  },
+  "category": "7. TOGAF Library",
+  "subject": "Business Scenarios"
+},
+
+{
+  "QUESTION_NUMBER": "295",
+  "QUESTION_TEXT": "According to the TOGAF Standard, in which ADM phases does the building block definition process mainly take place?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Preliminary Phase and Phases A, B, and C.",
+    "( B ) Phases B, C, D, and E.",
+    "( C ) Phases A, B, C, and D.",
+    "( D ) Phases E, F, G, and H."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, the process of building block definition takes place gradually throughout the ADM, mainly in Phases A, B, C, and D.\n\nIn Phase A, a high-level model of candidate building blocks is developed. In Phases B, C, and D, existing building blocks are identified, and the building blocks required for the Target Architecture are specified in detail.\n\nThis is an evolutionary and iterative process because new information about the functionality required, the constraints imposed on the architecture, and the availability of products may affect the choice and content of building blocks.",
+  "CORRECT_ANSWER": "C",
+  "JSONINDEX": "295",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["33.3"],
+    "10": ["{S4} §5.3.2"]
+  },
+  "category": "6. Architecture Content",
+  "subject": "Building Blocks"
+},
+{
+  "QUESTION_NUMBER": "296",
+  "QUESTION_TEXT": "According to the TOGAF Standard, how do Architecture Building Blocks evolve into Solution Building Blocks?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Existing Solution Building Blocks determine the objectives of Architecture Building Blocks.",
+    "( B ) Selected Architecture Building Blocks are iteratively refined to arrive at Solution Building Blocks.",
+    "( C ) Architecture Building Blocks and Solution Building Blocks are defined independently.",
+    "( D ) Architecture Building Blocks are replaced by Solution Building Blocks at the beginning of the ADM."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, the Architecture Building Blocks (ABBs) required to meet the business goals and objectives are initially identified.\n\nThe selected set of ABBs is then refined through an iterative process to arrive at a set of Solution Building Blocks (SBBs).\n\nSBBs can either be bought off-the-shelf or custom developed to meet the enterprise's needs.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "296",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["33.3"],
+    "10": ["{S4} §5.3.2"]
+  },
+  "category": "6. Architecture Content",
+  "subject": "Building Blocks"
+},
+{
+  "QUESTION_NUMBER": "297",
+  "QUESTION_TEXT": "During Gap Analysis in ADM Phases B, C, and D, what should be identified regarding building blocks?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Carried-over, eliminated, and new building blocks, as well as gaps.",
+    "( B ) Only the new building blocks required for the Target Architecture.",
+    "( C ) Only the existing building blocks that can be reused.",
+    "( D ) Solution Building Blocks that have already been acquired by the enterprise."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, during Gap Analysis in ADM Phases B, C, and D, the following should be identified:\n\n- Carried-over building blocks;\n- Eliminated building blocks;\n- New building blocks;\n- Gaps and the approach to their realization, for example, whether they are to be developed or procured.\n\nThis analysis helps identify the changes required between the Baseline Architecture and the Target Architecture.",
+  "CORRECT_ANSWER": "A",
+  "JSONINDEX": "297",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["33.3"],
+    "10": ["{S4} §5.3.2"]
+  },
+  "category": "6. Architecture Content",
+  "subject": "Building Blocks"
+},
+{
+  "QUESTION_NUMBER": "298",
+  "QUESTION_TEXT": "Regarding building blocks, which activity is performed in Phase E of the ADM?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Develop a high-level model of candidate building blocks.",
+    "( B ) Develop the description of existing building blocks in the Baseline Architecture.",
+    "( C ) Fully document the building blocks required for the Target Architecture.",
+    "( D ) Associate building block gaps with the Work Packages that will address them."
+  ],
+  "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, building blocks evolve throughout the ADM phases.\n\nPhase A – Architecture Vision: develop a high-level model of candidate building blocks.\n\nPhases B, C, and D: identify existing building blocks in the Baseline Architecture, define and specify the building blocks required for the Target Architecture, and identify gaps through Gap Analysis.\n\nPhase E – Opportunities and Solutions: associate building block gaps with the Work Packages that will address those gaps.",
+  "CORRECT_ANSWER": "D",
+  "JSONINDEX": "298",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["33.3"],
+    "10": ["{S4} §5.3.2"]
+  },
+  "category": "6. Architecture Content",
+  "subject": "Building Blocks"
 },
 ];

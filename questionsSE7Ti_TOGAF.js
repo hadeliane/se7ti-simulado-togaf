@@ -1136,7 +1136,7 @@ const questions = [
   "category": "6. Conteúdo",
   "subject": "Panorama de Arquitetura"
 },
-//
+
 {
   "QUESTION_NUMBER": "53",
   "QUESTION_TEXT": "Qual é a principal função da descrição do estado futuro da organização segundo o Padrão TOGAF®?",
@@ -1155,7 +1155,7 @@ const questions = [
     "10": ["G184 §3.3"]
   },
   "category": "2. ADM",
-  "subject": "Quatro propósitos do MDA"
+  "subject": "Quatro propósitos do ADM"
 },
 {
   "QUESTION_NUMBER": "54",
@@ -1175,7 +1175,7 @@ const questions = [
     "10": ["G184 §3.3"]
   },
   "category": "2. ADM",
-  "subject": "Quatro propósitos do MDA"
+  "subject": "Quatro propósitos do ADM"
 },
 {
   "QUESTION_NUMBER": "55",
@@ -1195,7 +1195,7 @@ const questions = [
     "10": ["G186 §3.2.2"]
   },
   "category": "2. ADM",
-  "subject": "Quatro propósitos do MDA"
+  "subject": "Quatro propósitos do ADM"
 },
 {
   "QUESTION_NUMBER": "56",
@@ -1215,7 +1215,7 @@ const questions = [
     "10": ["G184 §3.3"]
   },
   "category": "2. ADM",
-  "subject": "Quatro propósitos do MDA"
+  "subject": "Quatro propósitos do ADM"
 },
 {
   "QUESTION_NUMBER": "57",
@@ -1235,7 +1235,7 @@ const questions = [
     "10": ["G186 §3.2.2"]
   },
   "category": "2. ADM",
-  "subject": "Quatro propósitos do MDA"
+  "subject": "Quatro propósitos do ADM"
 },
 {
   "QUESTION_NUMBER": "58",
@@ -1255,7 +1255,7 @@ const questions = [
     "10": ["G184 §3.3"]
   },
   "category": "2. ADM",
-  "subject": "Quatro propósitos do MDA"
+  "subject": "Quatro propósitos do ADM"
 },
 
 {
@@ -6049,6 +6049,504 @@ const questions = [
     },
     "category": "4. Aplicação do ADM",
     "subject": "Níveis de granularidade"
+},
+
+{
+    "QUESTION_NUMBER": "275",
+    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual é o principal propósito do particionamento da Arquitetura Corporativa?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Estabelecer um modelo único de organização da arquitetura para todas as corporações.",
+        "( B ) Garantir que todas as arquiteturas sejam desenvolvidas com o mesmo nível de detalhe.",
+        "( C ) Simplificar o desenvolvimento e o gerenciamento da Arquitetura Corporativa.",
+        "( D ) Garantir que todos os elementos da arquitetura sejam desenvolvidos pela mesma equipe."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, o particionamento é utilizado para simplificar o desenvolvimento e o gerenciamento da Arquitetura Corporativa. Ele permite que diferentes equipes trabalhem simultaneamente em elementos distintos da arquitetura, facilita a reutilização de elementos arquiteturais e contribui para uma governança eficaz.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "275",
+    "Probability": 1,
+    "versions": ["10"],
+    "klp": {
+        "10": ["{S3} §4.1"]
+    },
+    "category": "4. Aplicação do ADM",
+    "subject": "Níveis de granularidade"
+},
+{
+  "QUESTION_NUMBER": "276",
+  "QUESTION_TEXT": "Segundo o Padrão TOGAF®, o que se espera de uma Capacidade de Arquitetura Corporativa em sua forma mais simples?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Documentar o estado atual da empresa para preservar suas estruturas organizacionais.",
+    "( B ) Descrever o estado futuro da empresa para orientar as mudanças necessárias para alcançá-lo.",
+    "( C ) Definir o estado futuro da empresa independentemente do contexto em que ela opera.",
+    "( D ) Identificar soluções tecnológicas para estabelecer os objetivos da empresa."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, espera-se que uma Capacidade de Arquitetura Corporativa contribua para descrever o estado futuro da empresa e orientar as mudanças necessárias para alcançá-lo. A diferença entre o estado atual e o estado futuro evidencia o que precisa mudar, considerando o contexto da empresa e o escopo das mudanças pretendidas.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "276",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["G184 §5.1"]
+  },
+  "category": "2. ADM",
+  "subject": "Quatro propósitos do ADM"
+},
+{
+  "QUESTION_NUMBER": "277",
+  "QUESTION_TEXT": "Um arquiteto elaborou uma representação simplificada e abstrata de uma parte da empresa para facilitar sua compreensão. Segundo o Padrão TOGAF®, o que ele produziu?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Um Modelo de Arquitetura.",
+    "( B ) Um Metamodelo.",
+    "( C ) Um Modelo de Negócios.",
+    "( D ) Um Papel."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, um Modelo de Arquitetura (Architecture Model) é uma representação de um assunto de interesse, que pode ser apresentada em escala reduzida, de forma simplificada e/ou abstrata.\n\nUm Metamodelo (Metamodel) descreve as entidades utilizadas na construção de uma Descrição de Arquitetura, suas características e seus principais relacionamentos.\n\nUm Modelo de Negócios (Business Model) descreve a lógica pela qual uma empresa cria, entrega e captura valor.\n\nUm Papel (Role) corresponde ao comportamento habitual ou esperado de um ator ou à função desempenhada em determinado processo ou evento.",
+  "CORRECT_ANSWER": "A",
+  "JSONINDEX": "277",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["{S0} §4.17"]
+  },
+  "category": "1. Introdução",
+  "subject": "Definições essenciais"
+},
+{
+  "QUESTION_NUMBER": "278",
+  "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual das alternativas expressa corretamente o propósito de um Modelo de Negócios?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Representar como a empresa organiza e distribui suas responsabilidades.",
+    "( B ) Descrever como a empresa estrutura e utiliza seus recursos tecnológicos.",
+    "( C ) Descrever a lógica pela qual a empresa cria, entrega e captura valor.",
+    "( D ) Representar as mudanças necessárias para alcançar a Arquitetura Alvo."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, um Modelo de Negócios (Business Model) é um modelo que descreve a lógica pela qual uma empresa cria, entrega e captura valor. Seu foco não está restrito à estrutura organizacional, aos recursos tecnológicos ou às mudanças necessárias para alcançar um estado futuro, mas à lógica de geração de valor da empresa.",
+  "CORRECT_ANSWER": "C",
+  "JSONINDEX": "278",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["{S0} §4.31"]
+  },
+  "category": "1. Introdução",
+  "subject": "Definições essenciais"
+},
+{
+  "QUESTION_NUMBER": "279",
+  "QUESTION_TEXT": "De acordo com o Padrão TOGAF®, qual é a diferença entre a Modelagem e o modelo produzido por meio dessa técnica?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) O modelo representa o estado atual, enquanto a modelagem representa o estado futuro.",
+    "( B ) O modelo é uma representação, enquanto a modelagem é uma técnica de construção de modelos.",
+    "( C ) O modelo descreve relacionamentos, enquanto a modelagem descreve apenas entidades.",
+    "( D ) O modelo representa aspectos de negócios, enquanto a modelagem representa aspectos tecnológicos."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, a Modelagem (Modeling) é uma técnica de construção de modelos que permite representar um assunto de forma a favorecer o raciocínio, a compreensão e a clareza sobre sua essência.\n\nUm Modelo de Arquitetura (Architecture Model), por sua vez, é uma representação de um assunto de interesse, que pode ser simplificada, abstrata ou apresentada em escala reduzida.\n\nPortanto, a modelagem é a técnica utilizada para construir modelos, enquanto o modelo é a representação produzida.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "279",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["3.52"],
+    "10": ["{S0} §4.17", "{S0} §4.56"]
+  },
+  "category": "1. Introdução",
+  "subject": "Definições essenciais"
+},
+{
+  "QUESTION_NUMBER": "280",
+  "QUESTION_TEXT": "Uma equipe de arquitetura precisa estabelecer quais entidades serão utilizadas em suas descrições de arquitetura, suas características e seus principais relacionamentos. Qual conceito do Padrão TOGAF® atende a essa necessidade?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Modelo de Negócios.",
+    "( B ) Modelo de Arquitetura.",
+    "( C ) Modelagem.",
+    "( D ) Metamodelo."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, um Metamodelo (Metamodel) é um modelo que descreve as entidades utilizadas na construção de uma Descrição de Arquitetura, suas características e os principais relacionamentos entre essas entidades.\n\nUm Modelo de Negócios (Business Model) descreve a lógica pela qual uma empresa cria, entrega e captura valor.\n\nUm Modelo de Arquitetura (Architecture Model) é uma representação de um assunto de interesse, que pode ser simplificada, abstrata ou apresentada em escala reduzida.\n\nA Modelagem (Modeling) é uma técnica de construção de modelos que favorece o raciocínio, a compreensão e a clareza sobre o assunto representado.",
+  "CORRECT_ANSWER": "D",
+  "JSONINDEX": "280",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["3.50"],
+    "10": ["{S0} §4.54"]
+  },
+  "category": "6. Conteúdo",
+  "subject": "Metamodelo"
+},
+{
+  "QUESTION_NUMBER": "281",
+  "QUESTION_TEXT": "Em uma empresa, uma mesma pessoa atua como solicitante em um processo e como aprovadora em outro. Segundo o Padrão TOGAF®, o que essa situação ilustra?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Um mesmo ator pode desempenhar diferentes papéis.",
+    "( B ) Cada ator deve desempenhar um único papel.",
+    "( C ) Um papel corresponde necessariamente a um cargo formal.",
+    "( D ) A mudança de papel implica a mudança de ator."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, um Papel (Role) corresponde ao comportamento habitual ou esperado de um ator ou à função que alguém ou algo desempenha em determinado processo ou evento. Um mesmo ator pode desempenhar vários papéis.\n\nO Padrão TOGAF® também define Papel como a função desempenhada por um indivíduo em uma organização e a contribuição que ele oferece por meio da aplicação de suas habilidades, conhecimentos, experiências e capacidades.\n\nAssim, um papel não corresponde necessariamente a um cargo formal, e um ator pode assumir diferentes papéis sem deixar de ser o mesmo ator.",
+  "CORRECT_ANSWER": "A",
+  "JSONINDEX": "281",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["{S0} §4.66"]
+  },
+  "category": "6. Conteúdo",
+  "subject": "Metamodelo"
+},
+
+{
+  "QUESTION_NUMBER": "282",
+  "QUESTION_TEXT": "Segundo o Padrão TOGAF®, em quais momentos do desenvolvimento da Arquitetura Corporativa pode ocorrer a iteração do ADM?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Somente após a conclusão de um ciclo completo do ADM.",
+    "( B ) Ao longo de todo o ciclo, entre as fases e dentro das fases.",
+    "( C ) Entre as fases, mas não dentro de uma mesma fase.",
+    "( D ) Dentro das fases, sem permitir o retorno a fases anteriores."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, o Método de Desenvolvimento de Arquitetura (Architecture Development Method - ADM) é iterativo ao longo de todo o processo, entre as fases e dentro das fases.\n\nA cada iteração, devem ser tomadas novas decisões sobre a amplitude da cobertura da empresa, o nível de detalhe, o horizonte temporal e os ativos arquiteturais que serão aproveitados. Essas decisões devem considerar a disponibilidade de recursos e competências e o valor esperado para a empresa.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "282",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["4.2.1-1"],
+    "10": ["{S1} §1.2.1"]
+  },
+  "category": "2. ADM",
+  "subject": "Noções gerais do ADM"
+},
+{
+  "QUESTION_NUMBER": "283",
+  "QUESTION_TEXT": "Uma empresa já utiliza um conjunto de entregáveis de outro framework de arquitetura. Ao adotar o ADM, como ela deve proceder, segundo o Padrão TOGAF®?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Substituir os entregáveis existentes pelos recomendados pelo ADM.",
+    "( B ) Utilizar os entregáveis existentes somente após concluir o ciclo ADM.",
+    "( C ) Manter os entregáveis existentes, sem possibilidade de adaptar o ADM.",
+    "( D ) Utilizar o ADM em conjunto com os entregáveis do outro framework, caso sejam mais adequados."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, o ADM é um método genérico, destinado a empresas de diferentes regiões geográficas e setores de atuação. Ele pode ser adaptado às necessidades específicas da organização, embora essa adaptação não seja necessariamente obrigatória.\n\nO ADM pode ser utilizado em conjunto com os entregáveis (Deliverables) de outro framework, quando estes forem considerados mais adequados às necessidades da organização.",
+  "CORRECT_ANSWER": "D",
+  "JSONINDEX": "283",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["4.2.1-1"],
+    "10": ["{S1} §1.2.1"]
+  },
+  "category": "2. ADM",
+  "subject": "Noções gerais do ADM"
+},
+{
+  "QUESTION_NUMBER": "284",
+  "QUESTION_TEXT": "Durante a execução do ADM, uma equipe identifica a necessidade de modificar uma saída produzida em uma fase anterior. Essa situação está de acordo com o Padrão TOGAF®?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Sim, pois as saídas de uma fase podem ser modificadas em fases posteriores.",
+    "( B ) Sim, mas somente durante a fase de Gerenciamento de Requisitos.",
+    "( C ) Não, pois as saídas devem estar definitivamente concluídas ao término de cada fase.",
+    "( D ) Não, pois as saídas só podem ser modificadas em um novo ciclo do ADM."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, as saídas (Outputs) são produzidas ao longo de todo o ciclo ADM, e uma saída gerada em uma fase inicial pode ser modificada em uma fase posterior.\n\nAo longo do ciclo, os resultados devem ser frequentemente validados em relação às expectativas originais, tanto do ciclo completo quanto de cada fase específica.\n\nEssa evolução progressiva das saídas é coerente com a natureza iterativa do ADM.",
+  "CORRECT_ANSWER": "A",
+  "JSONINDEX": "284",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["4.2.2"],
+    "10": ["{S1} §1.2.2"]
+  },
+  "category": "2. ADM",
+  "subject": "Noções gerais do ADM"
+},
+{
+  "QUESTION_NUMBER": "285",
+  "QUESTION_TEXT": "De acordo com o Padrão TOGAF®, como deve ser gerenciado o versionamento das saídas produzidas ao longo do ciclo ADM?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Por uma numeração de versões obrigatória e idêntica para todas as empresas.",
+    "( B ) Por uma política de versionamento definida independentemente das ferramentas utilizadas.",
+    "( C ) Por uma política de numeração de versões adaptada às necessidades da organização.",
+    "( D ) Por uma numeração de versões aplicada somente após a conclusão do ciclo ADM."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, o ciclo de vida das saídas (Outputs) do ADM deve ser gerenciado por meio de uma política de numeração de versões (Version Numbering Policy).\n\nEssa política deve ser adaptada pelo arquiteto para atender às necessidades da organização e ser compatível com as ferramentas de arquitetura e os repositórios utilizados.\n\nO versionamento permite acompanhar a evolução do conteúdo de arquitetura ao longo das fases do ADM, particularmente das definições de Arquitetura de Linha de Base (Baseline Architecture) e Arquitetura Alvo (Target Architecture).",
+  "CORRECT_ANSWER": "C",
+  "JSONINDEX": "285",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["4.2.2"],
+    "10": ["{S1} §1.2.2"]
+  },
+  "category": "2. ADM",
+  "subject": "Noções gerais do ADM"
+},
+{
+  "QUESTION_NUMBER": "286",
+  "QUESTION_TEXT": "Um documento de arquitetura foi formalmente revisado e aprovado. Em uma fase posterior do ADM, identificou-se a necessidade de alterá-lo. Segundo o Padrão TOGAF®, qual é o procedimento adequado?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Impedir a alteração, pois um documento aprovado é considerado finalizado.",
+    "( B ) Alterar o documento mediante um processo apropriado de controle de mudanças e governança.",
+    "( C ) Permitir a alteração diretamente pelo arquiteto, pois o documento já foi aprovado.",
+    "( D ) Adiar a alteração até que um novo ciclo ADM seja formalmente iniciado."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, um documento em estado de Rascunho (Draft) é aquele que está em desenvolvimento e ainda não passou por um processo formal de revisão e aprovação.\n\nUm documento em estado de Aprovado (Approved) é aquele que foi formalmente revisado e aprovado, de acordo com as práticas de governança da organização.\n\nAprovado não significa necessariamente finalizado. Um documento aprovado pode evoluir durante as fases subsequentes do ADM, desde que suas alterações sejam realizadas por meio de um processo apropriado de controle de mudanças (Change Control) e governança (Governance).",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "286",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["{S1} §1.2.2"]
+  },
+  "category": "2. ADM",
+  "subject": "Noções gerais do ADM"
+},
+
+{
+  "QUESTION_NUMBER": "287",
+  "QUESTION_TEXT": "Segundo o Padrão TOGAF®, em qual fase do ADM ocorre o alinhamento com os métodos ágeis de desenvolvimento de software?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Fase A.",
+    "( B ) Fase E.",
+    "( C ) Fase G.",
+    "( D ) Fase H."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, o alinhamento com os métodos ágeis de desenvolvimento ocorre na Fase G – Governança de Implementação (Implementation Governance).\n\nNessa fase, o arquiteto atua em benefício das partes interessadas, zelando pela missão, visão, objetivos e roteiro de investimentos da empresa. Em outras palavras, protege o valor corporativo durante a implementação.\n\nÉ importante distinguir o desenvolvimento da arquitetura do desenvolvimento das soluções. Não é necessário estabelecer uma correspondência entre cada fase do ADM e as etapas dos métodos ágeis de desenvolvimento de software.",
+  "CORRECT_ANSWER": "C",
+  "JSONINDEX": "287",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["G186 §12.1"]
+  },
+  "category": "7. Biblioteca TOGAF",
+  "subject": "Desenvolvimento Ágil"
+},
+{
+  "QUESTION_NUMBER": "288",
+  "QUESTION_TEXT": "Uma equipe ágil deseja adotar uma solução que atende às necessidades de seu produto, mas contraria interesses mais amplos da empresa. Qual é o papel da Arquitetura Corporativa nesse contexto?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Estabelecer restrições que orientem as decisões da equipe em favor dos interesses da empresa.",
+    "( B ) Transferir ao responsável pelo produto todas as decisões de arquitetura.",
+    "( C ) Substituir o método ágil por um ciclo completo do ADM.",
+    "( D ) Concentrar-se nas necessidades individuais do produto em desenvolvimento."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, a Arquitetura Corporativa (Enterprise Architecture) orienta o desenvolvimento ágil, estabelecendo restrições que protegem os interesses da empresa como um todo.\n\nA Arquitetura para Apoiar o Portfólio (Architecture to Support Portfolio) e a Arquitetura para Apoiar Projetos (Architecture to Support Project) identificam os produtos necessários, seus limites e as restrições aplicáveis ao responsável pelo produto (Product Owner), contribuindo para definir o backlog da empresa.\n\nA Arquitetura para Apoiar Projetos e a Arquitetura para Apoiar a Entrega de Soluções (Architecture to Support Solution Delivery) estabelecem restrições que orientam as escolhas das equipes ágeis, evitando que interesses particulares de um produto prejudiquem os interesses corporativos.",
+  "CORRECT_ANSWER": "A",
+  "JSONINDEX": "288",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["G186 §12.1"]
+  },
+  "category": "7. Biblioteca TOGAF",
+  "subject": "Desenvolvimento Ágil"
+},
+{
+  "QUESTION_NUMBER": "289",
+  "QUESTION_TEXT": "Segundo o Padrão TOGAF®, como a Arquitetura Corporativa pode gerenciar proativamente a dívida técnica em uma empresa digital?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Tratando os problemas técnicos somente após a conclusão das sprints.",
+    "( B ) Permitindo que cada equipe estabeleça seus próprios padrões tecnológicos.",
+    "( C ) Priorizando a velocidade de entrega em relação à reutilização de componentes.",
+    "( D ) Identificando padrões e componentes reutilizáveis e estabelecendo mecanismos de governança."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, a Arquitetura Corporativa pode gerenciar a Dívida Técnica (Technical Debt) de forma reativa e proativa.\n\nO gerenciamento reativo trata a dívida técnica resultante das sprints de maneira coesa e integrada.\n\nO gerenciamento proativo antecipa as necessidades do desenvolvimento ágil por meio da identificação de padrões e componentes reutilizáveis que permitem encurtar os ciclos de desenvolvimento, além do estabelecimento de mecanismos de governança ou diretrizes de proteção (Guardrails) para orientar a reutilização desses componentes.\n\nA Arquitetura Corporativa também contribui para a excelência operacional (Operational Excellence) dos produtos e serviços digitais e para a simplificação da complexidade do ecossistema digital por meio da aplicação do ADM.",
+  "CORRECT_ANSWER": "D",
+  "JSONINDEX": "289",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["G217 §2.1"]
+  },
+  "category": "7. Biblioteca TOGAF",
+  "subject": "Empresa Digital"
+},
+{
+  "QUESTION_NUMBER": "290",
+  "QUESTION_TEXT": "Uma empresa digital deseja experimentar novas ideias para oferecer produtos e serviços diferenciados de seus concorrentes. Segundo o Padrão TOGAF®, como a Arquitetura Corporativa pode apoiar essa iniciativa?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Estabelecendo um único roteiro de implementação antes da experimentação.",
+    "( B ) Apoiando ciclos de experimentação alinhados aos objetivos de negócio e à visão digital.",
+    "( C ) Concentrando o trabalho de arquitetura na manutenção dos produtos existentes.",
+    "( D ) Conduzindo a experimentação tecnológica independentemente dos objetivos de negócio."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, para evoluir como empresa digital (Digital Enterprise), uma organização precisa aprimorar seus produtos e serviços, oferecendo valor adicional em relação aos concorrentes.\n\nA experimentação, por meio de abordagens iterativas de teste e aprendizagem (Test-and-Learn), contribui para a identificação de novos produtos digitais.\n\nA Arquitetura Corporativa apoia essa experimentação ao promover o alinhamento dos objetivos de negócio à visão digital, podendo utilizar técnicas como Design Thinking e a análise de alternativas de arquitetura (Architecture Alternatives) para identificar diferentes roteiros de implementação.\n\nAlém disso, a empresa deve equilibrar o valor da entrega antecipada de um produto no mercado com o valor futuro decorrente de sua integração com outros componentes do ecossistema digital.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "290",
+  "Probability": 1,
+  "versions": ["10"],
+  "klp": {
+    "10": ["G217 §2.1"]
+  },
+  "category": "7. Biblioteca TOGAF",
+  "subject": "Empresa Digital"
+},
+
+{
+  "QUESTION_NUMBER": "291",
+  "QUESTION_TEXT": "Uma equipe de arquitetura está prestes a propor uma solução, mas ainda não compreende claramente o problema de negócio que precisa resolver. Qual é o propósito da técnica de Cenários de Negócios nesse contexto?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Detalhar as especificações técnicas da solução a ser implementada.",
+    "( B ) Descrever as interações entre os usuários e os sistemas de informação.",
+    "( C ) Elaborar um modelo que descreva como a empresa gera valor.",
+    "( D ) Identificar, compreender e documentar as necessidades de negócio."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, a técnica de Cenários de Negócios (Business Scenarios) é utilizada para identificar, compreender e documentar as necessidades de negócio e, a partir delas, derivar os requisitos de negócio que o desenvolvimento da arquitetura deve atender.\n\nUm Cenário de Negócios descreve:\n- Os problemas reais de negócio;\n- O ambiente de negócios e de tecnologia em que esses problemas ocorrem;\n- Os fluxos de valor habilitados por capacidades;\n- Os resultados desejados;\n- Os componentes humanos e computacionais (atores) que fornecem as capacidades.\n\nCenários de Negócios não devem ser confundidos com Casos de Uso (Use Cases), que descrevem de forma mais detalhada as interações entre pessoas e sistemas, nem com Modelos de Negócios (Business Models), que descrevem a lógica pela qual uma empresa cria, entrega e captura valor. Também não substituem as especificações técnicas de engenharia.",
+  "CORRECT_ANSWER": "D",
+  "JSONINDEX": "291",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["BS.1"],
+    "10": ["G176 §1"]
+  },
+  "category": "7. Biblioteca TOGAF",
+  "subject": "Cenários de Negócios"
+},
+{
+  "QUESTION_NUMBER": "292",
+  "QUESTION_TEXT": "Segundo o Padrão TOGAF®, em quais fases do ADM a técnica de Cenários de Negócios é utilizada principalmente?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Fases B, C e D.",
+    "( B ) Fase Preliminar e Fases A e B.",
+    "( C ) Fases A, E e F.",
+    "( D ) Fases E, F e G."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, a técnica de Cenários de Negócios (Business Scenarios) é utilizada principalmente nas seguintes fases do ADM:\n\n- Fase Preliminar (Preliminary Phase);\n- Fase A – Visão da Arquitetura (Architecture Vision);\n- Fase B – Arquitetura de Negócios (Business Architecture).\n\nEntretanto, sua utilização não está restrita a essas fases. A técnica pode ser aplicada em outras fases do ADM, quando necessário, para derivar as características da arquitetura diretamente dos requisitos de alto nível do negócio.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "292",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["BS.1"],
+    "10": ["G176 §1"]
+  },
+  "category": "7. Biblioteca TOGAF",
+  "subject": "Cenários de Negócios"
+},
+{
+  "QUESTION_NUMBER": "293",
+  "QUESTION_TEXT": "Uma empresa definiu como resultado desejado de um Cenário de Negócios 'melhorar significativamente o atendimento ao cliente'. Qual ajuste tornaria esse resultado mais adequado às características recomendadas pelo Padrão TOGAF®?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Melhorar o atendimento por meio de tecnologias mais modernas.",
+    "( B ) Buscar continuamente a excelência no atendimento ao cliente.",
+    "( C ) Reduzir o tempo médio de atendimento de 20 para 10 minutos em seis meses.",
+    "( D ) Adotar uma solução tecnológica que favoreça a satisfação dos clientes."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, um bom Cenário de Negócios (Business Scenario) deve apresentar características SMART:\n\n- Específico (Specific): definir claramente o que precisa ser feito no negócio.\n- Mensurável (Measurable): estabelecer métricas claras de sucesso.\n- Acionável (Actionable): permitir a segmentação do problema e fornecer uma base para determinar os elementos e planos da solução.\n- Realista (Realistic): considerar as limitações físicas, de tempo e de custo.\n- Delimitado no tempo (Time-bound): estabelecer um limite temporal claro para a oportunidade de solução.\n\nA alternativa correta apresenta um resultado específico, mensurável e delimitado no tempo, além de fornecer uma base concreta para planejar ações. Sua viabilidade deve ser avaliada considerando as restrições da empresa.\n\nO objetivo final não é produzir um Cenário de Negócios, mas alcançar os resultados de negócio desejados.",
+  "CORRECT_ANSWER": "C",
+  "JSONINDEX": "293",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["BS.1"],
+    "10": ["G176 §1"]
+  },
+  "category": "7. Biblioteca TOGAF",
+  "subject": "Cenários de Negócios"
+},
+{
+  "QUESTION_NUMBER": "294",
+  "QUESTION_TEXT": "Segundo o Padrão TOGAF®, quais são as características de um bom Cenário de Negócios?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Específico, mensurável, acionável, realista e delimitado no tempo.",
+    "( B ) Específico, mensurável, adaptável, reutilizável e rastreável.",
+    "( C ) Simples, modular, acionável, realista e delimitado no tempo.",
+    "( D ) Simples, mensurável, abrangente, reutilizável e rastreável."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, um bom Cenário de Negócios (Business Scenario) deve apresentar as características SMART:\n\n- S – Específico (Specific): definir claramente o que precisa ser feito no negócio.\n- M – Mensurável (Measurable): estabelecer métricas claras de sucesso.\n- A – Acionável (Actionable): segmentar claramente o problema e fornecer uma base para determinar os elementos e planos da solução.\n- R – Realista (Realistic): permitir que o problema seja resolvido considerando as limitações físicas, de tempo e de custo.\n- T – Delimitado no tempo (Time-bound): estabelecer claramente quando a oportunidade de solução expira.\n\nEssas características também devem ser consideradas na definição dos resultados de negócio desejados.",
+  "CORRECT_ANSWER": "A",
+  "JSONINDEX": "294",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["BS.1"],
+    "10": ["G176 §1"]
+  },
+  "category": "7. Biblioteca TOGAF",
+  "subject": "Cenários de Negócios"
+},
+{
+  "QUESTION_NUMBER": "295",
+  "QUESTION_TEXT": "Segundo o Padrão TOGAF®, em quais fases do MDA ocorre principalmente o processo de definição dos Blocos de Construção?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Fase Preliminar e Fases A, B e C.",
+    "( B ) Fases B, C, D e E.",
+    "( C ) Fases A, B, C e D.",
+    "( D ) Fases E, F, G e H."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, o processo de definição dos Blocos de Construção (Building Blocks) ocorre gradualmente ao longo do ADM, principalmente nas fases A, B, C e D.\n\nNa Fase A, é elaborado um modelo de alto nível dos Blocos de Construção candidatos. Nas fases B, C e D, são identificados os blocos existentes e detalhados os blocos necessários à Arquitetura Alvo.\n\nEsse processo é evolutivo e iterativo, pois novas informações sobre as funcionalidades requeridas, as restrições da arquitetura e a disponibilidade de produtos podem influenciar a escolha e o conteúdo dos Blocos de Construção.",
+  "CORRECT_ANSWER": "C",
+  "JSONINDEX": "295",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["33.3"],
+    "10": ["{S4} §5.3.2"]
+  },
+  "category": "6. Conteúdo",
+  "subject": "Blocos de Construção"
+},
+{
+  "QUESTION_NUMBER": "296",
+  "QUESTION_TEXT": "De acordo com o Padrão TOGAF®, como ocorre a evolução dos Blocos de Construção de Arquitetura para os Blocos de Construção de Solução?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Os blocos de solução existentes determinam os objetivos dos blocos de arquitetura.",
+    "( B ) Os blocos de arquitetura selecionados são refinados iterativamente até chegar aos blocos de solução.",
+    "( C ) Os blocos de arquitetura e os blocos de solução são definidos de forma independente.",
+    "( D ) Os blocos de arquitetura são substituídos por blocos de solução no início do ADM."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, inicialmente são identificados os Blocos de Construção de Arquitetura (Architecture Building Blocks – ABBs) necessários para atender às metas e aos objetivos de negócio.\n\nO conjunto de ABBs selecionados é então refinado por meio de um processo iterativo até chegar a um conjunto de Blocos de Construção de Solução (Solution Building Blocks – SBBs).\n\nOs SBBs podem corresponder a produtos disponíveis no mercado ou a soluções desenvolvidas especificamente para atender às necessidades da empresa.",
+  "CORRECT_ANSWER": "B",
+  "JSONINDEX": "296",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["33.3"],
+    "10": ["{S4} §5.3.2"]
+  },
+  "category": "6. Conteúdo",
+  "subject": "Blocos de Construção"
+},
+{
+  "QUESTION_NUMBER": "297",
+  "QUESTION_TEXT": "Durante a Análise de Diferenças nas fases B, C e D do MDA, o que deve ser identificado em relação aos Blocos de Construção?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Os blocos mantidos, os eliminados, os novos e as lacunas existentes.",
+    "( B ) Apenas os novos blocos necessários à Arquitetura Alvo.",
+    "( C ) Apenas os blocos existentes que podem ser reutilizados.",
+    "( D ) Os blocos de solução que já foram adquiridos pela empresa."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, durante a Análise de Diferenças (Gap Analysis) nas fases B, C e D do ADM, devem ser identificados:\n\n- Os Blocos de Construção mantidos (Carried-over Building Blocks);\n- Os Blocos de Construção eliminados (Eliminated Building Blocks);\n- Os novos Blocos de Construção (New Building Blocks);\n- As lacunas existentes (Gaps) e a abordagem para tratá-las, por exemplo, por meio de desenvolvimento ou aquisição.\n\nEssa análise contribui para identificar as mudanças necessárias entre a Arquitetura de Linha de Base (Baseline Architecture) e a Arquitetura Alvo (Target Architecture).",
+  "CORRECT_ANSWER": "A",
+  "JSONINDEX": "297",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["33.3"],
+    "10": ["{S4} §5.3.2"]
+  },
+  "category": "6. Conteúdo",
+  "subject": "Blocos de Construção"
+},
+{
+  "QUESTION_NUMBER": "298",
+  "QUESTION_TEXT": "Em relação aos Blocos de Construção, qual atividade é realizada na Fase E do ADM?",
+  "POSSIBLE_ANSWERS": [
+    "( A ) Elaborar um modelo de alto nível dos blocos candidatos.",
+    "( B ) Desenvolver a descrição dos blocos existentes na Arquitetura de Linha de Base.",
+    "( C ) Documentar detalhadamente os blocos necessários à Arquitetura Alvo.",
+    "( D ) Associar as lacunas dos blocos aos Pacotes de Trabalho que irão tratá-las."
+  ],
+  "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, os Blocos de Construção (Building Blocks) evoluem ao longo das fases do ADM.\n\nFase A – Visão da Arquitetura (Architecture Vision): elaboração de um modelo de alto nível dos Blocos de Construção candidatos.\n\nFases B, C e D: identificação dos blocos existentes na Arquitetura de Linha de Base (Baseline Architecture), definição e detalhamento dos blocos necessários à Arquitetura Alvo (Target Architecture) e identificação das lacunas por meio da Análise de Diferenças (Gap Analysis).\n\nFase E – Oportunidades e Soluções (Opportunities and Solutions): associação das lacunas dos Blocos de Construção aos Pacotes de Trabalho (Work Packages) que irão tratá-las.",
+  "CORRECT_ANSWER": "D",
+  "JSONINDEX": "298",
+  "Probability": 1,
+  "versions": ["9", "10"],
+  "klp": {
+    "9": ["33.3"],
+    "10": ["{S4} §5.3.2"]
+  },
+  "category": "6. Conteúdo",
+  "subject": "Blocos de Construção"
 },
 ];
 
