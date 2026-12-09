@@ -30,7 +30,7 @@ const questions_en = [
         "( C ) Description of the Current Scenario.",
         "( D ) Implications."
     ],
-    "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, the recommended template for Architecture Principles consists of four elements:\n\n- Name: represents the essence of the principle and should be easy to remember.\n- Statement: communicates the fundamental rule in a concise, clear, and unambiguous manner.\n- Rationale: highlights the business benefits of adhering to the principle and its relationship to other principles.\n- Implications: describes the impacts and consequences of adopting the principle for both business and IT, considering the resources, costs, and activities required to put it into practice.\n\nThe Description of the Current Scenario is not part of the template recommended by the TOGAF Standard."
+    "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, the recommended template for Architecture Principles consists of four elements:\n\n- Name: represents the essence of the principle and should be easy to remember.\n- Statement: communicates the fundamental rule in a concise, clear, and unambiguous manner.\n- Rationale: highlights the business benefits of adhering to the principle and its relationship to other principles.\n- Implications: describes the impacts and consequences of adopting the principle for both business and IT, considering the resources, costs, and activities required to put it into practice.\n\nThe Description of the Current Scenario is not part of the template recommended by the TOGAF Standard.",
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "2",
     "Probability": 1,
@@ -4230,8 +4230,9 @@ const questions_en = [
         "CORRECT_ANSWER": "A",
         "JSONINDEX": "188",
         "Probability": 1,
-        "versions": ["10"],
+        "versions": ["9","10"],
         "klp": {
+            "9": ["32.2.9"],
             "10": ["{S4} §4.2.9"]
         },
         "category": "2. ADM",
@@ -4273,7 +4274,7 @@ const questions_en = [
         "Probability": 1,
         "versions": ["9", "10"],
         "klp": {
-            "9": ["5.4"],
+            "9": ["5.4", "32.2.17"],
             "10": ["{S4} §4.2.17"]
         },
         "category": "2. ADM",
@@ -4565,7 +4566,7 @@ const questions_en = [
     "Probability": 1,
     "versions": ["9", "10"],
     "klp": {
-        "9": ["6.4"],
+        "9": ["6.4", "32.2.8"],
         "10": ["{S4} §4.2.8"]
     },
     "category": "2. ADM",
@@ -4586,7 +4587,7 @@ const questions_en = [
     "Probability": 1,
     "versions": ["9", "10"],
     "klp": {
-        "9": ["6.4"],
+        "9": ["6.4", "32.2.10"],
         "10": ["{S4} §4.2.10"]
     },
     "category": "2. ADM",
@@ -4607,7 +4608,7 @@ const questions_en = [
     "Probability": 1,
     "versions": ["9", "10"],
     "klp": {
-        "9": ["6.4"],
+        "9": ["6.4", "32.2.12"],
         "10": ["{S4} §4.2.12"]
     },
     "category": "2. ADM",
@@ -4628,7 +4629,7 @@ const questions_en = [
     "Probability": 1,
     "versions": ["9", "10"],
     "klp": {
-        "9": ["6.4"],
+        "9": ["6.4", "32.2.20"],
         "10": ["{S4} §4.2.20"]
     },
     "category": "2. ADM",
@@ -4649,7 +4650,7 @@ const questions_en = [
     "Probability": 1,
     "versions": ["9", "10"],
     "klp": {
-        "9": ["6.4"],
+        "9": ["6.4", "32.2.20"],
         "10": ["{S4} §4.2.20"]
     },
     "category": "2. ADM",
@@ -5008,7 +5009,6 @@ const questions_en = [
     "subject": "5. Phase D"
 },
 
-
 {
     "QUESTION_NUMBER": "226",
     "QUESTION_TEXT": "According to the TOGAF Standard, what are the main objectives of Phase B of the ADM?",
@@ -5128,8 +5128,9 @@ const questions_en = [
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "231",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.3"],
         "10": ["{S4} §4.2.3"]
     },
     "category": "2. ADM",
@@ -5297,8 +5298,9 @@ const questions_en = [
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "240",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.7"],
         "10": ["{S4} §4.2.7"]
     },
     "category": "2. ADM",
@@ -5317,8 +5319,9 @@ const questions_en = [
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "241",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.14"],
         "10": ["{S4} §4.2.14"]
     },
     "category": "2. ADM",
@@ -5422,8 +5425,9 @@ const questions_en = [
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "246",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.15"],
         "10": ["{S4} §4.2.15"]
     },
     "category": "2. ADM",
@@ -5442,8 +5446,9 @@ const questions_en = [
     "CORRECT_ANSWER": "D",
     "JSONINDEX": "247",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.13"],
         "10": ["{S4} §4.2.13"]
     },
     "category": "2. ADM",
@@ -5462,8 +5467,9 @@ const questions_en = [
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "248",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.11"],
         "10": ["{S4} §4.2.11"]
     },
     "category": "2. ADM",
@@ -5482,8 +5488,9 @@ const questions_en = [
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "249",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.2"],
         "10": ["{S4} §4.2.2"]
     },
     "category": "2. ADM",
@@ -5502,8 +5509,14 @@ const questions_en = [
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "250",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": [
+            "32.2.2",
+            "32.2.11",
+            "32.2.13",
+            "32.2.15"
+        ],
         "10": [
             "{S4} §4.2.15",
             "{S4} §4.2.2",
@@ -5580,7 +5593,7 @@ const questions_en = [
 },
 
 {
-    "QUESTION_NUMBER": "253",
+    "QUESTION_NUMBER": "254",
     "QUESTION_TEXT": "Which phase of the ADM aims to ensure that the architecture lifecycle is maintained, that the Architecture Governance Framework is executed, and that the Enterprise Architecture Capability meets current requirements?",
     "POSSIBLE_ANSWERS": [
         "( A ) Preliminary Phase.",
@@ -5590,27 +5603,6 @@ const questions_en = [
     ],
     "EXPLANATION_TEXT": "Explanation: The objectives of Phase H (Architecture Change Management) are to ensure that the architecture lifecycle is maintained, that the Architecture Governance Framework is executed, and that the Enterprise Architecture Capability meets current requirements.",
     "CORRECT_ANSWER": "D",
-    "JSONINDEX": "253",
-    "Probability": 1,
-    "versions": ["9", "10"],
-    "klp": {
-        "9": ["15.1"],
-        "10": ["{S1} §12.1"]
-    },
-    "category": "2. ADM",
-    "subject": "9. Phase H"
-},
-{
-    "QUESTION_NUMBER": "254",
-    "QUESTION_TEXT": "Which of the following is one of the objectives of Phase H of the ADM?",
-    "POSSIBLE_ANSWERS": [
-        "( A ) Define the scope of an architecture initiative.",
-        "( B ) Ensure that the Enterprise Architecture Capability meets current requirements.",
-        "( C ) Finalize the Implementation and Migration Plan.",
-        "( D ) Develop the Target Architectures for the four architecture domains."
-    ],
-    "EXPLANATION_TEXT": "Explanation: One of the objectives of Phase H is to ensure that the Enterprise Architecture Capability continues to meet the current requirements of the organization. The other two objectives are to ensure that the architecture lifecycle is maintained and that the Architecture Governance Framework is executed.",
-    "CORRECT_ANSWER": "B",
     "JSONINDEX": "254",
     "Probability": 1,
     "versions": ["9", "10"],
@@ -5623,15 +5615,15 @@ const questions_en = [
 },
 {
     "QUESTION_NUMBER": "255",
-    "QUESTION_TEXT": "An organization has already established its Enterprise Architecture Capability, defined its Architecture Governance Framework, and completed the implementation of a Target Architecture. Over time, new business needs have emerged and the organization's requirements have changed. Which of the following actions is most appropriate in this context?",
+    "QUESTION_TEXT": "Which of the following is one of the objectives of Phase H of the ADM?",
     "POSSIBLE_ANSWERS": [
-        "( A ) Conduct Compliance Assessments to ensure that implementation projects conform to the originally defined Target Architecture.",
-        "( B ) Establish the organizational structure and processes required to develop an Enterprise Architecture Capability.",
-        "( C ) Ensure that the architecture lifecycle is maintained and that the Enterprise Architecture Capability meets current requirements.",
-        "( D ) Define a new Architecture Vision and obtain approval of the Statement of Architecture Work."
+        "( A ) Define the scope of an architecture initiative.",
+        "( B ) Ensure that the Enterprise Architecture Capability meets current requirements.",
+        "( C ) Finalize the Implementation and Migration Plan.",
+        "( D ) Develop the Target Architectures for the four architecture domains."
     ],
-    "EXPLANATION_TEXT": "Explanation: Enterprise Architecture must evolve as the organization's requirements change. In this context, the objectives of Phase H are to ensure that the architecture lifecycle is maintained, that the Architecture Governance Framework is executed, and that the Enterprise Architecture Capability meets current requirements. Option A is associated with Phase G, option B with the Preliminary Phase, and option D with Phase A. The emergence of new business needs does not necessarily require the initiation of a new ADM cycle.",
-    "CORRECT_ANSWER": "C",
+    "EXPLANATION_TEXT": "Explanation: One of the objectives of Phase H is to ensure that the Enterprise Architecture Capability continues to meet the current requirements of the organization. The other two objectives are to ensure that the architecture lifecycle is maintained and that the Architecture Governance Framework is executed.",
+    "CORRECT_ANSWER": "B",
     "JSONINDEX": "255",
     "Probability": 1,
     "versions": ["9", "10"],
@@ -5644,6 +5636,27 @@ const questions_en = [
 },
 {
     "QUESTION_NUMBER": "256",
+    "QUESTION_TEXT": "An organization has already established its Enterprise Architecture Capability, defined its Architecture Governance Framework, and completed the implementation of a Target Architecture. Over time, new business needs have emerged and the organization's requirements have changed. Which of the following actions is most appropriate in this context?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Conduct Compliance Assessments to ensure that implementation projects conform to the originally defined Target Architecture.",
+        "( B ) Establish the organizational structure and processes required to develop an Enterprise Architecture Capability.",
+        "( C ) Ensure that the architecture lifecycle is maintained and that the Enterprise Architecture Capability meets current requirements.",
+        "( D ) Define a new Architecture Vision and obtain approval of the Statement of Architecture Work."
+    ],
+    "EXPLANATION_TEXT": "Explanation: Enterprise Architecture must evolve as the organization's requirements change. In this context, the objectives of Phase H are to ensure that the architecture lifecycle is maintained, that the Architecture Governance Framework is executed, and that the Enterprise Architecture Capability meets current requirements. Option A is associated with Phase G, option B with the Preliminary Phase, and option D with Phase A. The emergence of new business needs does not necessarily require the initiation of a new ADM cycle.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "256",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["15.1"],
+        "10": ["{S1} §12.1"]
+    },
+    "category": "2. ADM",
+    "subject": "9. Phase H"
+},
+{
+    "QUESTION_NUMBER": "257",
     "QUESTION_TEXT": "Which of the following is an objective of the Requirements Management phase of the ADM, according to the TOGAF® Standard?",
     "POSSIBLE_ANSWERS": [
         "( A ) Define all architecture requirements before the start of Phase A.",
@@ -5653,27 +5666,6 @@ const questions_en = [
     ],
     "EXPLANATION_TEXT": "Explanation: One of the objectives of the Requirements Management phase is to ensure that relevant architecture requirements are available for use by each ADM phase as the phase is executed. The Requirements Management phase operates continuously throughout the ADM cycle.",
     "CORRECT_ANSWER": "C",
-    "JSONINDEX": "256",
-    "Probability": 1,
-    "versions": ["9", "10"],
-    "klp": {
-        "9": ["16.1"],
-        "10": ["{S1} §13.1"]
-    },
-    "category": "2. ADM",
-    "subject": "Requirements Management"
-},
-{
-    "QUESTION_NUMBER": "257",
-    "QUESTION_TEXT": "During the execution of Phase D of the ADM, the architecture team identifies new requirements that may also affect the other architectures. According to the objectives of the Requirements Management phase of the TOGAF® Standard, how should these requirements be addressed?",
-    "POSSIBLE_ANSWERS": [
-        "( A ) They should be managed by Phase D until the Technology Architecture is completed.",
-        "( B ) They should be forwarded to Phase H, which is responsible for Architecture Change Management.",
-        "( C ) They should be consolidated in Phase E, together with the requirements identified in the other architecture domains.",
-        "( D ) They should be managed by the Requirements Management phase and made available to the relevant ADM phases."
-    ],
-    "EXPLANATION_TEXT": "Explanation: The Requirements Management phase operates throughout the ADM cycle. Its objectives include managing architecture requirements identified during any execution of the ADM cycle or a phase and ensuring that relevant architecture requirements are available for use by each phase as it is executed.",
-    "CORRECT_ANSWER": "D",
     "JSONINDEX": "257",
     "Probability": 1,
     "versions": ["9", "10"],
@@ -5686,6 +5678,27 @@ const questions_en = [
 },
 {
     "QUESTION_NUMBER": "258",
+    "QUESTION_TEXT": "During the execution of Phase D of the ADM, the architecture team identifies new requirements that may also affect the other architectures. According to the objectives of the Requirements Management phase of the TOGAF® Standard, how should these requirements be addressed?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) They should be managed by Phase D until the Technology Architecture is completed.",
+        "( B ) They should be forwarded to Phase H, which is responsible for Architecture Change Management.",
+        "( C ) They should be consolidated in Phase E, together with the requirements identified in the other architecture domains.",
+        "( D ) They should be managed by the Requirements Management phase and made available to the relevant ADM phases."
+    ],
+    "EXPLANATION_TEXT": "Explanation: The Requirements Management phase operates throughout the ADM cycle. Its objectives include managing architecture requirements identified during any execution of the ADM cycle or a phase and ensuring that relevant architecture requirements are available for use by each phase as it is executed.",
+    "CORRECT_ANSWER": "D",
+    "JSONINDEX": "258",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["16.1"],
+        "10": ["{S1} §13.1"]
+    },
+    "category": "2. ADM",
+    "subject": "Requirements Management"
+},
+{
+    "QUESTION_NUMBER": "259",
     "QUESTION_TEXT": "During an architecture effort, the following statements were recorded. Which of them represents a Requirement, according to the definition in the TOGAF® Standard?",
     "POSSIBLE_ANSWERS": [
         "( A ) Reducing operational costs is a strategic priority for the organization.",
@@ -5695,27 +5708,6 @@ const questions_en = [
     ],
     "EXPLANATION_TEXT": "Explanation: According to the TOGAF® Standard, a Requirement is a statement of need that must be met by a particular architecture or work package. Option B expresses a specific need that must be met by the Target Architecture. The other options represent, respectively, a strategic driver, an Architecture Principle, and an implementation-related decision.",
     "CORRECT_ANSWER": "B",
-    "JSONINDEX": "258",
-    "Probability": 1,
-    "versions": ["9", "10"],
-    "klp": {
-        "9": ["3.61"],
-        "10": ["{S0} §4.64"]
-    },
-    "category": "2. ADM",
-    "subject": "Requirements Management"
-},
-{
-    "QUESTION_NUMBER": "259",
-    "QUESTION_TEXT": "According to the TOGAF® Standard, a statement of need that must be met by a particular architecture or work package corresponds to which of the following concepts?",
-    "POSSIBLE_ANSWERS": [
-        "( A ) Requirement.",
-        "( B ) Architecture Principle.",
-        "( C ) Constraint.",
-        "( D ) Concern."
-    ],
-    "EXPLANATION_TEXT": "Explanation: According to the TOGAF® Standard, a Requirement is a statement of need that must be met by a particular architecture or work package.",
-    "CORRECT_ANSWER": "A",
     "JSONINDEX": "259",
     "Probability": 1,
     "versions": ["9", "10"],
@@ -5728,6 +5720,27 @@ const questions_en = [
 },
 {
     "QUESTION_NUMBER": "260",
+    "QUESTION_TEXT": "According to the TOGAF® Standard, a statement of need that must be met by a particular architecture or work package corresponds to which of the following concepts?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Requirement.",
+        "( B ) Architecture Principle.",
+        "( C ) Constraint.",
+        "( D ) Concern."
+    ],
+    "EXPLANATION_TEXT": "Explanation: According to the TOGAF® Standard, a Requirement is a statement of need that must be met by a particular architecture or work package.",
+    "CORRECT_ANSWER": "A",
+    "JSONINDEX": "260",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["3.61"],
+        "10": ["{S0} §4.64"]
+    },
+    "category": "2. ADM",
+    "subject": "Requirements Management"
+},
+{
+    "QUESTION_NUMBER": "261",
     "QUESTION_TEXT": "During the execution of the ADM, new information is collected that invalidates some aspects of the architecture defined in previous phases. According to the TOGAF® Standard, which deliverable aims to identify the necessary changes to the architecture requirements and specifications, as well as the implications of these changes?",
     "POSSIBLE_ANSWERS": [
         "( A ) Architecture Requirements Specification.",
@@ -5737,18 +5750,18 @@ const questions_en = [
     ],
     "EXPLANATION_TEXT": "Explanation: The purpose of the Requirements Impact Assessment is to assess the current architecture requirements and specifications to identify the necessary changes and their implications. The Architecture Requirements Specification, on the other hand, documents the requirements that the architecture must meet. It may be updated as a result of the Requirements Impact Assessment, but its purpose is not to assess the implications of these changes.",
     "CORRECT_ANSWER": "C",
-    "JSONINDEX": "260",
+    "JSONINDEX": "261",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
-        "9": [],
+        "9": ["32.2.18"],
         "10": ["{S4} §4.2.18"]
     },
     "category": "2. ADM",
     "subject": "Requirements Management"
 },
 {
-    "QUESTION_NUMBER": "261",
+    "QUESTION_NUMBER": "262",
     "QUESTION_TEXT": "According to the TOGAF® Standard, which concept represents a statement of difference between two states and is used in the context of analyzing the Baseline and Target Architectures?",
     "POSSIBLE_ANSWERS": [
         "( A ) Requirement.",
@@ -5758,7 +5771,7 @@ const questions_en = [
     ],
     "EXPLANATION_TEXT": "Explanation: According to the TOGAF® Standard, a Gap is a statement of difference between two states. This concept is used in the context of Gap Analysis between the Baseline Architecture and the Target Architecture. A Requirement is a statement of need that must be met by a particular architecture or work package. A Constraint is a limitation or condition that restricts the possibilities of an architecture or its implementation. A Transition Architecture is a description of an architecturally significant state between the Baseline Architecture and the Target Architecture.",
     "CORRECT_ANSWER": "C",
-    "JSONINDEX": "261",
+    "JSONINDEX": "262",
     "Probability": 1,
     "versions": ["9","10"],
     "klp": {
@@ -5769,7 +5782,7 @@ const questions_en = [
     "subject": "Gap Analysis"
 },
 {
-    "QUESTION_NUMBER": "262",
+    "QUESTION_NUMBER": "263",
     "QUESTION_TEXT": "Which of the following statements is correct regarding the use of the TOGAF® Standard with different architectural styles?",
     "POSSIBLE_ANSWERS": [
         "( A ) The TOGAF® Standard establishes an architectural style that must be adopted throughout the organization.",
@@ -5779,7 +5792,7 @@ const questions_en = [
     ],
     "EXPLANATION_TEXT": "Explanation: The TOGAF® Standard is a generic, flexible, and extensible framework intended to be used in a wide variety of environments. An organization's Architecture Landscape may contain architecture work developed using different architectural styles, provided that stakeholder needs are appropriately addressed.",
     "CORRECT_ANSWER": "B",
-    "JSONINDEX": "262",
+    "JSONINDEX": "263",
     "Probability": 1,
     "versions": ["9"],
     "klp": {
@@ -5789,7 +5802,7 @@ const questions_en = [
     "subject": "ADM and Architecture Styles"
 },
 {
-    "QUESTION_NUMBER": "263",
+    "QUESTION_NUMBER": "264",
     "QUESTION_TEXT": "An organization wishes to use the TOGAF® Standard to develop an architecture following a specific architectural style, such as Service-Oriented Architecture (SOA). Which of the following approaches is recommended?",
     "POSSIBLE_ANSWERS": [
         "( A ) Adapt the models, viewpoints, and tools to the characteristics of that architectural style.",

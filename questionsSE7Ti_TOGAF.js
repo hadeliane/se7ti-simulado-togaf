@@ -315,7 +315,7 @@ const questions = [
         "( A ) Identificar riscos e oportunidades ao comparar arquiteturas linha de base e alvo.",
         "( B ) Criar o modelo de arquitetura detalhada para a organização.",
         "( C ) Definir os princípios arquiteturais para governança corporativa.",
-        "( D ) Desenvolver o roMDAap de transição das arquiteturas."
+        "( D ) Desenvolver o Roadmap de transição das arquiteturas."
     ],
     "EXPLANATION_TEXT": "Explicação: O principal objetivo da Análise de Diferenças é identificar lacunas, riscos e oportunidades ao comparar a arquitetura linha de base com a arquitetura alvo, apoiando o planejamento das mudanças organizacionais.",
     "CORRECT_ANSWER": "A",
@@ -354,14 +354,14 @@ const questions = [
 
 {
     "QUESTION_NUMBER": "17",
-    "QUESTION_TEXT": "De acordo com o Padrão TOGAF®, como a Análise de Diferenças apoia o desenvolvimento do RoMDAap de Implementação?",
+    "QUESTION_TEXT": "De acordo com o Padrão TOGAF®, como a Análise de Diferenças apoia o desenvolvimento do Roadmap de Implementação?",
     "POSSIBLE_ANSWERS": [
         "( A ) Identificando as diferenças que precisam ser preenchidas antes do desenvolvimento das soluções.",
         "( B ) Determinando os critérios de aceitação para novos sistemas.",
         "( C ) Estabelecendo diretrizes para as rodadas iterativas do MDA.",
         "( D ) Mapeando as prioridades organizacionais no momento atual."
     ],
-    "EXPLANATION_TEXT": "Explicação: A Análise de Diferenças apoia o desenvolvimento do RoMDAap de Implementação ao identificar as lacunas que precisam ser tratadas, ajudando a priorizar iniciativas para alcançar a arquitetura alvo.",
+    "EXPLANATION_TEXT": "Explicação: A Análise de Diferenças apoia o desenvolvimento do Roadmap de Implementação ao identificar as lacunas que precisam ser tratadas, ajudando a priorizar iniciativas para alcançar a arquitetura alvo.",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "17",
     "Probability": 1,
@@ -2376,7 +2376,7 @@ const questions = [
             "( A ) A documentação técnica e a documentação de negócio usadas em projetos de transformação.",
             "( B ) Os interesses das partes interessadas internas e externas envolvidas na governança.",
             "( C ) Conceitos e terminologia de padrões relevantes com a terminologia comumente aceita e familiar à maioria dos leitores do Padrão TOGAF®.",
-            "( D ) A arquitetura atual da empresa e a arquitetura futura definida no roMDAap."
+            "( D ) A arquitetura atual da empresa e a arquitetura futura definida no Roadmap."
         ],
         "EXPLANATION_TEXT": "Explicação: O Padrão TOGAF® procura equilibrar conceitos e terminologia derivados de padrões relevantes com uma terminologia comumente aceita e familiar à maioria dos seus leitores.",
         "CORRECT_ANSWER": "C",
@@ -4241,8 +4241,9 @@ const questions = [
         "CORRECT_ANSWER": "A",
         "JSONINDEX": "188",
         "Probability": 1,
-        "versions": ["10"],
+        "versions": ["9","10"],
         "klp": {
+            "9": ["32.2.9"],
             "10": ["{S4} §4.2.9"]
         },
         "category": "2. ADM",
@@ -4257,13 +4258,13 @@ const questions = [
             "( C ) Sim, pois trabalhos originados do planejamento de migração não precisam de uma Requisição de Trabalho de Arquitetura",
             "( D ) Não, pois esse documento só pode ser criado após a aprovação de uma Solicitação de Mudança de Arquitetura"
         ],
-        "EXPLANATION_TEXT": "Explicação: A Requisição de Trabalho de Arquitetura pode ser criada como uma saída da Fase Preliminar, como resultado de Solicitações de Mudança de Arquitetura aprovadas ou a partir de termos de referência para trabalhos de arquitetura originados do planejamento de migração. Portanto, sua criação não está restrita à Fase Preliminar.",
+        "EXPLANATION_TEXT": "Explicação: A Requisição de Trabalho de Arquitetura (Request for Architecture Work) pode ser criada como uma saída da Fase Preliminar, como resultado de Solicitações de Mudança de Arquitetura aprovadas ou a partir de termos de referência para trabalhos de arquitetura originados do planejamento de migração. Portanto, sua criação não está restrita à Fase Preliminar.",
         "CORRECT_ANSWER": "B",
         "JSONINDEX": "189",
         "Probability": 1,
         "versions": ["9", "10"],
         "klp": {
-            "9": ["5.4"],
+            "9": ["5.4", "32.2.17"],
             "10": ["{S4} §4.2.17"]
         },
         "category": "2. ADM",
@@ -4278,13 +4279,13 @@ const questions = [
             "( C ) Solicitação de Mudança de Arquitetura",
             "( D ) Requisição de Trabalho de Arquitetura"
         ],
-        "EXPLANATION_TEXT": "Explicação: A Requisição de Trabalho de Arquitetura é o documento enviado pela organização patrocinadora à organização de arquitetura para desencadear o início de um ciclo de desenvolvimento de Arquitetura Em geral, as informações contidas nesse documento devem ser apresentadas em alto nível.",
+        "EXPLANATION_TEXT": "Explicação: A Requisição de Trabalho de Arquitetura (Request for Architecture Work) é o documento enviado pela organização patrocinadora à organização de arquitetura para desencadear o início de um ciclo de desenvolvimento de Arquitetura Em geral, as informações contidas nesse documento devem ser apresentadas em alto nível.",
         "CORRECT_ANSWER": "D",
         "JSONINDEX": "190",
         "Probability": 1,
         "versions": ["9", "10"],
         "klp": {
-            "9": ["5.4"],
+            "9": ["5.4", "32.2.17"],
             "10": ["{S4} §4.2.17"]
         },
         "category": "2. ADM",
@@ -4562,7 +4563,6 @@ const questions = [
     "subject": "Resumão das Fases"
 },
 
-
 {
     "QUESTION_NUMBER": "204",
     "QUESTION_TEXT": "Qual é o principal propósito da Visão da Arquitetura, segundo o Padrão TOGAF®?",
@@ -4572,13 +4572,13 @@ const questions = [
         "( C ) Avaliar os níveis de capacidade e maturidade da organização antes do desenvolvimento detalhado da Arquitetura",
         "( D ) Estabelecer um processo planejado e gerenciado para a comunicação com as partes interessadas."
     ],
-    "EXPLANATION_TEXT": "Explicação: A Visão da Arquitetura fornece um resumo das mudanças esperadas na organização como resultado da implantação bem-sucedida da Arquitetura Alvo. Seu propósito é proporcionar às principais partes interessadas um resultado formalmente acordado, facilitando a comunicação e permitindo que os arquitetos se concentrem nos detalhes necessários para validar a viabilidade da Arquitetura",
+    "EXPLANATION_TEXT": "Explicação: A Visão da Arquitetura (Architecture Vision), elaborada na Fase A, fornece um resumo das mudanças esperadas na organização como resultado da implantação bem-sucedida da Arquitetura Alvo. Seu propósito é proporcionar às principais partes interessadas um resultado formalmente acordado, facilitando a comunicação e permitindo que os arquitetos se concentrem nos detalhes necessários para validar a viabilidade da Arquitetura",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "204",
     "Probability": 1,
     "versions": ["9", "10"],
     "klp": {
-        "9": ["6.4"],
+        "9": ["6.4", "32.2.8"],
         "10": ["{S4} §4.2.8"]
     },
     "category": "2. ADM",
@@ -4593,13 +4593,13 @@ const questions = [
         "( C ) Compreender os níveis de capacidade da Linha de Base e da capacidade alvo da organização antes do detalhamento da Arquitetura",
         "( D ) Definir os mecanismos de comunicação necessários para obter a aprovação das partes interessadas."
     ],
-    "EXPLANATION_TEXT": "Explicação: A Avaliação de Capacidade tem como propósito compreender os níveis de capacidade da Linha de Base e da capacidade alvo da organização antes de iniciar uma definição detalhada da Arquitetura Essa avaliação considera as capacidades da organização, da função de TI e da função de arquitetura, além da prontidão para a transformação.",
+    "EXPLANATION_TEXT": "Explicação: A Avaliação de Capacidade (Capability Assessment) tem como propósito compreender os níveis de capacidade da Linha de Base e da capacidade alvo da organização antes de iniciar uma definição detalhada da Arquitetura Essa avaliação considera as capacidades da organização, da função de TI e da função de arquitetura, além da prontidão para a transformação.",
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "205",
     "Probability": 1,
     "versions": ["9", "10"],
     "klp": {
-        "9": ["6.4"],
+        "9": ["6.4", "32.2.10"],
         "10": ["{S4} §4.2.10"]
     },
     "category": "2. ADM",
@@ -4614,7 +4614,7 @@ const questions = [
         "( C ) Estabelecer o escopo e a abordagem do trabalho de arquitetura, incluindo os critérios para avaliar seu sucesso.",
         "( D ) Avaliar a capacidade da organização para desenvolver e implementar a Arquitetura Alvo."
     ],
-    "EXPLANATION_TEXT": "Explicação: O Plano de Comunicações permite que informações relevantes sobre a Arquitetura Corporativa sejam transmitidas às partes interessadas adequadas, no momento certo, dentro de um processo planejado e gerenciado. A comunicação eficaz é considerada um Fator Crítico de Sucesso para a Arquitetura Corporativa.",
+    "EXPLANATION_TEXT": "Explicação: O Plano de Comunicações (Communications Plan) permite que informações relevantes sobre a Arquitetura Corporativa sejam transmitidas às partes interessadas adequadas, no momento certo, dentro de um processo planejado e gerenciado. A comunicação eficaz é considerada um Fator Crítico de Sucesso para a Arquitetura Corporativa.",
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "206",
     "Probability": 1,
@@ -4635,13 +4635,13 @@ const questions = [
         "( C ) Definir como as informações de arquitetura serão comunicadas às partes interessadas.",
         "( D ) Definir o escopo e a abordagem do ciclo de desenvolvimento de arquitetura, servindo como referência para avaliar a execução do projeto."
     ],
-    "EXPLANATION_TEXT": "Explicação: A Declaração de Trabalho de Arquitetura define o escopo e a abordagem utilizados para completar um ciclo de desenvolvimento de Arquitetura Normalmente, serve como referência para avaliar o sucesso da execução do projeto e pode constituir a base de um acordo contratual entre o fornecedor e o consumidor de serviços de Arquitetura",
+    "EXPLANATION_TEXT": "Explicação: A Declaração de Trabalho de Arquitetura (Statement of Architecture Work) define o escopo e a abordagem utilizados para completar um ciclo de desenvolvimento de Arquitetura Normalmente, serve como referência para avaliar o sucesso da execução do projeto e pode constituir a base de um acordo contratual entre o fornecedor e o consumidor de serviços de Arquitetura",
     "CORRECT_ANSWER": "D",
     "JSONINDEX": "207",
     "Probability": 1,
     "versions": ["9", "10"],
     "klp": {
-        "9": ["6.4"],
+        "9": ["6.4", "32.2.20"],
         "10": ["{S4} §4.2.20"]
     },
     "category": "2. ADM",
@@ -4656,13 +4656,13 @@ const questions = [
         "( C ) Documento de Definição de Arquitetura",
         "( D ) Contrato de Arquitetura"
     ],
-    "EXPLANATION_TEXT": "Explicação: A Declaração de Trabalho de Arquitetura é o entregável que estabelece o escopo e a abordagem do ciclo de desenvolvimento de Arquitetura Também pode servir como referência para avaliar o sucesso do projeto e fundamentar um acordo contratual. Não deve ser confundida com a Requisição de Trabalho de Arquitetura, que solicita a realização do trabalho, nem com o Contrato de Arquitetura, associado à formalização de acordos sobre entregas de Arquitetura",
+    "EXPLANATION_TEXT": "Explicação: A Declaração de Trabalho de Arquitetura (Statement of Architecture Work) é o entregável que estabelece o escopo e a abordagem do ciclo de desenvolvimento de Arquitetura Também pode servir como referência para avaliar o sucesso do projeto e fundamentar um acordo contratual. Não deve ser confundida com a Requisição de Trabalho de Arquitetura, que solicita a realização do trabalho, nem com o Contrato de Arquitetura, associado à formalização de acordos sobre entregas de Arquitetura",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "208",
     "Probability": 1,
     "versions": ["9", "10"],
     "klp": {
-        "9": ["6.4"],
+        "9": ["6.4", "32.2.20"],
         "10": ["{S4} §4.2.20"]
     },
     "category": "2. ADM",
@@ -5024,11 +5024,11 @@ const questions = [
     "QUESTION_TEXT": "Segundo o Padrão TOGAF®, quais são os principais objetivos da Fase B do MDA?",
     "POSSIBLE_ANSWERS": [
         "( A ) Desenvolver a Arquitetura Linha de Base de Negócio e definir os projetos de implementação necessários para alcançar os objetivos estratégicos.",
-        "( B ) Desenvolver a Arquitetura Alvo de Negócio e identificar componentes candidatos ao RoMDAap de Arquitetura a partir das diferenças entre as arquiteturas Linha de Base e Alvo.",
+        "( B ) Desenvolver a Arquitetura Alvo de Negócio e identificar componentes candidatos ao Roadmap de Arquitetura a partir das diferenças entre as arquiteturas Linha de Base e Alvo.",
         "( C ) Desenvolver a Arquitetura Linha de Base de Negócio e a Arquitetura Alvo de Negócio.",
         "( D ) Desenvolver a Arquitetura Alvo de Negócio e elaborar um plano detalhado de migração para a implementação das soluções."
     ],
-    "EXPLANATION_TEXT": "Explicação: A Fase B tem como objetivos desenvolver a Arquitetura Alvo de Negócio, descrevendo como a organização precisa operar para alcançar seus objetivos e responder aos direcionadores estratégicos definidos na Visão da Arquitetura, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas. Também deve identificar componentes candidatos ao RoMDAap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Negócio.",
+    "EXPLANATION_TEXT": "Explicação: A Fase B tem como objetivos desenvolver a Arquitetura Alvo de Negócio, descrevendo como a organização precisa operar para alcançar seus objetivos e responder aos direcionadores estratégicos definidos na Visão da Arquitetura, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas. Também deve identificar componentes candidatos ao Roadmap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Negócio.",
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "226",
     "Probability": 1,
@@ -5046,10 +5046,10 @@ const questions = [
     "POSSIBLE_ANSWERS": [
         "( A ) Definir os Blocos de Construção de Solução correspondentes à arquitetura definida.",
         "( B ) Elaborar o plano detalhado de migração dos dados entre os sistemas existentes e os novos aplicativos.",
-        "( C ) Identificar componentes candidatos ao RoMDAap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Dados.",
+        "( C ) Identificar componentes candidatos ao Roadmap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Dados.",
         "( D ) Identificar exclusivamente as diferenças entre as arquiteturas Linha de Base e Alvo de Aplicativos."
     ],
-    "EXPLANATION_TEXT": "Explicação: A atividade de Arquitetura de Dados da Fase C tem dois objetivos principais: desenvolver a Arquitetura Alvo de Dados que viabilize a Arquitetura de Negócio e a Visão da Arquitetura, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas; e identificar componentes candidatos ao RoMDAap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Dados.",
+    "EXPLANATION_TEXT": "Explicação: A atividade de Arquitetura de Dados da Fase C tem dois objetivos principais: desenvolver a Arquitetura Alvo de Dados que viabilize a Arquitetura de Negócio e a Visão da Arquitetura, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas; e identificar componentes candidatos ao Roadmap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Dados.",
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "227",
     "Probability": 1,
@@ -5070,7 +5070,7 @@ const questions = [
         "( C ) Desenvolver a Arquitetura Alvo de Tecnologia que permita implementar os componentes de aplicativos identificados.",
         "( D ) Identificar os projetos de implementação e estabelecer o cronograma detalhado de migração dos aplicativos."
     ],
-    "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Arquitetura de Aplicativos na Fase C é desenvolver a Arquitetura Alvo de Aplicativos que viabilize a Arquitetura de Negócio e a Visão da Arquitetura, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas. Outro objetivo é identificar componentes candidatos ao RoMDAap de Arquitetura a partir das diferenças entre as arquiteturas Linha de Base e Alvo de Aplicativos.",
+    "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Arquitetura de Aplicativos na Fase C é desenvolver a Arquitetura Alvo de Aplicativos que viabilize a Arquitetura de Negócio e a Visão da Arquitetura, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas. Outro objetivo é identificar componentes candidatos ao Roadmap de Arquitetura a partir das diferenças entre as arquiteturas Linha de Base e Alvo de Aplicativos.",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "228",
     "Probability": 1,
@@ -5091,7 +5091,7 @@ const questions = [
         "( C ) Estabelecer os padrões tecnológicos que deverão ser utilizados nos projetos, independentemente das demais arquiteturas.",
         "( D ) Viabilizar a Visão da Arquitetura e a entrega dos blocos de construção alvo de Negócio, Dados e Aplicativos por meio de componentes e serviços de tecnologia."
     ],
-    "EXPLANATION_TEXT": "Explicação: A Fase D tem como objetivo desenvolver a Arquitetura Alvo de Tecnologia que permita concretizar a Visão da Arquitetura e os blocos de construção alvo de Negócio, Dados e Aplicativos por meio de componentes e serviços de tecnologia, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas. Também deve identificar componentes candidatos ao RoMDAap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Tecnologia.",
+    "EXPLANATION_TEXT": "Explicação: A Fase D tem como objetivo desenvolver a Arquitetura Alvo de Tecnologia que permita concretizar a Visão da Arquitetura e os blocos de construção alvo de Negócio, Dados e Aplicativos por meio de componentes e serviços de tecnologia, considerando a Declaração de Trabalho de Arquitetura e as preocupações das partes interessadas. Também deve identificar componentes candidatos ao Roadmap de Arquitetura com base nas diferenças entre as arquiteturas Linha de Base e Alvo de Tecnologia.",
     "CORRECT_ANSWER": "D",
     "JSONINDEX": "229",
     "Probability": 1,
@@ -5135,12 +5135,13 @@ const questions = [
         "( C ) Declaração de Trabalho de Arquitetura",
         "( D ) Especificação de Requisitos de Arquitetura"
     ],
-    "EXPLANATION_TEXT": "Explicação: O Documento de Definição da Arquitetura reúne os principais artefatos arquiteturais produzidos durante um projeto e informações importantes relacionadas a eles. Abrange os domínios de Negócio, Dados, Aplicativos e Tecnologia, considerando as arquiteturas Linha de Base, de Transição e Alvo. Apresenta uma visão qualitativa da solução, complementando a Especificação de Requisitos de Arquitetura, que apresenta critérios mensuráveis para sua implementação.",
+    "EXPLANATION_TEXT": "Explicação: O Documento de Definição da Arquitetura (Architecture Definition Document) reúne os principais artefatos arquiteturais produzidos durante um projeto e informações importantes relacionadas a eles. Abrange os domínios de Negócio, Dados, Aplicativos e Tecnologia, considerando as arquiteturas Linha de Base, de Transição e Alvo. Apresenta uma visão qualitativa da solução, complementando a Especificação de Requisitos de Arquitetura, que apresenta critérios mensuráveis para sua implementação.",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "231",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.3"],
         "10": ["{S4} §4.2.3"]
     },
     "category": "2. ADM",
@@ -5151,12 +5152,12 @@ const questions = [
     "QUESTION_NUMBER": "232",
     "QUESTION_TEXT": "Quais dos seguintes são objetivos da Fase E do MDA, segundo o Padrão TOGAF®?",
     "POSSIBLE_ANSWERS": [
-        "( A ) Definir a Arquitetura Alvo, realizar a análise de diferenças e identificar os componentes candidatos ao RoMDAap de Arquitetura",
-        "( B ) Gerar a versão inicial completa do RoMDAap de Arquitetura, identificar Arquiteturas de Transição, quando necessárias, e definir os Blocos de Construção de Solução (SBBs).",
+        "( A ) Definir a Arquitetura Alvo, realizar a análise de diferenças e identificar os componentes candidatos ao Roadmap de Arquitetura",
+        "( B ) Gerar a versão inicial completa do Roadmap de Arquitetura, identificar Arquiteturas de Transição, quando necessárias, e definir os Blocos de Construção de Solução (SBBs).",
         "( C ) Finalizar o Plano de Implementação e Migração, priorizar os projetos e confirmar o valor de negócio de cada projeto.",
         "( D ) Avaliar a conformidade da implementação, identificar desvios da arquitetura e estabelecer mecanismos de governança."
     ],
-    "EXPLANATION_TEXT": "Explicação: A Fase E tem como objetivos gerar a versão inicial completa do RoMDAap de Arquitetura, determinar se uma abordagem incremental é necessária e, nesse caso, identificar Arquiteturas de Transição que proporcionem valor contínuo ao negócio, além de definir os SBBs gerais com base nos ABBs para finalizar a Arquitetura Alvo.",
+    "EXPLANATION_TEXT": "Explicação: A Fase E tem como objetivos gerar a versão inicial completa do Roadmap de Arquitetura, determinar se uma abordagem incremental é necessária e, nesse caso, identificar Arquiteturas de Transição que proporcionem valor contínuo ao negócio, além de definir os SBBs gerais com base nos ABBs para finalizar a Arquitetura Alvo.",
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "232",
     "Probability": 1,
@@ -5170,14 +5171,14 @@ const questions = [
 },
 {
     "QUESTION_NUMBER": "233",
-    "QUESTION_TEXT": "Qual fase do MDA tem como objetivo gerar a versão inicial completa do RoMDAap de Arquitetura com base nos resultados das análises de diferenças das Fases B, C e D?",
+    "QUESTION_TEXT": "Qual fase do MDA tem como objetivo gerar a versão inicial completa do Roadmap de Arquitetura com base nos resultados das análises de diferenças das Fases B, C e D?",
     "POSSIBLE_ANSWERS": [
         "( A ) Fase F",
         "( B ) Fase A",
         "( C ) Fase G",
         "( D ) Fase E"
     ],
-    "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Fase E é gerar a versão inicial completa do RoMDAap de Arquitetura, utilizando os resultados das análises de diferenças e os componentes candidatos ao RoMDAap de Arquitetura identificados nas Fases B, C e D.",
+    "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Fase E é gerar a versão inicial completa do Roadmap de Arquitetura, utilizando os resultados das análises de diferenças e os componentes candidatos ao Roadmap de Arquitetura identificados nas Fases B, C e D.",
     "CORRECT_ANSWER": "D",
     "JSONINDEX": "233",
     "Probability": 1,
@@ -5196,7 +5197,7 @@ const questions = [
         "( A ) Identificar Arquiteturas de Transição que proporcionem valor contínuo ao negócio ao longo da implementação.",
         "( B ) Definir os Blocos de Construção de Solução (SBBs) para eliminar a necessidade de uma implementação incremental.",
         "( C ) Redefinir a Arquitetura Alvo para que possa ser implementada em uma única etapa.",
-        "( D ) Gerar RoMDAaps de Arquitetura independentes para cada domínio de Arquitetura"
+        "( D ) Gerar Roadmaps de Arquitetura independentes para cada domínio de Arquitetura"
     ],
     "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Fase E é determinar se uma abordagem incremental é necessária. Nesse caso, devem ser identificadas Arquiteturas de Transição que permitam avançar em direção à Arquitetura Alvo, proporcionando valor contínuo ao negócio.",
     "CORRECT_ANSWER": "A",
@@ -5216,7 +5217,7 @@ const questions = [
     "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual conceito corresponde à descrição formal de um estado da arquitetura em um momento arquiteturalmente significativo?",
     "POSSIBLE_ANSWERS": [
         "( A ) Visão da Arquitetura",
-        "( B ) RoMDAap de Arquitetura",
+        "( B ) Roadmap de Arquitetura",
         "( C ) Arquitetura de Transição.",
         "( D ) Panorama da Arquitetura"
     ],
@@ -5283,7 +5284,7 @@ const questions = [
         "( C ) Fase D.",
         "( D ) Fase G."
     ],
-    "EXPLANATION_TEXT": "Explicação: Na Fase E, os principais Pacotes de Trabalho (Work Package) são identificados e agrupados com base nas diferenças, soluções e dependências identificadas. Esses Pacotes de Trabalho constituem a base para a elaboração do RoMDAap de Arquitetura.",
+    "EXPLANATION_TEXT": "Explicação: Na Fase E, os principais Pacotes de Trabalho (Work Package) são identificados e agrupados com base nas diferenças, soluções e dependências identificadas. Esses Pacotes de Trabalho constituem a base para a elaboração do Roadmap de Arquitetura.",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "238",
     "Probability": 1,
@@ -5297,14 +5298,14 @@ const questions = [
 },
 {
     "QUESTION_NUMBER": "239",
-    "QUESTION_TEXT": "Durante a elaboração do RoMDAap de Arquitetura, uma equipe propõe considerar apenas as diferenças entre a Arquitetura Linha de Base e a Arquitetura Alvo. Quais outros fatores devem ser considerados?",
+    "QUESTION_TEXT": "Durante a elaboração do Roadmap de Arquitetura, uma equipe propõe considerar apenas as diferenças entre a Arquitetura Linha de Base e a Arquitetura Alvo. Quais outros fatores devem ser considerados?",
     "POSSIBLE_ANSWERS": [
         "( A ) Os princípios de arquitetura, os padrões tecnológicos, os modelos de referência e os mecanismos de governança.",
         "( B ) Os pontos de vista de arquitetura, os catálogos existentes, os modelos de dados e os serviços de negócio.",
         "( C ) Os requisitos das partes interessadas, a prontidão para transformação do negócio, as oportunidades e soluções e as restrições de implementação.",
         "( D ) Os contratos de arquitetura, as avaliações de conformidade, as requisições de mudança e os indicadores de desempenho."
     ],
-    "EXPLANATION_TEXT": "Explicação: Na Fase E, a elaboração do RoMDAap de Arquitetura deve considerar não apenas as diferenças identificadas nos domínios de arquitetura, mas também os requisitos das partes interessadas, a prontidão da empresa para a transformação do negócio, as oportunidades e soluções identificadas e as restrições de implementação. O foco deve permanecer na Arquitetura Alvo, proporcionando valor incremental ao negócio.",
+    "EXPLANATION_TEXT": "Explicação: Na Fase E, a elaboração do Roadmap de Arquitetura deve considerar não apenas as diferenças identificadas nos domínios de arquitetura, mas também os requisitos das partes interessadas, a prontidão da empresa para a transformação do negócio, as oportunidades e soluções identificadas e as restrições de implementação. O foco deve permanecer na Arquitetura Alvo, proporcionando valor incremental ao negócio.",
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "239",
     "Probability": 1,
@@ -5318,19 +5319,20 @@ const questions = [
 
 {
     "QUESTION_NUMBER": "240",
-    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual é o propósito do RoMDAap de Arquitetura?",
+    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual é o propósito do Roadmap de Arquitetura?",
     "POSSIBLE_ANSWERS": [
         "( A ) Apresentar os Pacotes de Trabalho em uma linha do tempo, mostrando a progressão da Arquitetura Linha de Base até a Arquitetura Alvo.",
         "( B ) Documentar os requisitos de arquitetura em uma estrutura organizada, estabelecendo os critérios para a implementação das soluções.",
         "( C ) Descrever os componentes da Arquitetura Alvo e seus relacionamentos, detalhando os diferentes domínios de arquitetura.",
         "( D ) Estabelecer os mecanismos de governança da implementação, definindo as responsabilidades e os critérios de conformidade."
     ],
-    "EXPLANATION_TEXT": "Explicação: O RoMDAap de Arquitetura apresenta os Pacotes de Trabalho em uma linha do tempo, mostrando a progressão da Arquitetura Linha de Base até a Arquitetura Alvo e destacando o valor de negócio dos Pacotes de Trabalho em cada etapa. Também identifica as Arquiteturas de Transição necessárias como etapas intermediárias. É desenvolvido incrementalmente ao longo das Fases E e F, considerando os componentes candidatos identificados nas Fases B, C e D.",
+    "EXPLANATION_TEXT": "Explicação: O Roadmap de Arquitetura apresenta os Pacotes de Trabalho em uma linha do tempo, mostrando a progressão da Arquitetura Linha de Base até a Arquitetura Alvo e destacando o valor de negócio dos Pacotes de Trabalho em cada etapa. Também identifica as Arquiteturas de Transição necessárias como etapas intermediárias. É desenvolvido incrementalmente ao longo das Fases E e F, considerando os componentes candidatos identificados nas Fases B, C e D.",
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "240",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.7"],
         "10": ["{S4} §4.2.7"]
     },
     "category": "2. ADM",
@@ -5350,8 +5352,9 @@ const questions = [
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "241",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.14"],
         "10": ["{S4} §4.2.14"]
     },
     "category": "2. ADM",
@@ -5363,11 +5366,11 @@ const questions = [
     "QUESTION_TEXT": "Qual dos seguintes é um objetivo da Fase F do MDA?",
     "POSSIBLE_ANSWERS": [
         "( A ) Desenvolver a Visão da Arquitetura.",
-        "( B ) Finalizar o RoMDAap de Arquitetura e o Plano de Implementação e Migração.",
+        "( B ) Finalizar o Roadmap de Arquitetura e o Plano de Implementação e Migração.",
         "( C ) Desenvolver as Arquiteturas Alvo de Negócio, Dados, Aplicação e Tecnologia.",
         "( D ) Garantir a conformidade da implementação com a Arquitetura Alvo."
     ],
-    "EXPLANATION_TEXT": "Um dos objetivos da Fase F é finalizar o RoMDAap de Arquitetura e o Plano de Implementação e Migração que o suporta.",
+    "EXPLANATION_TEXT": "Um dos objetivos da Fase F é finalizar o Roadmap de Arquitetura e o Plano de Implementação e Migração que o suporta.",
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "242",
     "Probability": 1,
@@ -5381,7 +5384,7 @@ const questions = [
 },
 {
     "QUESTION_NUMBER": "243",
-    "QUESTION_TEXT": "Considere as seguintes afirmativas sobre os objetivos da Fase F do MDA:\n\nI. Finalizar o RoMDAap de Arquitetura e o Plano de Implementação e Migração.\n\nII. Garantir que o Plano de Implementação e Migração esteja coordenado com a abordagem da empresa para gerenciar e implementar mudanças em seu portfólio geral de mudanças.\n\nIII. Garantir que o valor de negócio e o custo dos pacotes de trabalho e das Arquiteturas de Transição sejam compreendidos pelas principais partes interessadas.\n\nIV. Garantir que os projetos de implementação estejam em conformidade com a Arquitetura Alvo.\n\nQuais afirmativas estão corretas?",
+    "QUESTION_TEXT": "Considere as seguintes afirmativas sobre os objetivos da Fase F do MDA:\n\nI. Finalizar o Roadmap de Arquitetura e o Plano de Implementação e Migração.\n\nII. Garantir que o Plano de Implementação e Migração esteja coordenado com a abordagem da empresa para gerenciar e implementar mudanças em seu portfólio geral de mudanças.\n\nIII. Garantir que o valor de negócio e o custo dos pacotes de trabalho e das Arquiteturas de Transição sejam compreendidos pelas principais partes interessadas.\n\nIV. Garantir que os projetos de implementação estejam em conformidade com a Arquitetura Alvo.\n\nQuais afirmativas estão corretas?",
     "POSSIBLE_ANSWERS": [
         "( A ) Apenas I e II.",
         "( B ) Apenas II e IV.",
@@ -5427,11 +5430,11 @@ const questions = [
     "QUESTION_TEXT": "De acordo com a abordagem da Fase F do MDA, qual das seguintes afirmativas está correta?",
     "POSSIBLE_ANSWERS": [
         "( A ) O Plano de Implementação e Migração é desenvolvido independentemente das demais iniciativas de mudança da empresa.",
-        "( B ) O RoMDAap de Arquitetura e o Plano de Implementação e Migração são desenvolvidos pela primeira vez na Fase F.",
+        "( B ) O Roadmap de Arquitetura e o Plano de Implementação e Migração são desenvolvidos pela primeira vez na Fase F.",
         "( C ) O Plano de Implementação e Migração é elaborado em cooperação com os gerentes de projetos e de portfólio, considerando as dependências, os custos e os benefícios dos projetos de migração no contexto das demais atividades da empresa.",
         "( D ) O ciclo de desenvolvimento da arquitetura deve permanecer aberto até que todos os projetos de migração sejam concluídos."
     ],
-    "EXPLANATION_TEXT": "O foco da Fase F é a elaboração do Plano de Implementação e Migração em cooperação com os gerentes de projetos e de portfólio. As versões iniciais do RoMDAap de Arquitetura e do Plano de Implementação e Migração, produzidas na Fase E, são utilizadas como base para a elaboração do plano final. As dependências, os custos e os benefícios dos projetos de migração são avaliados no contexto das demais atividades da empresa. Ao final da fase, o ciclo de desenvolvimento da arquitetura deve ser concluído e as lições aprendidas devem ser documentadas para permitir a melhoria contínua do processo.",
+    "EXPLANATION_TEXT": "O foco da Fase F é a elaboração do Plano de Implementação e Migração em cooperação com os gerentes de projetos e de portfólio. As versões iniciais do Roadmap de Arquitetura e do Plano de Implementação e Migração, produzidas na Fase E, são utilizadas como base para a elaboração do plano final. As dependências, os custos e os benefícios dos projetos de migração são avaliados no contexto das demais atividades da empresa. Ao final da fase, o ciclo de desenvolvimento da arquitetura deve ser concluído e as lições aprendidas devem ser documentadas para permitir a melhoria contínua do processo.",
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "245",
     "Probability": 1,
@@ -5456,8 +5459,9 @@ const questions = [
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "246",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.15"],
         "10": ["{S4} §4.2.15"]
     },
     "category": "2. ADM",
@@ -5476,8 +5480,9 @@ const questions = [
     "CORRECT_ANSWER": "D",
     "JSONINDEX": "247",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.13"],
         "10": ["{S4} §4.2.13"]
     },
     "category": "2. ADM",
@@ -5496,8 +5501,9 @@ const questions = [
     "CORRECT_ANSWER": "A",
     "JSONINDEX": "248",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.11"],
         "10": ["{S4} §4.2.11"]
     },
     "category": "2. ADM",
@@ -5512,12 +5518,13 @@ const questions = [
         "( C ) Estabelecer acordos conjuntos entre parceiros de desenvolvimento e patrocinadores sobre os resultados, a qualidade e a adequação à finalidade de uma arquitetura.",
         "( D ) Formalizar a necessidade de iniciar um novo ciclo de trabalho de arquitetura em resposta a mudanças no ambiente de negócio."
     ],
-    "EXPLANATION_TEXT": "Explicação: Os Contratos de Arquitetura são acordos conjuntos entre parceiros de desenvolvimento e patrocinadores sobre os resultados, a qualidade e a adequação à finalidade de uma arquitetura. Uma abordagem governada para a gestão desses contratos contribui para o monitoramento contínuo das atividades de arquitetura, a adesão aos princípios, padrões e requisitos, a identificação de riscos e a definição clara de responsabilidades e autoridades.",
+    "EXPLANATION_TEXT": "Explicação: Os Contratos de Arquitetura (Architecture Contrac) são acordos conjuntos entre parceiros de desenvolvimento e patrocinadores sobre os resultados, a qualidade e a adequação à finalidade de uma arquitetura. Uma abordagem governada para a gestão desses contratos contribui para o monitoramento contínuo das atividades de arquitetura, a adesão aos princípios, padrões e requisitos, a identificação de riscos e a definição clara de responsabilidades e autoridades.",
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "249",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.2"],
         "10": ["{S4} §4.2.2"]
     },
     "category": "2. ADM",
@@ -5536,8 +5543,14 @@ const questions = [
     "CORRECT_ANSWER": "B",
     "JSONINDEX": "250",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": [
+            "32.2.2",
+            "32.2.11",
+            "32.2.13",
+            "32.2.15"
+        ],
         "10": [
             "{S4} §4.2.15",
             "{S4} §4.2.2",
@@ -5775,8 +5788,9 @@ const questions = [
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "261",
     "Probability": 1,
-    "versions": ["10"],
+    "versions": ["9","10"],
     "klp": {
+        "9": ["32.2.18"],
         "10": ["{S4} §4.2.18"]
     },
     "category": "2. ADM",
