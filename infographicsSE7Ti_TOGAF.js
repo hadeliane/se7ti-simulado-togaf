@@ -34,4 +34,10 @@ const examInfographics = [{
   category: "4. Aplicação do ADM",
   src: "./infographics/aplicação-ADM.png",
   alt: "TOGAF — Resumo da Aplicação do ADM."
-}];
+}, {
+  "category": "3. Técnicas do ADM",
+  "subject": "Princípios",
+  "src": "./infographics/principios.png",
+  "alt": "TOGAF — Resumo dos Princípios de Arquitetura."
+}
+];

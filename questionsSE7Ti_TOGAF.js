@@ -14,7 +14,7 @@ const questions = [
         "Probability": 1,
 	"versions": ["9","10"],
 	"klp": {
-        "9": ["20.1-1"],
+        "9": ["20.1"],
         "10": ["G184 §4.3.3"]
       },
       "category": "3. Técnicas do ADM",
@@ -30,7 +30,7 @@ const questions = [
         "( C ) Descrição do Cenário Atual.",
         "( D ) Implicações."
     ],
-    "EXPLANATION_TEXT": "Explicação: O template recomendado para Princípios de Arquitetura inclui Nome, Declaração, Justificativa e Implicações. O item 'Descrição do Cenário Atual' não faz parte desse modelo.",
+        "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, o template recomendado para Princípios de Arquitetura (Architecture Principles) é composto por quatro elementos:\n\n- Nome (Name): representa a essência do princípio e deve ser fácil de memorizar.\n- Declaração (Statement): expressa a regra fundamental de forma concisa, clara e sem ambiguidades.\n- Justificativa (Rationale): apresenta os benefícios para o negócio decorrentes da adoção do princípio e sua relação com os demais princípios.\n- Implicações (Implications): descreve os impactos e as consequências da adoção do princípio para o negócio e para a TI, considerando os recursos, custos e atividades necessários para colocá-lo em prática.\n\nA Descrição do Cenário Atual não faz parte do template recomendado pelo Padrão TOGAF®.",
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "2",
     "Probability": 1,
@@ -90,7 +90,7 @@ const questions = [
 
 {
     "QUESTION_NUMBER": "5",
-    "QUESTION_TEXT": "Como o Padrão TOGAF recomenda descrever as Implicações de um Princípio de Arquitetura?",
+    "QUESTION_TEXT": "Como o Padrão TOGAF recomenda descrever as implicações de um Princípio de Arquitetura?",
     "POSSIBLE_ANSWERS": [
         "( A ) De forma genérica, aplicável a qualquer contexto.",
         "( B ) Detalhando os impactos operacionais, financeiros e técnicos.",
@@ -103,8 +103,8 @@ const questions = [
     "Probability": 1,
     "versions": ["9","10"],
     "klp": {
-        "9":  ["20.1"],
-        "10": ["{S4} §4.2.4"]
+        "9":  ["20.3"],
+        "10": ["{S2} §2.3"]
     },
     "category": "3. Técnicas do ADM",
     "subject": "Princípios"
@@ -5614,7 +5614,7 @@ const questions = [
 },
 
 {
-    "QUESTION_NUMBER": "253",
+    "QUESTION_NUMBER": "254",
     "QUESTION_TEXT": "Qual fase do MDA tem como objetivos garantir que o ciclo de desenvolvimento da arquitetura seja mantido, que o Framework de Governança da Arquitetura seja executado e que a Capacidade de Arquitetura Corporativa atenda aos requisitos atuais?",
     "POSSIBLE_ANSWERS": [
         "( A ) Fase Preliminar.",
@@ -5624,27 +5624,6 @@ const questions = [
     ],
     "EXPLANATION_TEXT": "Explicação: A Fase H (Gerenciamento de Mudança na Arquitetura) tem como objetivos garantir a continuidade do ciclo de desenvolvimento da arquitetura, a execução do Framework de Governança da Arquitetura e a adequação da Capacidade de Arquitetura Corporativa aos requisitos atuais.",
     "CORRECT_ANSWER": "D",
-    "JSONINDEX": "253",
-    "Probability": 1,
-    "versions": ["9", "10"],
-    "klp": {
-        "9": ["15.1"],
-        "10": ["{S1} §12.1"]
-    },
-    "category": "2. ADM",
-    "subject": "9. Fase H"
-},
-{
-    "QUESTION_NUMBER": "254",
-    "QUESTION_TEXT": "Qual das alternativas a seguir apresenta um dos objetivos da Fase H do MDA?",
-    "POSSIBLE_ANSWERS": [
-        "( A ) Definir o escopo de uma iniciativa de arquitetura.",
-        "( B ) Garantir que a Capacidade de Arquitetura Corporativa atenda aos requisitos atuais.",
-        "( C ) Finalizar o Plano de Implementação e Migração.",
-        "( D ) Desenvolver as Arquiteturas Alvo dos quatro domínios de arquitetura."
-    ],
-    "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Fase H é garantir que a Capacidade de Arquitetura Corporativa continue atendendo aos requisitos atuais da organização. Os outros dois objetivos são garantir que o ciclo de desenvolvimento da arquitetura seja mantido e que o Framework de Governança da Arquitetura seja executado.",
-    "CORRECT_ANSWER": "B",
     "JSONINDEX": "254",
     "Probability": 1,
     "versions": ["9", "10"],
@@ -5657,6 +5636,27 @@ const questions = [
 },
 {
     "QUESTION_NUMBER": "255",
+    "QUESTION_TEXT": "Qual das alternativas a seguir apresenta um dos objetivos da Fase H do MDA?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Definir o escopo de uma iniciativa de arquitetura.",
+        "( B ) Garantir que a Capacidade de Arquitetura Corporativa atenda aos requisitos atuais.",
+        "( C ) Finalizar o Plano de Implementação e Migração.",
+        "( D ) Desenvolver as Arquiteturas Alvo dos quatro domínios de arquitetura."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Um dos objetivos da Fase H é garantir que a Capacidade de Arquitetura Corporativa continue atendendo aos requisitos atuais da organização. Os outros dois objetivos são garantir que o ciclo de desenvolvimento da arquitetura seja mantido e que o Framework de Governança da Arquitetura seja executado.",
+    "CORRECT_ANSWER": "B",
+    "JSONINDEX": "255",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["15.1"],
+        "10": ["{S1} §12.1"]
+    },
+    "category": "2. ADM",
+    "subject": "9. Fase H"
+},
+{
+    "QUESTION_NUMBER": "256",
     "QUESTION_TEXT": "Uma organização já estabeleceu sua Capacidade de Arquitetura Corporativa, definiu seu Framework de Governança da Arquitetura e concluiu a implementação de uma Arquitetura Alvo. Com o passar do tempo, novas necessidades de negócio surgiram e os requisitos da organização mudaram. Qual das seguintes ações é mais adequada nesse contexto?",
     "POSSIBLE_ANSWERS": [
         "( A ) Realizar avaliações de conformidade para garantir que os projetos de implementação estejam aderentes à Arquitetura Alvo originalmente definida.",
@@ -5666,7 +5666,7 @@ const questions = [
     ],
     "EXPLANATION_TEXT": "Explicação: A Arquitetura Corporativa deve evoluir à medida que os requisitos da organização mudam. Nesse contexto, a Fase H tem como objetivos garantir que o ciclo de desenvolvimento da arquitetura seja mantido, que o Framework de Governança da Arquitetura seja executado e que a Capacidade de Arquitetura Corporativa atenda aos requisitos atuais. A alternativa A está relacionada à Fase G, a alternativa B à Fase Preliminar e a alternativa D à Fase A. O surgimento de novas necessidades não implica necessariamente o início de um novo ciclo do ADM.",
     "CORRECT_ANSWER": "C",
-    "JSONINDEX": "255",
+    "JSONINDEX": "256",
     "Probability": 1,
     "versions": ["9", "10"],
     "klp": {
@@ -5678,7 +5678,7 @@ const questions = [
 },
 
 {
-    "QUESTION_NUMBER": "256",
+    "QUESTION_NUMBER": "257",
     "QUESTION_TEXT": "Qual dos seguintes é um dos objetivos da fase de Gerenciamento de Requisitos do ADM, segundo o Padrão TOGAF®?",
     "POSSIBLE_ANSWERS": [
         "( A ) Definir todos os requisitos de arquitetura antes do início da Fase A.",
@@ -5688,7 +5688,7 @@ const questions = [
     ],
     "EXPLANATION_TEXT": "Explicação: Um dos objetivos da fase de Gerenciamento de Requisitos é garantir que os requisitos de arquitetura relevantes estejam disponíveis para uso em cada fase do ADM à medida que ela é executada. O processo de gerenciamento de requisitos é contínuo e opera ao longo do ciclo do ADM.",
     "CORRECT_ANSWER": "C",
-    "JSONINDEX": "256",
+    "JSONINDEX": "257",
     "Probability": 1,
     "versions": ["9", "10"],
     "klp": {
@@ -5699,7 +5699,7 @@ const questions = [
     "subject": "Gerenciamento Requisitos"
 },
 {
-    "QUESTION_NUMBER": "257",
+    "QUESTION_NUMBER": "258",
     "QUESTION_TEXT": "Durante a execução da Fase D do MDA, a equipe de arquitetura identificou novos requisitos que também poderão afetar as demais arquiteturas. Segundo os objetivos da fase de Gerenciamento de Requisitos do Padrão TOGAF®, como esses requisitos devem ser tratados?",
     "POSSIBLE_ANSWERS": [
         "( A ) Devem ser gerenciados pela Fase D até que a Arquitetura de Tecnologia seja concluída.",
@@ -5709,7 +5709,7 @@ const questions = [
     ],
     "EXPLANATION_TEXT": "Explicação: A fase de Gerenciamento de Requisitos opera continuamente ao longo do ADM. Seus objetivos incluem gerenciar os requisitos de arquitetura identificados durante a execução de qualquer fase ou ciclo do MDA e garantir que os requisitos relevantes estejam disponíveis para uso em cada fase à medida que ela é executada.",
     "CORRECT_ANSWER": "D",
-    "JSONINDEX": "257",
+    "JSONINDEX": "258",
     "Probability": 1,
     "versions": ["9", "10"],
     "klp": {
@@ -5721,7 +5721,7 @@ const questions = [
 },
 
 {
-    "QUESTION_NUMBER": "258",
+    "QUESTION_NUMBER": "259",
     "QUESTION_TEXT": "Durante um trabalho de arquitetura, foram registradas as seguintes declarações. Qual delas representa um Requisito, segundo a definição do Padrão TOGAF®?",
     "POSSIBLE_ANSWERS": [
         "( A ) Reduzir os custos operacionais é uma prioridade estratégica da organização.",
@@ -5731,27 +5731,6 @@ const questions = [
     ],
     "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, um Requisito é uma declaração de necessidade que deve ser atendida por uma determinada arquitetura ou pacote de trabalho (Work Package). A alternativa B expressa uma necessidade específica que deve ser atendida pela Arquitetura Alvo. As demais alternativas representam, respectivamente, um direcionamento estratégico, um princípio de arquitetura e uma decisão relacionada à implementação.",
     "CORRECT_ANSWER": "B",
-    "JSONINDEX": "258",
-    "Probability": 1,
-    "versions": ["9", "10"],
-    "klp": {
-        "9": ["3.61"],
-        "10": ["{S0} §4.64"]
-    },
-    "category": "2. ADM",
-    "subject": "Gerenciamento Requisitos"
-},
-{
-    "QUESTION_NUMBER": "259",
-    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, uma declaração de necessidade que deve ser atendida por uma determinada arquitetura ou pacote de trabalho (Work Package) corresponde a qual dos seguintes conceitos?",
-    "POSSIBLE_ANSWERS": [
-        "( A ) Requisito.",
-        "( B ) Princípio de Arquitetura.",
-        "( C ) Restrição .",
-        "( D ) Capacidade."
-    ],
-    "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, um Requisito (Requirement) é uma declaração de necessidade que deve ser atendida por uma determinada arquitetura ou pacote de trabalho (Work Package).",
-    "CORRECT_ANSWER": "A",
     "JSONINDEX": "259",
     "Probability": 1,
     "versions": ["9", "10"],
@@ -5764,6 +5743,27 @@ const questions = [
 },
 {
     "QUESTION_NUMBER": "260",
+    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, uma declaração de necessidade que deve ser atendida por uma determinada arquitetura ou pacote de trabalho (Work Package) corresponde a qual dos seguintes conceitos?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Requisito.",
+        "( B ) Princípio de Arquitetura.",
+        "( C ) Restrição .",
+        "( D ) Capacidade."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, um Requisito (Requirement) é uma declaração de necessidade que deve ser atendida por uma determinada arquitetura ou pacote de trabalho (Work Package).",
+    "CORRECT_ANSWER": "A",
+    "JSONINDEX": "260",
+    "Probability": 1,
+    "versions": ["9", "10"],
+    "klp": {
+        "9": ["3.61"],
+        "10": ["{S0} §4.64"]
+    },
+    "category": "2. ADM",
+    "subject": "Gerenciamento Requisitos"
+},
+{
+    "QUESTION_NUMBER": "261",
     "QUESTION_TEXT": "Durante a execução do MDA, novas informações foram coletadas, invalidando alguns aspectos da arquitetura definida nas fases anteriores. Segundo o Padrão TOGAF®, qual entregável tem como propósito identificar as mudanças necessárias nos requisitos e nas especificações da arquitetura, bem como as implicações dessas mudanças?",
     "POSSIBLE_ANSWERS": [
         "( A ) Especificação de Requisitos de Arquitetura.",
@@ -5773,7 +5773,7 @@ const questions = [
     ],
     "EXPLANATION_TEXT": "Explicação: A Avaliação de Impacto dos Requisitos (Requirements Impact Assessment) tem como propósito avaliar os requisitos e as especificações atuais da arquitetura para identificar as mudanças necessárias e suas implicações. A Especificação de Requisitos de Arquitetura (Architecture Requirements Specification), por sua vez, documenta os requisitos que a arquitetura deve atender. Ela poderá ser atualizada como resultado da Avaliação de Impacto dos Requisitos, mas não tem como propósito avaliar as implicações dessas mudanças.",
     "CORRECT_ANSWER": "C",
-    "JSONINDEX": "260",
+    "JSONINDEX": "261",
     "Probability": 1,
     "versions": ["10"],
     "klp": {
@@ -5784,7 +5784,7 @@ const questions = [
 },
 
 {
-    "QUESTION_NUMBER": "261",
+    "QUESTION_NUMBER": "262",
     "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual conceito representa uma declaração de uma diferença entre dois estados, sendo utilizado no contexto da análise entre a Arquitetura Linha de Base e a Arquitetura Alvo?",
     "POSSIBLE_ANSWERS": [
         "( A ) Requisito.",
@@ -5794,7 +5794,7 @@ const questions = [
     ],
     "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, uma Diferença (Gap) é uma declaração de uma diferença entre dois estados. Esse conceito é utilizado no contexto da Análise de Diferenças entre a Arquitetura Linha de Base e a Arquitetura Alvo. Um Requisito (Requirement) é uma declaração de necessidade que deve ser atendida por uma determinada arquitetura ou pacote de trabalho (Work Package). Uma Restrição (Constraint) é uma limitação ou condição que restringe as possibilidades de uma arquitetura ou de sua implementação. Uma Arquitetura de Transição (Transition Architecture) é uma descrição de um estado da arquitetura, arquiteturalmente significativo, entre a Arquitetura Linha de Base e a Arquitetura Alvo.",
     "CORRECT_ANSWER": "C",
-    "JSONINDEX": "261",
+    "JSONINDEX": "262",
     "Probability": 1,
     "versions": ["9","10"],
     "klp": {
@@ -5806,7 +5806,7 @@ const questions = [
 },
 
 {
-    "QUESTION_NUMBER": "262",
+    "QUESTION_NUMBER": "263",
     "QUESTION_TEXT": "Qual das seguintes afirmações está correta em relação à utilização do Padrão TOGAF® com diferentes estilos arquiteturais?",
     "POSSIBLE_ANSWERS": [
         "( A ) O Padrão TOGAF® estabelece um estilo arquitetural que deve ser adotado por toda a organização.",
@@ -5816,7 +5816,7 @@ const questions = [
     ],
     "EXPLANATION_TEXT": "Explicação: O Padrão TOGAF® é um framework genérico, flexível e extensível, destinado a ser utilizado em uma ampla variedade de ambientes. O Panorama da Arquitetura de uma organização pode conter trabalhos desenvolvidos em diferentes estilos arquiteturais, desde que as necessidades das partes interessadas (stakeholders) sejam adequadamente atendidas.",
     "CORRECT_ANSWER": "B",
-    "JSONINDEX": "262",
+    "JSONINDEX": "263",
     "Probability": 1,
     "versions": ["9"],
     "klp": {
@@ -5826,7 +5826,7 @@ const questions = [
     "subject": "ADM e estilos arquiteturais"
 },
 {
-    "QUESTION_NUMBER": "263",
+    "QUESTION_NUMBER": "264",
     "QUESTION_TEXT": "Uma organização deseja utilizar o Padrão TOGAF® para desenvolver uma arquitetura seguindo um estilo específico, por exemplo, uma Arquitetura Orientada a Serviços (SOA). Qual das seguintes abordagens é recomendada?",
     "POSSIBLE_ANSWERS": [
         "( A ) Adaptar os modelos, pontos de vista e ferramentas às características desse estilo arquitetural.",
@@ -6548,6 +6548,28 @@ const questions = [
   "category": "6. Conteúdo",
   "subject": "Blocos de Construção"
 },
+{
+    "QUESTION_NUMBER": "299",
+    "QUESTION_TEXT": "Segundo o Padrão TOGAF®, qual das alternativas descreve corretamente o propósito dos Princípios de Arquitetura ?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Estabelecer requisitos específicos para cada iniciativa de arquitetura.",
+        "( B ) Definir decisões tecnológicas que devem ser revisadas a cada ciclo do ADM.",
+        "( C ) Estabelecer regras e diretrizes duradouras que orientam a organização no cumprimento de sua missão.",
+        "( D ) Documentar as ações e os resultados esperados de cada projeto de implementação."
+    ],
+    "EXPLANATION_TEXT": "Explicação: Segundo o Padrão TOGAF®, os Princípios de Arquitetura (Architecture Principles) são regras e diretrizes gerais, concebidas para serem duradouras e raramente alteradas, que orientam e apoiam a organização no cumprimento de sua missão. Os princípios podem fazer parte de um conjunto estruturado de ideias que, coletivamente, definem e orientam a organização, desde seus valores até suas ações e resultados.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "299",
+    "Probability": 1,
+    "versions": ["9","10"],
+    "klp": {
+        "9": ["32.1", "32.2.4"],
+        "10": ["{S4} §4.2.4"]
+    },
+    "category": "3. Técnicas do ADM",
+    "subject": "Princípios"
+},
+
 ];
 
 

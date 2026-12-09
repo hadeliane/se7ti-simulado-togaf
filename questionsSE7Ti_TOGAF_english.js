@@ -14,7 +14,7 @@ const questions_en = [
     "Probability": 1,
     "versions": ["9","10"],
     "klp": {
-        "9":  ["20.1-1"],
+        "9":  ["20.1"],
         "10": ["G184 §4.3.3"]
     },
     "category": "3. ADM Techniques",
@@ -30,7 +30,7 @@ const questions_en = [
         "( C ) Description of the Current Scenario.",
         "( D ) Implications."
     ],
-    "EXPLANATION_TEXT": "Explanation: The recommended template for Architecture Principles includes Name, Statement, Rationale, and Implications. The item 'Description of the Current Scenario' is not part of this model.",
+    "EXPLANATION_TEXT": "Explanation: According to the TOGAF Standard, the recommended template for Architecture Principles consists of four elements:\n\n- Name: represents the essence of the principle and should be easy to remember.\n- Statement: communicates the fundamental rule in a concise, clear, and unambiguous manner.\n- Rationale: highlights the business benefits of adhering to the principle and its relationship to other principles.\n- Implications: describes the impacts and consequences of adopting the principle for both business and IT, considering the resources, costs, and activities required to put it into practice.\n\nThe Description of the Current Scenario is not part of the template recommended by the TOGAF Standard."
     "CORRECT_ANSWER": "C",
     "JSONINDEX": "2",
     "Probability": 1,
@@ -102,8 +102,8 @@ const questions_en = [
     "Probability": 1,
     "versions": ["9","10"],
     "klp": {
-        "9":  ["20.1"],
-        "10": ["{S4} §4.2.4"]
+        "9":  ["20.3"],
+        "10": ["{S2} §2.3"]
     },
     "category": "3. ADM Techniques",
     "subject": "Architecture Principles"
@@ -6506,5 +6506,26 @@ const questions_en = [
   },
   "category": "6. Architecture Content",
   "subject": "Building Blocks"
+},
+{
+    "QUESTION_NUMBER": "299",
+    "QUESTION_TEXT": "According to the TOGAF® Standard, which of the following correctly describes the purpose of Architecture Principles?",
+    "POSSIBLE_ANSWERS": [
+        "( A ) Establish specific requirements for each architecture initiative.",
+        "( B ) Define technology decisions that must be reviewed during each ADM cycle.",
+        "( C ) Establish enduring rules and guidelines that guide the organization in fulfilling its mission.",
+        "( D ) Document the actions and expected outcomes of each implementation project."
+    ],
+    "EXPLANATION_TEXT": "Explanation: According to the TOGAF® Standard, Architecture Principles are general rules and guidelines, intended to be enduring and seldom amended, that guide and support the organization in fulfilling its mission. Principles may be part of a structured set of ideas that collectively define and guide the organization, from values through to actions and results.",
+    "CORRECT_ANSWER": "C",
+    "JSONINDEX": "299",
+    "Probability": 1,
+    "versions": ["9","10"],
+    "klp": {
+        "9": ["32.1", "32.2.4"],
+        "10": ["{S4} §4.2.4"]
+    },
+    "category": "3. ADM Techniques",
+    "subject": "Principles"
 },
 ];
